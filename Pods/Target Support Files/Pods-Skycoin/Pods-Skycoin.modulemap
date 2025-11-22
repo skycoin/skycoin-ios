@@ -1,0 +1,6 @@
+framework module Pods_Skycoin {
+  umbrella header "Pods-Skycoin-umbrella.h"
+
+  export *
+  module * { export * }
+}

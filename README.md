@@ -1,2 +1,4 @@
-# skycoin-ios
-Skycoin iOS mobile wallet
+# Skycoin Wallet for iOS
+
+
+

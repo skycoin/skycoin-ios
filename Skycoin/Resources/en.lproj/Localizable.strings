@@ -1,0 +1,115 @@
+/* 
+  English.strings
+  Skycoin
+
+  Created by Daniel Strand on 2018-09-07.
+  Copyright © 2018 Skycoin. All rights reserved.
+*/
+
+"Disclaimer" = "Disclaimer";
+"onboarding disclaimer" = "By continuing, you understand the risks related to the use of cryptographic tokens & blockchain-based software, the Skycoin mobile wallet, and the Skycoin cryptocurrency. You understand that this product is provided as-is, and agree to the Terms and Conditions governing the usage of this product.";
+"Unnamed wallet" = "Unnamed wallet";
+"I understand" = "Yeah, I understand";
+"choose pin" = "Please choose a PIN to protect your wallet";
+"new wallet message" = "If you don't yet have a wallet, generate a seed and we'll create one for you. If you already have a wallet, enter the seed below and load it.";
+"safeguard seed message" = "We want to make sure that you wrote down your seed and stored it in a safe place. If you forget your seed, you WILL NOT be able to recover your Skycoin wallet!";
+"it is safe" = "It is safe, I swear";
+"enter current pin" = "Enter current PIN";
+"choose new pin" = "Choose new passcode";
+"no wait" = "No, wait";
+"Safeguard your seed" = "Safeguard your seed!";
+"Network" = "Network";
+"select_wallet" = "Select Wallet";
+"OK" = "OK";
+"Info" = "Info";
+"Warning" = "Warning";
+"delete_wallet_warning" = "Deleting a wallet is permanent. You can only restore it if you have access to its seed words.";
+"delete_it" = "Delete it";
+"keep_it" = "Keep it";
+"choose change" = "Choose change address";
+"No internet connection" = "No internet connection";
+"Send" = "Send";
+"Network error" = "Network error.";
+"Wallet has no addresses" = "Wallet has no addresses";
+"Could not get wallet info from network node" = "Could not get wallet info from network node";
+"utxo load fail" = "Could not load UTXO info from network node";
+"The wallet has zero balance" = "The wallet has zero balance";
+"wallet info" = "Press the '+' button to create a wallet. Or swipe down to reload.";
+"Create new wallet" = "Create new wallet";
+"Import wallet from seed" = "Import wallet from seed";
+"Cancel" = "Cancel";
+"Next" = "Next";
+"Back" = "Go Back";
+"Test node" = "Test Node";
+"Error" = "Error";
+"Wallet" = "Wallet";
+"Coins" = "Coins";
+"Hours" = "Hours";
+"Wallets" = "Wallets";
+"Validation" = "Validation";
+"No transactions yet" = "No transactions yet";
+"Hours name" = "SKY Hours";
+"Currency short name" = "SKY";
+"Fiat USD" = "USD";
+"Transaction History" = "Transaction History";
+"Addresses" = "Addresses";
+"Address" = "Address";
+"Send" = "Send";
+"Advanced Send" = "Advanced Send";
+"Receive" = "Receive";
+"Close" = "Close";
+"Add Address" = "Add Address";
+"Balance" = "Balance";
+"Create" = "Create";
+"ID" = "ID";
+"wallet_seed" = "Wallet seed";
+"You must provide an amount to send" = "You must provide an amount to send";
+"The amount to send must be a number > 0" = "The amount to send must be a number > 0";
+"Not enough sky" = "Your wallet does not have enough SKY";
+"Not enough hours" = "Your wallet does not have enough Coin Hours";
+"No address given" = "You must enter a recieving address";
+"You must provide a seed" = "You must provide a seed to import an existing wallet";
+"Seed must be identical" = "The seed and confirmation text must be identical";
+"New Wallet" = "New Wallet";
+"Reset to default" = "Reset to default";
+"Change PIN" = "Change PIN";
+"Confirmed" = "Confirmed";
+"Unconfirmed" = "Unconfirmed";
+"Received SKY" = "Received SKY";
+"Sent SKY" = "Sent SKY";
+"unknown server error" = "Unknown server error";
+"success" = "Send success";
+"copy txid" = "Copy Txid to clipboard";
+"Enter Passcode" = "Enter PIN";
+"No node rules" = "Could not load Node rules";
+"too many decimals" = "Too many decimals, max is %d";
+"invalid hours" = "Invalid amount. Please enter a number of SKY Hours between 0 and %d";
+"zero hours are you sure" = "You have choosen to send 0 Coin Hours, are you sure?";
+"all hours are you sure" = "You have choosen to send all Coin Hours, are you sure?";
+"Yes" = "Yes";
+"No" = "No";
+
+"advanced step1" = "Select 1 or more addresses you want to send from.";
+"advanced step2" = "Choose which UTXOs you want to spend. When you complete the transaction they will be consumed and any remaining change will be sent to your selected change address.";
+"advanced step3" = "Choose the amount of SKY to send and which address to send it to. Then choose how many Sky Hours to send along. Finally, select which of your wallet addresses should receive any remaining change. NOTE: if you send all coins and keep no change, you will automatically send all Sky Hours.";
+
+"scanning wallet" = "Scanning wallet for funds";
+"bad qr url" = "QR code contains bad values";
+"invalid qr url" = "QR code was not correctly formatted. Make sure to verify the values in the fields before sending.";
+
+"qr data" = "QR data:";
+"update qr" = "Update QR";
+"request_coins" = "Request Amount";
+"request_hours" = "Request Hours";
+"request_message" = "Message";
+
+"request_coins_length" = "Max 13 digits amount (including decimal point)";
+"request_hours_length" = "Max 9 digits hours";
+"request_message_length" = "Max 32 characters message";
+"request_encode_error" = "One or more fields could not be encoded correctly";
+
+"no_wallets_error" = "No wallets found";
+"new_wallet" = "New";
+"load_wallet" = "Load";
+
+"send_again" = "Send Again";

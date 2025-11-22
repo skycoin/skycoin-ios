@@ -1,0 +1,366 @@
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "1TV-8T-C8X"; */
+"1TV-8T-C8X.normalTitle" = "按钮";
+
+/* Class = "UILabel"; text = "New Wallet"; ObjectID = "1YH-Sd-reU"; */
+"1YH-Sd-reU.text" = "新钱包";
+
+/* Class = "UIBarButtonItem"; title = "Delete"; ObjectID = "2go-XD-Y58"; */
+"2go-XD-Y58.title" = "删除";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "2mp-b3-8L4"; */
+"2mp-b3-8L4.normalTitle" = "按钮";
+
+/* Class = "UILabel"; text = "Settings"; ObjectID = "3YK-Af-xhI"; */
+"3YK-Af-xhI.text" = "设置";
+
+/* Class = "UILabel"; text = "Send to"; ObjectID = "3en-zo-G6O"; */
+"3en-zo-G6O.text" = "发送给";
+
+/* Class = "UILabel"; text = "Request Amount"; ObjectID = "4S7-NE-YvK"; */
+"4S7-NE-YvK.text" = "请求的金额";
+
+/* Class = "UINavigationItem"; title = "Addresses"; ObjectID = "4ZZ-4O-KYH"; */
+"4ZZ-4O-KYH.title" = "地址";
+
+/* Class = "UILabel"; text = "Send to"; ObjectID = "68j-Lh-Shx"; */
+"68j-Lh-Shx.text" = "发送给";
+
+/* Class = "UIButton"; normalTitle = "Addresses"; ObjectID = "6GW-7y-d2b"; */
+"6GW-7y-d2b.normalTitle" = "地址";
+
+/* Class = "UILabel"; text = "Step 1: Select Addresses"; ObjectID = "76z-qe-7ih"; */
+"76z-qe-7ih.text" = "步骤1:选择地址";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "8gT-PV-02c"; */
+"8gT-PV-02c.text" = "0";
+
+/* Class = "UILabel"; text = "Change Address"; ObjectID = "9BV-Vw-U4G"; */
+"9BV-Vw-U4G.text" = "更改地址";
+
+/* Class = "UILabel"; text = "SKY"; ObjectID = "AaE-2e-qgv"; */
+"AaE-2e-qgv.text" = "SKY";
+
+/* Class = "UILabel"; text = "Total SKY Hours to spend:"; ObjectID = "BwF-F7-sbu"; */
+"BwF-F7-sbu.text" = "要花费的总币时数:";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "CUQ-f8-bCY"; */
+"CUQ-f8-bCY.text" = "标签";
+
+/* Class = "UILabel"; text = "Receive to wallet"; ObjectID = "CoA-Zo-jCA"; */
+"CoA-Zo-jCA.text" = "接收至钱包";
+
+/* Class = "UILabel"; text = "Select 1 or more addresses you want to send from."; ObjectID = "Dbo-HX-iZb"; */
+"Dbo-HX-iZb.text" = "选择1个或多个用于发送的地址。";
+
+/* Class = "UILabel"; text = "Message"; ObjectID = "EaR-0w-ccU"; */
+"EaR-0w-ccU.text" = "讯息";
+
+/* Class = "UILabel"; text = "Party wallet"; ObjectID = "Et7-pO-MN6"; */
+"Et7-pO-MN6.text" = "派对钱包";
+
+/* Class = "UILabel"; text = "SKY"; ObjectID = "F8T-2C-nqf"; */
+"F8T-2C-nqf.text" = "SKY";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "Fcw-eA-SPl"; */
+"Fcw-eA-SPl.text" = "0";
+
+/* Class = "UILabel"; text = "Select addresses"; ObjectID = "Frv-G0-NLG"; */
+"Frv-G0-NLG.text" = "选择地址";
+
+/* Class = "UITextField"; placeholder = "Amount"; ObjectID = "HZY-iw-2fA"; */
+"HZY-iw-2fA.placeholder" = "金额";
+
+/* Class = "UILabel"; text = "0sky"; ObjectID = "IK3-Fj-Vox"; */
+"IK3-Fj-Vox.text" = "0个SKY";
+
+/* Class = "UILabel"; text = "Node url"; ObjectID = "IWj-tY-AMB"; */
+"IWj-tY-AMB.text" = "节点url";
+
+/* Class = "UIButton"; normalTitle = "New Address"; ObjectID = "Ira-NK-1yx"; */
+"Ira-NK-1yx.normalTitle" = "新地址";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "JGE-gw-LB2"; */
+"JGE-gw-LB2.normalTitle" = "下一步";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "Jcn-SK-igR"; */
+"Jcn-SK-igR.text" = "0";
+
+/* Class = "UIButton"; normalTitle = "Go back"; ObjectID = "Jxy-hb-lRV"; */
+"Jxy-hb-lRV.normalTitle" = "返回";
+
+/* Class = "UILabel"; text = "skycoin:"; ObjectID = "KGT-NR-nN8"; */
+"KGT-NR-nN8.text" = "Skycoin:";
+
+/* Class = "UILabel"; text = "FIAT"; ObjectID = "Kok-dc-0qu"; */
+"Kok-dc-0qu.text" = "FIAT";
+
+/* Class = "UILabel"; text = "coins"; ObjectID = "Kr2-Lw-HQN"; */
+"Kr2-Lw-HQN.text" = "币";
+
+/* Class = "UILabel"; text = "hours"; ObjectID = "Las-y0-HzX"; */
+"Las-y0-HzX.text" = "币时数";
+
+/* Class = "UITextField"; placeholder = "Coins to request"; ObjectID = "MVS-GK-jcW"; */
+"MVS-GK-jcW.placeholder" = "待请求的币数";
+
+/* Class = "UIButton"; normalTitle = "Reset to default"; ObjectID = "Mdo-gP-JR2"; */
+"Mdo-gP-JR2.normalTitle" = "恢复至默认";
+
+/* Class = "UIButton"; normalTitle = "Go back"; ObjectID = "Mkq-gP-IEK"; */
+"Mkq-gP-IEK.normalTitle" = "返回";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "NCf-d2-kur"; */
+"NCf-d2-kur.normalTitle" = "按钮";
+
+/* Class = "UIButton"; normalTitle = "Send"; ObjectID = "NYu-Te-RUL"; */
+"NYu-Te-RUL.normalTitle" = "发送";
+
+/* Class = "UITextField"; placeholder = "SKY"; ObjectID = "OAg-p8-QvE"; */
+"OAg-p8-QvE.placeholder" = "SKY";
+
+/* Class = "UILabel"; text = "Max send SKY:"; ObjectID = "OW8-gP-Q8O"; */
+"OW8-gP-Q8O.text" = "发送的最大SKY:";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "P4l-fI-6q5"; */
+"P4l-fI-6q5.normalTitle" = "取消";
+
+/* Class = "UILabel"; text = "To"; ObjectID = "Pgm-8c-5az"; */
+"Pgm-8c-5az.text" = "至";
+
+/* Class = "UILabel"; text = "Confirm seed"; ObjectID = "QKa-v4-vKY"; */
+"QKa-v4-vKY.text" = "确认种子";
+
+/* Class = "UILabel"; text = "Step 3: configure outputs"; ObjectID = "RTU-fo-lSR"; */
+"RTU-fo-lSR.text" = "步骤3: 配置输出";
+
+/* Class = "UILabel"; text = "App info"; ObjectID = "Rdp-ND-T0P"; */
+"Rdp-ND-T0P.text" = "App信息";
+
+/* Class = "UILabel"; text = "ID"; ObjectID = "SDZ-VR-VjE"; */
+"SDZ-VR-VjE.text" = "ID";
+
+/* Class = "UILabel"; text = "USD"; ObjectID = "SXR-sD-f5N"; */
+"SXR-sD-f5N.text" = "美元";
+
+/* Class = "UILabel"; text = "0 SKY hours"; ObjectID = "TAe-D0-Ujk"; */
+"TAe-D0-Ujk.text" = "0币时";
+
+/* Class = "UILabel"; text = "From"; ObjectID = "Tmi-xo-eAB"; */
+"Tmi-xo-eAB.text" = "来自";
+
+/* Class = "UILabel"; text = "Amount"; ObjectID = "Ts3-Ag-ERQ"; */
+"Ts3-Ag-ERQ.text" = "金额";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "UM1-vS-itd"; */
+"UM1-vS-itd.text" = "0";
+
+/* Class = "UILabel"; text = "Sent SKY"; ObjectID = "Ub9-O4-qVL"; */
+"Ub9-O4-qVL.text" = "发送的SKY";
+
+/* Class = "UILabel"; text = "SKY Hours burned:"; ObjectID = "Ujc-6F-ycS"; */
+"Ujc-6F-ycS.text" = "燃烧的币时:";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "V4N-wg-bcB"; */
+"V4N-wg-bcB.normalTitle" = "保存";
+
+/* Class = "UILabel"; text = "Burn"; ObjectID = "VoJ-hF-8zV"; */
+"VoJ-hF-8zV.text" = "燃烧";
+
+/* Class = "UILabel"; text = "Select UTXOs"; ObjectID = "Whw-PC-G0z"; */
+"Whw-PC-G0z.text" = "选择UTXOs";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "Wmr-FZ-cly"; */
+"Wmr-FZ-cly.text" = "0";
+
+/* Class = "UIButton"; normalTitle = "Address"; ObjectID = "XFK-XO-Kwq"; */
+"XFK-XO-Kwq.normalTitle" = "地址";
+
+/* Class = "UILabel"; text = "Send from"; ObjectID = "XJO-1V-GFW"; */
+"XJO-1V-GFW.text" = "从...发送";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Ycj-CY-igg"; */
+"Ycj-CY-igg.text" = "标签";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Yof-dr-6gk"; */
+"Yof-dr-6gk.text" = "标签";
+
+/* Class = "UILabel"; text = "Disclaimer"; ObjectID = "Zg3-5f-c03"; */
+"Zg3-5f-c03.text" = "免责声明";
+
+/* Class = "UILabel"; text = "Choose which UTXOs you want to spend. When you complete the transaction they will be consumed and any remaining change will be sent to your selected change address."; ObjectID = "a5h-fK-YKO"; */
+"a5h-fK-YKO.text" = "选择您想要花费的UTXO。交易完成后，它们将被消费，并且任何剩余的变更将发送到您选择的变更地址。";
+
+/* Class = "UITextField"; placeholder = "Notes"; ObjectID = "aRd-v0-508"; */
+"aRd-v0-508.placeholder" = "注";
+
+/* Class = "UILabel"; text = "Notes"; ObjectID = "b8X-MO-z2T"; */
+"b8X-MO-z2T.text" = "注";
+
+/* Class = "UILabel"; text = "Selected SKY:"; ObjectID = "bf2-6T-y58"; */
+"bf2-6T-y58.text" = "选择的SKY:";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "bkC-gs-dfP"; */
+"bkC-gs-dfP.text" = "0";
+
+/* Class = "UILabel"; text = "Node info"; ObjectID = "bz6-yL-Pce"; */
+"bz6-yL-Pce.text" = "节点信息";
+
+/* Class = "UITextField"; placeholder = "Enter address"; ObjectID = "c6E-6k-H5J"; */
+"c6E-6k-H5J.placeholder" = "输入地址";
+
+/* Class = "UILabel"; text = "Configure how your selected pool of SKY and Hours should be sent. Choose the amount of SKY to send and which address to send it to. Then choose how many SKY Hours to send along. Finally, select which of your wallet addresses should receive any remaining change. NOTE: if you send all coins and keep no change, you will automatically send all SKY Hours."; ObjectID = "c7w-Lv-1tH"; */
+"c7w-Lv-1tH.text" = "配置您选择的SKY和币时数的发送方式。选择待发送的SKY金额以及发送到的地址。然后选择随之要发送的可用币时数。最后，选择用您的哪个钱包地址接收任何剩余的变更。注：如果您发送所有的币保持无变化，您将自动发送所有的币时数。";
+
+/* Class = "UILabel"; text = "Send"; ObjectID = "dBo-ZT-QLu"; */
+"dBo-ZT-QLu.text" = "发送";
+
+/* Class = "UILabel"; text = "0 coin hours"; ObjectID = "dCA-e7-FgF"; */
+"dCA-e7-FgF.text" = "0币时";
+
+/* Class = "UIButton"; normalTitle = "Wallet"; ObjectID = "eJc-RV-l23"; */
+"eJc-RV-l23.normalTitle" = "钱包";
+
+/* Class = "UIButton"; normalTitle = "Update QR"; ObjectID = "ee4-dS-StX"; */
+"ee4-dS-StX.normalTitle" = "更新二维码";
+
+/* Class = "UILabel"; text = "Request Hours"; ObjectID = "egV-Ja-ITq"; */
+"egV-Ja-ITq.text" = "请求的币时数";
+
+/* Class = "UILabel"; text = "Date"; ObjectID = "evP-Ug-em4"; */
+"evP-Ug-em4.text" = "日期";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "exK-Z4-mVl"; */
+"exK-Z4-mVl.text" = "0";
+
+/* Class = "UILabel"; text = "Status"; ObjectID = "fMl-4s-FFn"; */
+"fMl-4s-FFn.text" = "状态";
+
+/* Class = "UILabel"; text = "Step 2: select UTXOs"; ObjectID = "fcJ-tb-8ba"; */
+"fcJ-tb-8ba.text" = "步骤2:选择UTXOs";
+
+/* Class = "UITextField"; placeholder = "SKY Address"; ObjectID = "fnP-bk-glA"; */
+"fnP-bk-glA.placeholder" = "SKY地址";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "hLq-2M-Sdf"; */
+"hLq-2M-Sdf.text" = "标签";
+
+/* Class = "UILabel"; text = "SKY Hours"; ObjectID = "hPA-ER-yke"; */
+"hPA-ER-yke.text" = "币时";
+
+/* Class = "UIButton"; normalTitle = "Create"; ObjectID = "hoc-NA-1xA"; */
+"hoc-NA-1xA.normalTitle" = "创建";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "hpp-m8-mB2"; */
+"hpp-m8-mB2.normalTitle" = "取消";
+
+/* Class = "UILabel"; text = "Address"; ObjectID = "hyp-cS-CvW"; */
+"hyp-cS-CvW.text" = "地址";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "iB2-IK-39l"; */
+"iB2-IK-39l.normalTitle" = "按钮";
+
+/* Class = "UILabel"; text = "Max send SKY Hours:"; ObjectID = "iev-ip-pCF"; */
+"iev-ip-pCF.text" = "最多发送的币时数:";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "jEw-ic-eDe"; */
+"jEw-ic-eDe.text" = "0";
+
+/* Class = "UILabel"; text = "SKY Hours to send:"; ObjectID = "k0a-sz-DfJ"; */
+"k0a-sz-DfJ.text" = "待发送的币时:";
+
+/* Class = "UILabel"; text = "Send SKY Hours"; ObjectID = "kYG-Tl-lMm"; */
+"kYG-Tl-lMm.text" = "已发送的币时";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "l2I-wU-bvT"; */
+"l2I-wU-bvT.text" = "0";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "lqu-2a-gXX"; */
+"lqu-2a-gXX.text" = "0";
+
+/* Class = "UILabel"; text = "0 Sky Hours"; ObjectID = "mqw-76-Wit"; */
+"mqw-76-Wit.text" = "0币时";
+
+/* Class = "UILabel"; text = "Owning Address"; ObjectID = "mzr-xp-xcS"; */
+"mzr-xp-xcS.text" = "拥有的地址";
+
+/* Class = "UILabel"; text = "Address"; ObjectID = "nIl-lC-vNs"; */
+"nIl-lC-vNs.text" = "地址";
+
+/* Class = "UILabel"; text = "Received SKY"; ObjectID = "nJU-I2-TvI"; */
+"nJU-I2-TvI.text" = "接收的SKY";
+
+/* Class = "UILabel"; text = "Total SKY to spend:"; ObjectID = "oTf-bl-P2C"; */
+"oTf-bl-P2C.text" = "待花费的总SKY:";
+
+/* Class = "UILabel"; text = "Selected SKY Hours:"; ObjectID = "oaf-6M-uGD"; */
+"oaf-6M-uGD.text" = "已选币时:";
+
+/* Class = "UIButton"; normalTitle = "Advanced Send"; ObjectID = "ov9-5n-jcV"; */
+"ov9-5n-jcV.normalTitle" = "高级发送";
+
+/* Class = "UILabel"; text = "Yeah, I understand."; ObjectID = "pMp-C1-3DI"; */
+"pMp-C1-3DI.text" = "是的，我了解。";
+
+/* Class = "UILabel"; text = "Hours"; ObjectID = "pPT-ML-oYX"; */
+"pPT-ML-oYX.text" = "币时数";
+
+/* Class = "UILabel"; text = "address"; ObjectID = "pTU-DL-HEJ"; */
+"pTU-DL-HEJ.text" = "地址";
+
+/* Class = "UILabel"; text = "Seed"; ObjectID = "pi5-41-fv3"; */
+"pi5-41-fv3.text" = "种子";
+
+/* Class = "UITextField"; placeholder = "Enter name of wallet"; ObjectID = "poE-Nb-qCC"; */
+"poE-Nb-qCC.placeholder" = "输入钱包名称";
+
+/* Class = "UINavigationItem"; title = "Create wallet"; ObjectID = "ptH-w9-Z83"; */
+"ptH-w9-Z83.title" = "创建钱包";
+
+/* Class = "UILabel"; text = "QR data:"; ObjectID = "rOw-eW-NqF"; */
+"rOw-eW-NqF.text" = "二维码数据:";
+
+/* Class = "UIButton"; normalTitle = "Test Node"; ObjectID = "sbj-6C-qKB"; */
+"sbj-6C-qKB.normalTitle" = "测试节点";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "tWR-W7-bA0"; */
+"tWR-W7-bA0.normalTitle" = "取消";
+
+/* Class = "UILabel"; text = "Name"; ObjectID = "uE4-96-Idy"; */
+"uE4-96-Idy.text" = "名称";
+
+/* Class = "UILabel"; text = "Send SKY"; ObjectID = "vNe-EZ-Hft"; */
+"vNe-EZ-Hft.text" = "发送SKY";
+
+/* Class = "UILabel"; text = "Notes"; ObjectID = "vTH-as-owJ"; */
+"vTH-as-owJ.text" = "注";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "vdK-kq-Pms"; */
+"vdK-kq-Pms.text" = "0";
+
+/* Class = "UILabel"; text = "SKY"; ObjectID = "wJ3-Jq-ntQ"; */
+"wJ3-Jq-ntQ.text" = "SKY";
+
+/* Class = "UITextField"; placeholder = "Amount"; ObjectID = "x8e-HH-dtT"; */
+"x8e-HH-dtT.placeholder" = "金额";
+
+/* Class = "UITextField"; placeholder = "Hours to request"; ObjectID = "xTQ-ws-nLP"; */
+"xTQ-ws-nLP.placeholder" = "待请求的币时数";
+
+/* Class = "UIButton"; normalTitle = "Change PIN"; ObjectID = "xxV-9r-BVU"; */
+"xxV-9r-BVU.normalTitle" = "更改PIN";
+
+/* Class = "UILabel"; text = "adsfasfasdfasdfasdfasdf"; ObjectID = "yZB-dv-N7w"; */
+"yZB-dv-N7w.text" = "adsfasfasdfasdfasdfasdf";
+
+/* Class = "UILabel"; text = "Receive"; ObjectID = "yj1-cu-C9O"; */
+"yj1-cu-C9O.text" = "接收";
+
+/* Class = "UIButton"; normalTitle = "Close"; ObjectID = "ylo-KO-0BC"; */
+"ylo-KO-0BC.normalTitle" = "关闭";
+
+/* Class = "UIButton"; normalTitle = "Change"; ObjectID = "z5X-5B-iFF"; */
+"z5X-5B-iFF.normalTitle" = "更改";
+
+/* Class = "UITextField"; placeholder = "Message for the sender"; ObjectID = "z9j-kB-ZGg"; */
+"z9j-kB-ZGg.placeholder" = "给发送者的讯息";

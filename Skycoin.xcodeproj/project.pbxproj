@@ -1,0 +1,1106 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 48;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		30D8C44079D6A6DF1BD08CC3 /* libPods-WingsUITests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 3ECE4C2034ED8E6DF9AC6664 /* libPods-WingsUITests.a */; };
+		3B4BEFE7D26E76EE39C69253 /* Pods_SkycoinTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 452FB4148EBED93C3326712E /* Pods_SkycoinTests.framework */; };
+		75A298704378D590D528F1D4 /* Pods_Skycoin.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA257ADD2B5F38B6AD38C2D3 /* Pods_Skycoin.framework */; };
+		9FE5FC20A94D5F306A5FB26B /* Pods_SkycoinUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BC222F2EE27919658B285F1B /* Pods_SkycoinUITests.framework */; };
+		B54B7D0C2068D035006C008F /* Formatter.m in Sources */ = {isa = PBXBuildFile; fileRef = B54B7D0B2068D035006C008F /* Formatter.m */; };
+		B54B7D0F2068D2B7006C008F /* WalletUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = B54B7D0E2068D2B7006C008F /* WalletUtils.m */; };
+		B569F111206A6DF700CE43BF /* AppSecurity.m in Sources */ = {isa = PBXBuildFile; fileRef = B569F110206A6DF700CE43BF /* AppSecurity.m */; };
+		B569F114206A751600CE43BF /* BaseViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B569F113206A751600CE43BF /* BaseViewController.m */; };
+		CA0F5932B8193F073C040354 /* libPods-WingsTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 977B2FDFF2E0EDFEFD078820 /* libPods-WingsTests.a */; };
+		DD124953205ECB59006A1D08 /* SendViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DD124952205ECB59006A1D08 /* SendViewController.m */; };
+		DD124956205ECC46006A1D08 /* ReceiveViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DD124955205ECC46006A1D08 /* ReceiveViewController.m */; };
+		DD12495A2061A4B4006A1D08 /* SettingsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DD1249592061A4B4006A1D08 /* SettingsViewController.m */; };
+		DD12495E2062FC06006A1D08 /* Alerts.m in Sources */ = {isa = PBXBuildFile; fileRef = DD12495D2062FC06006A1D08 /* Alerts.m */; };
+		DD1249642067B03C006A1D08 /* TransactionsCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DD1249632067B03C006A1D08 /* TransactionsCell.m */; };
+		DD124967206AC598006A1D08 /* WelcomeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DD124966206AC598006A1D08 /* WelcomeViewController.m */; };
+		DD12496A206E9C5B006A1D08 /* TransactionInfoViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DD124969206E9C5B006A1D08 /* TransactionInfoViewController.m */; };
+		DD12496D20710165006A1D08 /* ViewUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = DD12496C20710165006A1D08 /* ViewUtils.m */; };
+		DD1656F221BEDBF500872072 /* AdvAddressCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DD1656F121BEDBF500872072 /* AdvAddressCell.m */; };
+		DD24BF132059AF940060AD70 /* Mobile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DD24BF122059AF940060AD70 /* Mobile.framework */; };
+		DD2694952285F90C002760E4 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = DD2694972285F90C002760E4 /* Localizable.strings */; };
+		DD5D7A7C222C463A00CECBC8 /* CoinPaprikaService.m in Sources */ = {isa = PBXBuildFile; fileRef = DD5D7A7B222C463A00CECBC8 /* CoinPaprikaService.m */; };
+		DD91BE7421D940EA00FCB1C0 /* SQLiteUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = DD91BE7321D940EA00FCB1C0 /* SQLiteUtils.m */; };
+		DD91BE7821DE40F800FCB1C0 /* Bip21.m in Sources */ = {isa = PBXBuildFile; fileRef = DD91BE7721DE40F800FCB1C0 /* Bip21.m */; };
+		DDB9FCA6205991C300AA4B1C /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DDB9FCA5205991C300AA4B1C /* AppDelegate.m */; };
+		DDB9FCA9205991C300AA4B1C /* StartViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DDB9FCA8205991C300AA4B1C /* StartViewController.m */; };
+		DDB9FCAC205991C300AA4B1C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DDB9FCAA205991C300AA4B1C /* Main.storyboard */; };
+		DDB9FCAE205991C300AA4B1C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DDB9FCAD205991C300AA4B1C /* Assets.xcassets */; };
+		DDB9FCB1205991C300AA4B1C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DDB9FCAF205991C300AA4B1C /* LaunchScreen.storyboard */; };
+		DDB9FCB4205991C300AA4B1C /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = DDB9FCB3205991C300AA4B1C /* main.m */; };
+		DDB9FCBE205991C300AA4B1C /* WingsTests.m in Sources */ = {isa = PBXBuildFile; fileRef = DDB9FCBD205991C300AA4B1C /* WingsTests.m */; };
+		DDB9FCC9205991C300AA4B1C /* WingsUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = DDB9FCC8205991C300AA4B1C /* WingsUITests.m */; };
+		DDC141BF21BD43830045C3FA /* AdvancedSendPageViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DDC141BE21BD43830045C3FA /* AdvancedSendPageViewController.m */; };
+		DDC141C221BD44100045C3FA /* AdvancedAddressSelectViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DDC141C121BD44100045C3FA /* AdvancedAddressSelectViewController.m */; };
+		DDC141C521BD443C0045C3FA /* AdvancedUtxoSelectViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DDC141C421BD443C0045C3FA /* AdvancedUtxoSelectViewController.m */; };
+		DDC141C821BD44710045C3FA /* AdvancedConfigureOutputsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DDC141C721BD44710045C3FA /* AdvancedConfigureOutputsViewController.m */; };
+		DDC871CA2076B4F8008E3E03 /* AddressDetailsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DDC871C92076B4F8008E3E03 /* AddressDetailsViewController.m */; };
+		DDC871CD2076B98B008E3E03 /* AddressTableViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DDC871CC2076B98B008E3E03 /* AddressTableViewCell.m */; };
+		DDD8F4DB205ADA2B00695080 /* WalletManager.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD8F4DA205ADA2B00695080 /* WalletManager.m */; };
+		DDD8F4E4205B164300695080 /* WalletCellTableViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD8F4E3205B164300695080 /* WalletCellTableViewCell.m */; };
+		DDD8F4E7205C26A500695080 /* NewWalletViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD8F4E6205C26A500695080 /* NewWalletViewController.m */; };
+		DDD8F4ED205C311800695080 /* WalletDetailsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD8F4EC205C311800695080 /* WalletDetailsViewController.m */; };
+		DDD8F4F1205E371600695080 /* Wallet.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD8F4F0205E371600695080 /* Wallet.m */; };
+		DDD8F4F4205E3A2700695080 /* Address.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD8F4F3205E3A2700695080 /* Address.m */; };
+		DDD951F32123465C00280D85 /* SkyService.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD951F22123465C00280D85 /* SkyService.m */; };
+		DDD951F6212E886800280D85 /* InputsPackage.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD951F5212E886800280D85 /* InputsPackage.m */; };
+		DDD951F9212E8A6500280D85 /* TransactionInput.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD951F8212E8A6500280D85 /* TransactionInput.m */; };
+		DDD951FC212E8B0500280D85 /* Utxo.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD951FB212E8B0500280D85 /* Utxo.m */; };
+		DDD951FF212EDF4800280D85 /* TransactionOutput.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD951FE212EDF4800280D85 /* TransactionOutput.m */; };
+		DDD95209214268D000280D85 /* skycoin_regular_italic.otf in Resources */ = {isa = PBXBuildFile; fileRef = DDD95203214268CF00280D85 /* skycoin_regular_italic.otf */; };
+		DDD9520A214268D000280D85 /* skycoin_regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = DDD95204214268CF00280D85 /* skycoin_regular.otf */; };
+		DDD9520B214268D000280D85 /* skycoin_bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = DDD95205214268CF00280D85 /* skycoin_bold.otf */; };
+		DDD9520C214268D000280D85 /* skycoin_bold_italic.otf in Resources */ = {isa = PBXBuildFile; fileRef = DDD95206214268CF00280D85 /* skycoin_bold_italic.otf */; };
+		DDD9520D214268D000280D85 /* skycoin_light.otf in Resources */ = {isa = PBXBuildFile; fileRef = DDD95207214268CF00280D85 /* skycoin_light.otf */; };
+		DDD9520E214268D000280D85 /* skycoin_light_italic.otf in Resources */ = {isa = PBXBuildFile; fileRef = DDD95208214268CF00280D85 /* skycoin_light_italic.otf */; };
+		DDD952112142928000280D85 /* CMCService.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD952102142928000280D85 /* CMCService.m */; };
+		DDD952142142978B00280D85 /* Preferences.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD952132142978B00280D85 /* Preferences.m */; };
+		DDDAD9B3215D04EC0045C404 /* QrPopup.xib in Resources */ = {isa = PBXBuildFile; fileRef = DDDAD9B2215D04EC0045C404 /* QrPopup.xib */; };
+		DDDAD9B7215D06190045C404 /* QrPopupView.m in Sources */ = {isa = PBXBuildFile; fileRef = DDDAD9B6215D06190045C404 /* QrPopupView.m */; };
+		DDFE504A21C56FF000456E7C /* AdvancedUtxoCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DDFE504921C56FF000456E7C /* AdvancedUtxoCell.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DDB9FCBA205991C300AA4B1C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DDB9FC99205991C300AA4B1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DDB9FCA0205991C300AA4B1C;
+			remoteInfo = Wings;
+		};
+		DDB9FCC5205991C300AA4B1C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DDB9FC99205991C300AA4B1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DDB9FCA0205991C300AA4B1C;
+			remoteInfo = Wings;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0C61C7759EB40C0D5E9CA9E5 /* Pods-SkycoinTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SkycoinTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-SkycoinTests/Pods-SkycoinTests.debug.xcconfig"; sourceTree = "<group>"; };
+		2D171A277013D2A6B038E72E /* libPods-Wings.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Wings.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3ECE4C2034ED8E6DF9AC6664 /* libPods-WingsUITests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-WingsUITests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		452FB4148EBED93C3326712E /* Pods_SkycoinTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SkycoinTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A6E919DDBB3DA734F4840DC /* Pods-SkycoinTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SkycoinTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-SkycoinTests/Pods-SkycoinTests.release.xcconfig"; sourceTree = "<group>"; };
+		82BF3B2090F0ADD7216C4937 /* Pods-Skycoin.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Skycoin.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Skycoin/Pods-Skycoin.debug.xcconfig"; sourceTree = "<group>"; };
+		8560D3CCC81B45785E819021 /* Pods-SkycoinUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SkycoinUITests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-SkycoinUITests/Pods-SkycoinUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		977B2FDFF2E0EDFEFD078820 /* libPods-WingsTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-WingsTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AFE9797522FBBA911616C7FA /* Pods-SkycoinUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SkycoinUITests.release.xcconfig"; path = "Pods/Target Support Files/Pods-SkycoinUITests/Pods-SkycoinUITests.release.xcconfig"; sourceTree = "<group>"; };
+		B54B7D0A2068D035006C008F /* Formatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Formatter.h; sourceTree = "<group>"; };
+		B54B7D0B2068D035006C008F /* Formatter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Formatter.m; sourceTree = "<group>"; };
+		B54B7D0D2068D2B7006C008F /* WalletUtils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WalletUtils.h; sourceTree = "<group>"; };
+		B54B7D0E2068D2B7006C008F /* WalletUtils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WalletUtils.m; sourceTree = "<group>"; };
+		B569F10F206A6DF700CE43BF /* AppSecurity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppSecurity.h; sourceTree = "<group>"; };
+		B569F110206A6DF700CE43BF /* AppSecurity.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppSecurity.m; sourceTree = "<group>"; };
+		B569F112206A751600CE43BF /* BaseViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BaseViewController.h; sourceTree = "<group>"; };
+		B569F113206A751600CE43BF /* BaseViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BaseViewController.m; sourceTree = "<group>"; };
+		BC222F2EE27919658B285F1B /* Pods_SkycoinUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SkycoinUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA257ADD2B5F38B6AD38C2D3 /* Pods_Skycoin.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Skycoin.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D376973AB7D7ACA79BD63FE7 /* Pods-Skycoin.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Skycoin.release.xcconfig"; path = "Pods/Target Support Files/Pods-Skycoin/Pods-Skycoin.release.xcconfig"; sourceTree = "<group>"; };
+		DD124951205ECB59006A1D08 /* SendViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SendViewController.h; sourceTree = "<group>"; };
+		DD124952205ECB59006A1D08 /* SendViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SendViewController.m; sourceTree = "<group>"; };
+		DD124954205ECC46006A1D08 /* ReceiveViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ReceiveViewController.h; sourceTree = "<group>"; };
+		DD124955205ECC46006A1D08 /* ReceiveViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ReceiveViewController.m; sourceTree = "<group>"; };
+		DD12495720619E52006A1D08 /* SkyNodes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SkyNodes.h; sourceTree = "<group>"; };
+		DD1249582061A4B4006A1D08 /* SettingsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SettingsViewController.h; sourceTree = "<group>"; };
+		DD1249592061A4B4006A1D08 /* SettingsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SettingsViewController.m; sourceTree = "<group>"; };
+		DD12495C2062FC06006A1D08 /* Alerts.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Alerts.h; sourceTree = "<group>"; };
+		DD12495D2062FC06006A1D08 /* Alerts.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Alerts.m; sourceTree = "<group>"; };
+		DD124961206799E9006A1D08 /* Urls.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Urls.h; sourceTree = "<group>"; };
+		DD1249622067B03C006A1D08 /* TransactionsCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TransactionsCell.h; sourceTree = "<group>"; };
+		DD1249632067B03C006A1D08 /* TransactionsCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TransactionsCell.m; sourceTree = "<group>"; };
+		DD124965206AC598006A1D08 /* WelcomeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WelcomeViewController.h; sourceTree = "<group>"; };
+		DD124966206AC598006A1D08 /* WelcomeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WelcomeViewController.m; sourceTree = "<group>"; };
+		DD124968206E9C5B006A1D08 /* TransactionInfoViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TransactionInfoViewController.h; sourceTree = "<group>"; };
+		DD124969206E9C5B006A1D08 /* TransactionInfoViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TransactionInfoViewController.m; sourceTree = "<group>"; };
+		DD12496B20710165006A1D08 /* ViewUtils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewUtils.h; sourceTree = "<group>"; };
+		DD12496C20710165006A1D08 /* ViewUtils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewUtils.m; sourceTree = "<group>"; };
+		DD1656F021BEDBF500872072 /* AdvAddressCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AdvAddressCell.h; sourceTree = "<group>"; };
+		DD1656F121BEDBF500872072 /* AdvAddressCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AdvAddressCell.m; sourceTree = "<group>"; };
+		DD24BF122059AF940060AD70 /* Mobile.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Mobile.framework; sourceTree = "<group>"; };
+		DD2694942285F87F002760E4 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Main.strings"; sourceTree = "<group>"; };
+		DD2694962285F90C002760E4 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		DD2694982285F91E002760E4 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		DD38DB0E217FA7D5007D0CF7 /* Skycoin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Skycoin.entitlements; sourceTree = "<group>"; };
+		DD5D7A7A222C463A00CECBC8 /* CoinPaprikaService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoinPaprikaService.h; sourceTree = "<group>"; };
+		DD5D7A7B222C463A00CECBC8 /* CoinPaprikaService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoinPaprikaService.m; sourceTree = "<group>"; };
+		DD70C12E214FAFFA001352D0 /* Skycoin-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Skycoin-Bridging-Header.h"; sourceTree = "<group>"; };
+		DD91BE7221D940EA00FCB1C0 /* SQLiteUtils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SQLiteUtils.h; sourceTree = "<group>"; };
+		DD91BE7321D940EA00FCB1C0 /* SQLiteUtils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SQLiteUtils.m; sourceTree = "<group>"; };
+		DD91BE7521D953AB00FCB1C0 /* Sql.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Sql.h; sourceTree = "<group>"; };
+		DD91BE7621DE40F800FCB1C0 /* Bip21.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Bip21.h; sourceTree = "<group>"; };
+		DD91BE7721DE40F800FCB1C0 /* Bip21.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Bip21.m; sourceTree = "<group>"; };
+		DDA198A722B7DD610021B615 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Main.strings; sourceTree = "<group>"; };
+		DDA198A822B7DD610021B615 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		DDB9FCA1205991C300AA4B1C /* Skycoin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Skycoin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDB9FCA4205991C300AA4B1C /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		DDB9FCA5205991C300AA4B1C /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		DDB9FCA7205991C300AA4B1C /* StartViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = StartViewController.h; sourceTree = "<group>"; };
+		DDB9FCA8205991C300AA4B1C /* StartViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = StartViewController.m; sourceTree = "<group>"; };
+		DDB9FCAB205991C300AA4B1C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		DDB9FCAD205991C300AA4B1C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DDB9FCB0205991C300AA4B1C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		DDB9FCB2205991C300AA4B1C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DDB9FCB3205991C300AA4B1C /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		DDB9FCB9205991C300AA4B1C /* SkycoinTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SkycoinTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDB9FCBD205991C300AA4B1C /* WingsTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WingsTests.m; sourceTree = "<group>"; };
+		DDB9FCBF205991C300AA4B1C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DDB9FCC4205991C300AA4B1C /* SkycoinUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SkycoinUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDB9FCC8205991C300AA4B1C /* WingsUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WingsUITests.m; sourceTree = "<group>"; };
+		DDB9FCCA205991C300AA4B1C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DDC141BD21BD43830045C3FA /* AdvancedSendPageViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AdvancedSendPageViewController.h; sourceTree = "<group>"; };
+		DDC141BE21BD43830045C3FA /* AdvancedSendPageViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AdvancedSendPageViewController.m; sourceTree = "<group>"; };
+		DDC141C021BD44100045C3FA /* AdvancedAddressSelectViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AdvancedAddressSelectViewController.h; sourceTree = "<group>"; };
+		DDC141C121BD44100045C3FA /* AdvancedAddressSelectViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AdvancedAddressSelectViewController.m; sourceTree = "<group>"; };
+		DDC141C321BD443C0045C3FA /* AdvancedUtxoSelectViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AdvancedUtxoSelectViewController.h; sourceTree = "<group>"; };
+		DDC141C421BD443C0045C3FA /* AdvancedUtxoSelectViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AdvancedUtxoSelectViewController.m; sourceTree = "<group>"; };
+		DDC141C621BD44710045C3FA /* AdvancedConfigureOutputsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AdvancedConfigureOutputsViewController.h; sourceTree = "<group>"; };
+		DDC141C721BD44710045C3FA /* AdvancedConfigureOutputsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AdvancedConfigureOutputsViewController.m; sourceTree = "<group>"; };
+		DDC871C82076B4F8008E3E03 /* AddressDetailsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AddressDetailsViewController.h; sourceTree = "<group>"; };
+		DDC871C92076B4F8008E3E03 /* AddressDetailsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AddressDetailsViewController.m; sourceTree = "<group>"; };
+		DDC871CB2076B98B008E3E03 /* AddressTableViewCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AddressTableViewCell.h; sourceTree = "<group>"; };
+		DDC871CC2076B98B008E3E03 /* AddressTableViewCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AddressTableViewCell.m; sourceTree = "<group>"; };
+		DDD8F4D9205ADA2B00695080 /* WalletManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WalletManager.h; sourceTree = "<group>"; };
+		DDD8F4DA205ADA2B00695080 /* WalletManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WalletManager.m; sourceTree = "<group>"; };
+		DDD8F4E0205AEDEB00695080 /* Defines.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Defines.h; sourceTree = "<group>"; };
+		DDD8F4E2205B164300695080 /* WalletCellTableViewCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WalletCellTableViewCell.h; sourceTree = "<group>"; };
+		DDD8F4E3205B164300695080 /* WalletCellTableViewCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WalletCellTableViewCell.m; sourceTree = "<group>"; };
+		DDD8F4E5205C26A500695080 /* NewWalletViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NewWalletViewController.h; sourceTree = "<group>"; };
+		DDD8F4E6205C26A500695080 /* NewWalletViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NewWalletViewController.m; sourceTree = "<group>"; };
+		DDD8F4EB205C311800695080 /* WalletDetailsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WalletDetailsViewController.h; sourceTree = "<group>"; };
+		DDD8F4EC205C311800695080 /* WalletDetailsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WalletDetailsViewController.m; sourceTree = "<group>"; };
+		DDD8F4EF205E371600695080 /* Wallet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Wallet.h; sourceTree = "<group>"; };
+		DDD8F4F0205E371600695080 /* Wallet.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Wallet.m; sourceTree = "<group>"; };
+		DDD8F4F2205E3A2700695080 /* Address.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Address.h; sourceTree = "<group>"; };
+		DDD8F4F3205E3A2700695080 /* Address.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Address.m; sourceTree = "<group>"; };
+		DDD951F12123465C00280D85 /* SkyService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SkyService.h; sourceTree = "<group>"; };
+		DDD951F22123465C00280D85 /* SkyService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SkyService.m; sourceTree = "<group>"; };
+		DDD951F4212E886800280D85 /* InputsPackage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = InputsPackage.h; sourceTree = "<group>"; };
+		DDD951F5212E886800280D85 /* InputsPackage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = InputsPackage.m; sourceTree = "<group>"; };
+		DDD951F7212E8A6500280D85 /* TransactionInput.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TransactionInput.h; sourceTree = "<group>"; };
+		DDD951F8212E8A6500280D85 /* TransactionInput.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TransactionInput.m; sourceTree = "<group>"; };
+		DDD951FA212E8B0500280D85 /* Utxo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Utxo.h; sourceTree = "<group>"; };
+		DDD951FB212E8B0500280D85 /* Utxo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Utxo.m; sourceTree = "<group>"; };
+		DDD951FD212EDF4800280D85 /* TransactionOutput.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TransactionOutput.h; sourceTree = "<group>"; };
+		DDD951FE212EDF4800280D85 /* TransactionOutput.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TransactionOutput.m; sourceTree = "<group>"; };
+		DDD95203214268CF00280D85 /* skycoin_regular_italic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = skycoin_regular_italic.otf; sourceTree = "<group>"; };
+		DDD95204214268CF00280D85 /* skycoin_regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = skycoin_regular.otf; sourceTree = "<group>"; };
+		DDD95205214268CF00280D85 /* skycoin_bold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = skycoin_bold.otf; sourceTree = "<group>"; };
+		DDD95206214268CF00280D85 /* skycoin_bold_italic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = skycoin_bold_italic.otf; sourceTree = "<group>"; };
+		DDD95207214268CF00280D85 /* skycoin_light.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = skycoin_light.otf; sourceTree = "<group>"; };
+		DDD95208214268CF00280D85 /* skycoin_light_italic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = skycoin_light_italic.otf; sourceTree = "<group>"; };
+		DDD9520F2142928000280D85 /* CMCService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CMCService.h; sourceTree = "<group>"; };
+		DDD952102142928000280D85 /* CMCService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CMCService.m; sourceTree = "<group>"; };
+		DDD952122142978B00280D85 /* Preferences.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Preferences.h; sourceTree = "<group>"; };
+		DDD952132142978B00280D85 /* Preferences.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Preferences.m; sourceTree = "<group>"; };
+		DDDAD9B2215D04EC0045C404 /* QrPopup.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = QrPopup.xib; sourceTree = "<group>"; };
+		DDDAD9B5215D06190045C404 /* QrPopupView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QrPopupView.h; sourceTree = "<group>"; };
+		DDDAD9B6215D06190045C404 /* QrPopupView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = QrPopupView.m; sourceTree = "<group>"; };
+		DDFE504821C56FF000456E7C /* AdvancedUtxoCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AdvancedUtxoCell.h; sourceTree = "<group>"; };
+		DDFE504921C56FF000456E7C /* AdvancedUtxoCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AdvancedUtxoCell.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DDB9FC9E205991C300AA4B1C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD24BF132059AF940060AD70 /* Mobile.framework in Frameworks */,
+				75A298704378D590D528F1D4 /* Pods_Skycoin.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DDB9FCB6205991C300AA4B1C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA0F5932B8193F073C040354 /* libPods-WingsTests.a in Frameworks */,
+				3B4BEFE7D26E76EE39C69253 /* Pods_SkycoinTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DDB9FCC1205991C300AA4B1C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30D8C44079D6A6DF1BD08CC3 /* libPods-WingsUITests.a in Frameworks */,
+				9FE5FC20A94D5F306A5FB26B /* Pods_SkycoinUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		365E2C4E2411EB2AFA55D48F /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				82BF3B2090F0ADD7216C4937 /* Pods-Skycoin.debug.xcconfig */,
+				D376973AB7D7ACA79BD63FE7 /* Pods-Skycoin.release.xcconfig */,
+				0C61C7759EB40C0D5E9CA9E5 /* Pods-SkycoinTests.debug.xcconfig */,
+				7A6E919DDBB3DA734F4840DC /* Pods-SkycoinTests.release.xcconfig */,
+				8560D3CCC81B45785E819021 /* Pods-SkycoinUITests.debug.xcconfig */,
+				AFE9797522FBBA911616C7FA /* Pods-SkycoinUITests.release.xcconfig */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		B09071A09CDD13CC19975F08 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DD24BF122059AF940060AD70 /* Mobile.framework */,
+				2D171A277013D2A6B038E72E /* libPods-Wings.a */,
+				977B2FDFF2E0EDFEFD078820 /* libPods-WingsTests.a */,
+				3ECE4C2034ED8E6DF9AC6664 /* libPods-WingsUITests.a */,
+				CA257ADD2B5F38B6AD38C2D3 /* Pods_Skycoin.framework */,
+				452FB4148EBED93C3326712E /* Pods_SkycoinTests.framework */,
+				BC222F2EE27919658B285F1B /* Pods_SkycoinUITests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DD12495B2062FBD2006A1D08 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				DD12495C2062FC06006A1D08 /* Alerts.h */,
+				DD12495D2062FC06006A1D08 /* Alerts.m */,
+				B54B7D0A2068D035006C008F /* Formatter.h */,
+				B54B7D0B2068D035006C008F /* Formatter.m */,
+				B569F10F206A6DF700CE43BF /* AppSecurity.h */,
+				B569F110206A6DF700CE43BF /* AppSecurity.m */,
+				DD12496B20710165006A1D08 /* ViewUtils.h */,
+				DD12496C20710165006A1D08 /* ViewUtils.m */,
+				DDD952122142978B00280D85 /* Preferences.h */,
+				DDD952132142978B00280D85 /* Preferences.m */,
+				DD91BE7221D940EA00FCB1C0 /* SQLiteUtils.h */,
+				DD91BE7321D940EA00FCB1C0 /* SQLiteUtils.m */,
+				DD91BE7621DE40F800FCB1C0 /* Bip21.h */,
+				DD91BE7721DE40F800FCB1C0 /* Bip21.m */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		DD12495F20679914006A1D08 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				DDD951F12123465C00280D85 /* SkyService.h */,
+				DDD951F22123465C00280D85 /* SkyService.m */,
+				DDD9520F2142928000280D85 /* CMCService.h */,
+				DDD952102142928000280D85 /* CMCService.m */,
+				DD5D7A7A222C463A00CECBC8 /* CoinPaprikaService.h */,
+				DD5D7A7B222C463A00CECBC8 /* CoinPaprikaService.m */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		DDB9FC98205991C300AA4B1C = {
+			isa = PBXGroup;
+			children = (
+				DDB9FCA3205991C300AA4B1C /* Skycoin */,
+				DDB9FCBC205991C300AA4B1C /* SkycoinTests */,
+				DDB9FCC7205991C300AA4B1C /* SkycoinUITests */,
+				DDB9FCA2205991C300AA4B1C /* Products */,
+				365E2C4E2411EB2AFA55D48F /* Pods */,
+				B09071A09CDD13CC19975F08 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		DDB9FCA2205991C300AA4B1C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DDB9FCA1205991C300AA4B1C /* Skycoin.app */,
+				DDB9FCB9205991C300AA4B1C /* SkycoinTests.xctest */,
+				DDB9FCC4205991C300AA4B1C /* SkycoinUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DDB9FCA3205991C300AA4B1C /* Skycoin */ = {
+			isa = PBXGroup;
+			children = (
+				DD38DB0E217FA7D5007D0CF7 /* Skycoin.entitlements */,
+				DDDAD9B4215D05C30045C404 /* Views */,
+				DDD952022142687A00280D85 /* Resources */,
+				DD12495F20679914006A1D08 /* Network */,
+				DD12495B2062FBD2006A1D08 /* Utils */,
+				DDD8F4EE205E36FD00695080 /* Model */,
+				DDD8F4E1205B162500695080 /* TableCells */,
+				DDD8F4DF205AEDDD00695080 /* Config */,
+				DDD8F4D8205ADA0C00695080 /* Wallet */,
+				DDB9FCA4205991C300AA4B1C /* AppDelegate.h */,
+				DDB9FCA5205991C300AA4B1C /* AppDelegate.m */,
+				DDB9FCA7205991C300AA4B1C /* StartViewController.h */,
+				DDB9FCA8205991C300AA4B1C /* StartViewController.m */,
+				DDB9FCAA205991C300AA4B1C /* Main.storyboard */,
+				DDB9FCAD205991C300AA4B1C /* Assets.xcassets */,
+				DDB9FCAF205991C300AA4B1C /* LaunchScreen.storyboard */,
+				DDB9FCB2205991C300AA4B1C /* Info.plist */,
+				DDB9FCB3205991C300AA4B1C /* main.m */,
+				DDD8F4E5205C26A500695080 /* NewWalletViewController.h */,
+				DDD8F4E6205C26A500695080 /* NewWalletViewController.m */,
+				DDD8F4EB205C311800695080 /* WalletDetailsViewController.h */,
+				DDD8F4EC205C311800695080 /* WalletDetailsViewController.m */,
+				DD124951205ECB59006A1D08 /* SendViewController.h */,
+				DD124952205ECB59006A1D08 /* SendViewController.m */,
+				DD124954205ECC46006A1D08 /* ReceiveViewController.h */,
+				DD124955205ECC46006A1D08 /* ReceiveViewController.m */,
+				DD1249582061A4B4006A1D08 /* SettingsViewController.h */,
+				DD1249592061A4B4006A1D08 /* SettingsViewController.m */,
+				B569F112206A751600CE43BF /* BaseViewController.h */,
+				B569F113206A751600CE43BF /* BaseViewController.m */,
+				DD124965206AC598006A1D08 /* WelcomeViewController.h */,
+				DD124966206AC598006A1D08 /* WelcomeViewController.m */,
+				DD124968206E9C5B006A1D08 /* TransactionInfoViewController.h */,
+				DD124969206E9C5B006A1D08 /* TransactionInfoViewController.m */,
+				DDC871C82076B4F8008E3E03 /* AddressDetailsViewController.h */,
+				DDC871C92076B4F8008E3E03 /* AddressDetailsViewController.m */,
+				DD70C12E214FAFFA001352D0 /* Skycoin-Bridging-Header.h */,
+				DDDAD9B2215D04EC0045C404 /* QrPopup.xib */,
+				DDC141BD21BD43830045C3FA /* AdvancedSendPageViewController.h */,
+				DDC141BE21BD43830045C3FA /* AdvancedSendPageViewController.m */,
+				DDC141C021BD44100045C3FA /* AdvancedAddressSelectViewController.h */,
+				DDC141C121BD44100045C3FA /* AdvancedAddressSelectViewController.m */,
+				DDC141C321BD443C0045C3FA /* AdvancedUtxoSelectViewController.h */,
+				DDC141C421BD443C0045C3FA /* AdvancedUtxoSelectViewController.m */,
+				DDC141C621BD44710045C3FA /* AdvancedConfigureOutputsViewController.h */,
+				DDC141C721BD44710045C3FA /* AdvancedConfigureOutputsViewController.m */,
+			);
+			path = Skycoin;
+			sourceTree = "<group>";
+		};
+		DDB9FCBC205991C300AA4B1C /* SkycoinTests */ = {
+			isa = PBXGroup;
+			children = (
+				DDB9FCBD205991C300AA4B1C /* WingsTests.m */,
+				DDB9FCBF205991C300AA4B1C /* Info.plist */,
+			);
+			path = SkycoinTests;
+			sourceTree = "<group>";
+		};
+		DDB9FCC7205991C300AA4B1C /* SkycoinUITests */ = {
+			isa = PBXGroup;
+			children = (
+				DDB9FCC8205991C300AA4B1C /* WingsUITests.m */,
+				DDB9FCCA205991C300AA4B1C /* Info.plist */,
+			);
+			path = SkycoinUITests;
+			sourceTree = "<group>";
+		};
+		DDD8F4D8205ADA0C00695080 /* Wallet */ = {
+			isa = PBXGroup;
+			children = (
+				DDD8F4D9205ADA2B00695080 /* WalletManager.h */,
+				DDD8F4DA205ADA2B00695080 /* WalletManager.m */,
+				B54B7D0D2068D2B7006C008F /* WalletUtils.h */,
+				B54B7D0E2068D2B7006C008F /* WalletUtils.m */,
+			);
+			path = Wallet;
+			sourceTree = "<group>";
+		};
+		DDD8F4DF205AEDDD00695080 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				DDD8F4E0205AEDEB00695080 /* Defines.h */,
+				DD12495720619E52006A1D08 /* SkyNodes.h */,
+				DD124961206799E9006A1D08 /* Urls.h */,
+				DD91BE7521D953AB00FCB1C0 /* Sql.h */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		DDD8F4E1205B162500695080 /* TableCells */ = {
+			isa = PBXGroup;
+			children = (
+				DDD8F4E2205B164300695080 /* WalletCellTableViewCell.h */,
+				DDD8F4E3205B164300695080 /* WalletCellTableViewCell.m */,
+				DD1249622067B03C006A1D08 /* TransactionsCell.h */,
+				DD1249632067B03C006A1D08 /* TransactionsCell.m */,
+				DDC871CB2076B98B008E3E03 /* AddressTableViewCell.h */,
+				DDC871CC2076B98B008E3E03 /* AddressTableViewCell.m */,
+				DD1656F021BEDBF500872072 /* AdvAddressCell.h */,
+				DD1656F121BEDBF500872072 /* AdvAddressCell.m */,
+				DDFE504821C56FF000456E7C /* AdvancedUtxoCell.h */,
+				DDFE504921C56FF000456E7C /* AdvancedUtxoCell.m */,
+			);
+			path = TableCells;
+			sourceTree = "<group>";
+		};
+		DDD8F4EE205E36FD00695080 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				DDD8F4EF205E371600695080 /* Wallet.h */,
+				DDD8F4F0205E371600695080 /* Wallet.m */,
+				DDD8F4F2205E3A2700695080 /* Address.h */,
+				DDD8F4F3205E3A2700695080 /* Address.m */,
+				DDD951F4212E886800280D85 /* InputsPackage.h */,
+				DDD951F5212E886800280D85 /* InputsPackage.m */,
+				DDD951F7212E8A6500280D85 /* TransactionInput.h */,
+				DDD951F8212E8A6500280D85 /* TransactionInput.m */,
+				DDD951FA212E8B0500280D85 /* Utxo.h */,
+				DDD951FB212E8B0500280D85 /* Utxo.m */,
+				DDD951FD212EDF4800280D85 /* TransactionOutput.h */,
+				DDD951FE212EDF4800280D85 /* TransactionOutput.m */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		DDD952022142687A00280D85 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				DDD95206214268CF00280D85 /* skycoin_bold_italic.otf */,
+				DDD95205214268CF00280D85 /* skycoin_bold.otf */,
+				DDD95208214268CF00280D85 /* skycoin_light_italic.otf */,
+				DDD95207214268CF00280D85 /* skycoin_light.otf */,
+				DDD95203214268CF00280D85 /* skycoin_regular_italic.otf */,
+				DDD95204214268CF00280D85 /* skycoin_regular.otf */,
+				DD2694972285F90C002760E4 /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		DDDAD9B4215D05C30045C404 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DDDAD9B5215D06190045C404 /* QrPopupView.h */,
+				DDDAD9B6215D06190045C404 /* QrPopupView.m */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DDB9FCA0205991C300AA4B1C /* Skycoin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDB9FCCD205991C300AA4B1C /* Build configuration list for PBXNativeTarget "Skycoin" */;
+			buildPhases = (
+				58D58438BEAD51CD1A8E624C /* [CP] Check Pods Manifest.lock */,
+				DDB9FC9D205991C300AA4B1C /* Sources */,
+				DDB9FC9E205991C300AA4B1C /* Frameworks */,
+				DDB9FC9F205991C300AA4B1C /* Resources */,
+				DD370DCB205E94F800F6F23A /* ShellScript */,
+				8AF1D473976B386E7EC7CFC5 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Skycoin;
+			productName = Wings;
+			productReference = DDB9FCA1205991C300AA4B1C /* Skycoin.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DDB9FCB8205991C300AA4B1C /* SkycoinTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDB9FCD0205991C300AA4B1C /* Build configuration list for PBXNativeTarget "SkycoinTests" */;
+			buildPhases = (
+				CFE7B8F2C9549E67A383AB02 /* [CP] Check Pods Manifest.lock */,
+				DDB9FCB5205991C300AA4B1C /* Sources */,
+				DDB9FCB6205991C300AA4B1C /* Frameworks */,
+				DDB9FCB7205991C300AA4B1C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DDB9FCBB205991C300AA4B1C /* PBXTargetDependency */,
+			);
+			name = SkycoinTests;
+			productName = WingsTests;
+			productReference = DDB9FCB9205991C300AA4B1C /* SkycoinTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DDB9FCC3205991C300AA4B1C /* SkycoinUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDB9FCD3205991C300AA4B1C /* Build configuration list for PBXNativeTarget "SkycoinUITests" */;
+			buildPhases = (
+				1C3FB745537B9C900BB0595C /* [CP] Check Pods Manifest.lock */,
+				DDB9FCC0205991C300AA4B1C /* Sources */,
+				DDB9FCC1205991C300AA4B1C /* Frameworks */,
+				DDB9FCC2205991C300AA4B1C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DDB9FCC6205991C300AA4B1C /* PBXTargetDependency */,
+			);
+			name = SkycoinUITests;
+			productName = WingsUITests;
+			productReference = DDB9FCC4205991C300AA4B1C /* SkycoinUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DDB9FC99205991C300AA4B1C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0940;
+				ORGANIZATIONNAME = Skycoin;
+				TargetAttributes = {
+					DDB9FCA0205991C300AA4B1C = {
+						CreatedOnToolsVersion = 9.2;
+						LastSwiftMigration = 0940;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.DataProtection = {
+								enabled = 1;
+							};
+						};
+					};
+					DDB9FCB8205991C300AA4B1C = {
+						CreatedOnToolsVersion = 9.2;
+						ProvisioningStyle = Automatic;
+						TestTargetID = DDB9FCA0205991C300AA4B1C;
+					};
+					DDB9FCC3205991C300AA4B1C = {
+						CreatedOnToolsVersion = 9.2;
+						ProvisioningStyle = Automatic;
+						TestTargetID = DDB9FCA0205991C300AA4B1C;
+					};
+				};
+			};
+			buildConfigurationList = DDB9FC9C205991C300AA4B1C /* Build configuration list for PBXProject "Skycoin" */;
+			compatibilityVersion = "Xcode 8.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ja,
+			);
+			mainGroup = DDB9FC98205991C300AA4B1C;
+			productRefGroup = DDB9FCA2205991C300AA4B1C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DDB9FCA0205991C300AA4B1C /* Skycoin */,
+				DDB9FCB8205991C300AA4B1C /* SkycoinTests */,
+				DDB9FCC3205991C300AA4B1C /* SkycoinUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DDB9FC9F205991C300AA4B1C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DDB9FCB1205991C300AA4B1C /* LaunchScreen.storyboard in Resources */,
+				DD2694952285F90C002760E4 /* Localizable.strings in Resources */,
+				DDD95209214268D000280D85 /* skycoin_regular_italic.otf in Resources */,
+				DDD9520E214268D000280D85 /* skycoin_light_italic.otf in Resources */,
+				DDD9520C214268D000280D85 /* skycoin_bold_italic.otf in Resources */,
+				DDDAD9B3215D04EC0045C404 /* QrPopup.xib in Resources */,
+				DDD9520D214268D000280D85 /* skycoin_light.otf in Resources */,
+				DDD9520B214268D000280D85 /* skycoin_bold.otf in Resources */,
+				DDB9FCAE205991C300AA4B1C /* Assets.xcassets in Resources */,
+				DDB9FCAC205991C300AA4B1C /* Main.storyboard in Resources */,
+				DDD9520A214268D000280D85 /* skycoin_regular.otf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DDB9FCB7205991C300AA4B1C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DDB9FCC2205991C300AA4B1C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1C3FB745537B9C900BB0595C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SkycoinUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		58D58438BEAD51CD1A8E624C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Skycoin-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8AF1D473976B386E7EC7CFC5 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${SRCROOT}/Pods/Target Support Files/Pods-Skycoin/Pods-Skycoin-frameworks.sh",
+				"${BUILT_PRODUCTS_DIR}/AFNetworkActivityLogger/AFNetworkActivityLogger.framework",
+				"${BUILT_PRODUCTS_DIR}/AFNetworking/AFNetworking.framework",
+				"${BUILT_PRODUCTS_DIR}/BEMCheckBox/BEMCheckBox.framework",
+				"${BUILT_PRODUCTS_DIR}/DGRunkeeperSwitch/DGRunkeeperSwitch.framework",
+				"${BUILT_PRODUCTS_DIR}/MBProgressHUD/MBProgressHUD.framework",
+				"${BUILT_PRODUCTS_DIR}/PFNavigationDropdownMenu/PFNavigationDropdownMenu.framework",
+				"${BUILT_PRODUCTS_DIR}/SAMKeychain/SAMKeychain.framework",
+				"${BUILT_PRODUCTS_DIR}/TOPasscodeViewController/TOPasscodeViewController.framework",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/AFNetworkActivityLogger.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/AFNetworking.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/BEMCheckBox.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/DGRunkeeperSwitch.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/MBProgressHUD.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/PFNavigationDropdownMenu.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/SAMKeychain.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/TOPasscodeViewController.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Skycoin/Pods-Skycoin-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		CFE7B8F2C9549E67A383AB02 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SkycoinTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DD370DCB205E94F800F6F23A /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Fabric/run\" 88dd82551425eab97243ff07cb82f18b908ebb29 7d2012916a439e03d4af481e0ed744becd1ce5cf4cb9ec7800146ee3480d9aff\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DDB9FC9D205991C300AA4B1C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DDD952112142928000280D85 /* CMCService.m in Sources */,
+				DDB9FCA9205991C300AA4B1C /* StartViewController.m in Sources */,
+				B569F114206A751600CE43BF /* BaseViewController.m in Sources */,
+				DDD951FC212E8B0500280D85 /* Utxo.m in Sources */,
+				DD12495E2062FC06006A1D08 /* Alerts.m in Sources */,
+				DDFE504A21C56FF000456E7C /* AdvancedUtxoCell.m in Sources */,
+				DD12496D20710165006A1D08 /* ViewUtils.m in Sources */,
+				DD91BE7421D940EA00FCB1C0 /* SQLiteUtils.m in Sources */,
+				B54B7D0F2068D2B7006C008F /* WalletUtils.m in Sources */,
+				DD91BE7821DE40F800FCB1C0 /* Bip21.m in Sources */,
+				DDC871CD2076B98B008E3E03 /* AddressTableViewCell.m in Sources */,
+				DD1656F221BEDBF500872072 /* AdvAddressCell.m in Sources */,
+				DD124967206AC598006A1D08 /* WelcomeViewController.m in Sources */,
+				DDD951F32123465C00280D85 /* SkyService.m in Sources */,
+				DDD8F4E4205B164300695080 /* WalletCellTableViewCell.m in Sources */,
+				DDDAD9B7215D06190045C404 /* QrPopupView.m in Sources */,
+				DDC141C821BD44710045C3FA /* AdvancedConfigureOutputsViewController.m in Sources */,
+				DD5D7A7C222C463A00CECBC8 /* CoinPaprikaService.m in Sources */,
+				DDB9FCB4205991C300AA4B1C /* main.m in Sources */,
+				DD12496A206E9C5B006A1D08 /* TransactionInfoViewController.m in Sources */,
+				DDC141BF21BD43830045C3FA /* AdvancedSendPageViewController.m in Sources */,
+				DD1249642067B03C006A1D08 /* TransactionsCell.m in Sources */,
+				DDC141C521BD443C0045C3FA /* AdvancedUtxoSelectViewController.m in Sources */,
+				DDD952142142978B00280D85 /* Preferences.m in Sources */,
+				DD124956205ECC46006A1D08 /* ReceiveViewController.m in Sources */,
+				DDD951F6212E886800280D85 /* InputsPackage.m in Sources */,
+				DDD8F4DB205ADA2B00695080 /* WalletManager.m in Sources */,
+				DDD8F4F1205E371600695080 /* Wallet.m in Sources */,
+				B569F111206A6DF700CE43BF /* AppSecurity.m in Sources */,
+				DDD951F9212E8A6500280D85 /* TransactionInput.m in Sources */,
+				DDD8F4E7205C26A500695080 /* NewWalletViewController.m in Sources */,
+				B54B7D0C2068D035006C008F /* Formatter.m in Sources */,
+				DDC871CA2076B4F8008E3E03 /* AddressDetailsViewController.m in Sources */,
+				DDD8F4ED205C311800695080 /* WalletDetailsViewController.m in Sources */,
+				DDD8F4F4205E3A2700695080 /* Address.m in Sources */,
+				DDB9FCA6205991C300AA4B1C /* AppDelegate.m in Sources */,
+				DDD951FF212EDF4800280D85 /* TransactionOutput.m in Sources */,
+				DD124953205ECB59006A1D08 /* SendViewController.m in Sources */,
+				DD12495A2061A4B4006A1D08 /* SettingsViewController.m in Sources */,
+				DDC141C221BD44100045C3FA /* AdvancedAddressSelectViewController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DDB9FCB5205991C300AA4B1C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DDB9FCBE205991C300AA4B1C /* WingsTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DDB9FCC0205991C300AA4B1C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DDB9FCC9205991C300AA4B1C /* WingsUITests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DDB9FCBB205991C300AA4B1C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DDB9FCA0205991C300AA4B1C /* Skycoin */;
+			targetProxy = DDB9FCBA205991C300AA4B1C /* PBXContainerItemProxy */;
+		};
+		DDB9FCC6205991C300AA4B1C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DDB9FCA0205991C300AA4B1C /* Skycoin */;
+			targetProxy = DDB9FCC5205991C300AA4B1C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		DD2694972285F90C002760E4 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DD2694962285F90C002760E4 /* zh-Hans */,
+				DD2694982285F91E002760E4 /* en */,
+				DDA198A822B7DD610021B615 /* ja */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		DDB9FCAA205991C300AA4B1C /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DDB9FCAB205991C300AA4B1C /* Base */,
+				DD2694942285F87F002760E4 /* zh-Hans */,
+				DDA198A722B7DD610021B615 /* ja */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		DDB9FCAF205991C300AA4B1C /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DDB9FCB0205991C300AA4B1C /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		DDB9FCCB205991C300AA4B1C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		DDB9FCCC205991C300AA4B1C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DDB9FCCE205991C300AA4B1C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 82BF3B2090F0ADD7216C4937 /* Pods-Skycoin.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Skycoin/Skycoin.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = DC9JQUX7CW;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				INFOPLIST_FILE = Skycoin/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.skycoin.mobile-wallet.ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "Skycoin/Skycoin-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_SWIFT3_OBJC_INFERENCE = On;
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DDB9FCCF205991C300AA4B1C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D376973AB7D7ACA79BD63FE7 /* Pods-Skycoin.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = Skycoin/Skycoin.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = DC9JQUX7CW;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				INFOPLIST_FILE = Skycoin/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.skycoin.mobile-wallet.ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "Skycoin/Skycoin-Bridging-Header.h";
+				SWIFT_SWIFT3_OBJC_INFERENCE = On;
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DDB9FCD1205991C300AA4B1C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0C61C7759EB40C0D5E9CA9E5 /* Pods-SkycoinTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YV9QCNFAKT;
+				INFOPLIST_FILE = WingsTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.naveria.WingsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Skycoin.app/Skycoin";
+			};
+			name = Debug;
+		};
+		DDB9FCD2205991C300AA4B1C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7A6E919DDBB3DA734F4840DC /* Pods-SkycoinTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YV9QCNFAKT;
+				INFOPLIST_FILE = WingsTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.naveria.WingsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Skycoin.app/Skycoin";
+			};
+			name = Release;
+		};
+		DDB9FCD4205991C300AA4B1C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8560D3CCC81B45785E819021 /* Pods-SkycoinUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YV9QCNFAKT;
+				INFOPLIST_FILE = WingsUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.naveria.WingsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Wings;
+			};
+			name = Debug;
+		};
+		DDB9FCD5205991C300AA4B1C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AFE9797522FBBA911616C7FA /* Pods-SkycoinUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YV9QCNFAKT;
+				INFOPLIST_FILE = WingsUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.naveria.WingsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Wings;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DDB9FC9C205991C300AA4B1C /* Build configuration list for PBXProject "Skycoin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDB9FCCB205991C300AA4B1C /* Debug */,
+				DDB9FCCC205991C300AA4B1C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DDB9FCCD205991C300AA4B1C /* Build configuration list for PBXNativeTarget "Skycoin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDB9FCCE205991C300AA4B1C /* Debug */,
+				DDB9FCCF205991C300AA4B1C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DDB9FCD0205991C300AA4B1C /* Build configuration list for PBXNativeTarget "SkycoinTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDB9FCD1205991C300AA4B1C /* Debug */,
+				DDB9FCD2205991C300AA4B1C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DDB9FCD3205991C300AA4B1C /* Build configuration list for PBXNativeTarget "SkycoinUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDB9FCD4205991C300AA4B1C /* Debug */,
+				DDB9FCD5205991C300AA4B1C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DDB9FC99205991C300AA4B1C /* Project object */;
+}

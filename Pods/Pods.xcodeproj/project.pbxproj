@@ -1,0 +1,2622 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 48;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0143F2FA3E469B0B371E778C4B1EB6E7 /* UIProgressView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 824132A55DCFD0812D9427ACABCE79EE /* UIProgressView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		02ADFA38B86AD7A75E135DC914AEE2EA /* TOPasscodeSettingsKeypadView.m in Sources */ = {isa = PBXBuildFile; fileRef = 040369CF94EC77571E057B5E4BA88997 /* TOPasscodeSettingsKeypadView.m */; };
+		031CDE838615EE2DF60A56CAE28F3BD8 /* UIWebView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = D12A89410DCBEAB6577E2DAA6B4C1DE8 /* UIWebView+AFNetworking.m */; };
+		03BC7C44A0DD8215B92B20511FEABCE1 /* BEMCheckBox-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F0867B48EA7BA5B19B6C0312608D5474 /* BEMCheckBox-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		053AF7CCAD7AAA896B2CBE4E0AD05E5F /* UIImage+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 8D148BAE1764A86ACB7065248D2288BF /* UIImage+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		07C8EE04A636DE834A07661A61DC56AC /* TOPasscodeButtonLabel.h in Headers */ = {isa = PBXBuildFile; fileRef = 685C92CB06857CB214C52634DCEE585A /* TOPasscodeButtonLabel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		08E88902EDB5EF7D424C72B48FAA27A4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		0968524ED4DE8DF7834055C5B6089D72 /* MBProgressHUD-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4D0DBF2BA9F5C6461D9BBCFFD980D0CC /* MBProgressHUD-dummy.m */; };
+		0A829F7CABA02820CACDC876FD789821 /* TOPasscodeSettingsKeypadButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D15ADA66E21B2FAFFC80AE6C636E57B /* TOPasscodeSettingsKeypadButton.m */; };
+		0A91B5A44F56780B6B53D22ADAC9C8B4 /* Pods-SkycoinUITests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9D077BC3B65216B51E93505928AE8C17 /* Pods-SkycoinUITests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0FD973799CF59A0AB12070E4BE43A66F /* AFNetworkActivityLogger.h in Headers */ = {isa = PBXBuildFile; fileRef = 4FBAF62C625461F77006C45B7452E8AE /* AFNetworkActivityLogger.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		11A11DA0908B6517A5BCBE5A911E9E4D /* TOPasscodeViewController-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 215E81CF356893C57A9621C55D5B1122 /* TOPasscodeViewController-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		11F7599DAFD3D73F044A8E355201B05B /* TOPasscodeSettingsWarningLabel.h in Headers */ = {isa = PBXBuildFile; fileRef = 785120D157E9625106EF62F5DB4F0153 /* TOPasscodeSettingsWarningLabel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1209285FF8FE87016038F46AA0CAA10D /* UIButton+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = F87A8B67288109EEE3DB0DE8003DAC19 /* UIButton+AFNetworking.m */; };
+		129C66DAAE79038445E15E690D0B5D49 /* TOPasscodeVariableInputView.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D32779D448F5E3ADA10B1E4565E6DD2 /* TOPasscodeVariableInputView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		12FD15FA23F852E07034F739D952C580 /* Pods-Skycoin-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 53B95C26750A4078E61CA4BDEDC7D601 /* Pods-Skycoin-dummy.m */; };
+		18F57873BAE949F334DA9D57D020B121 /* BEMAnimationManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 59D161A85DEB9BBF0B9103E39159703B /* BEMAnimationManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1B950DD9863FAF991ED15350A4E0DAAF /* PFTableViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A3FC417089B13011E58A3A30F28423CD /* PFTableViewCell.m */; };
+		1E4448BCFFA8C82B8E7151B71EADB8A2 /* TOPasscodeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 63E6A7FFC8822E72CFB1055BFAF011C6 /* TOPasscodeViewController.m */; };
+		1F28ABA6699189C87CA17EFA88C8C9CF /* PFConfiguration.m in Sources */ = {isa = PBXBuildFile; fileRef = E75D3E52C928B1364970D32DA83A8289 /* PFConfiguration.m */; };
+		20909B18A454E0797F343764AD7FCA11 /* BEMCheckBoxGroup.m in Sources */ = {isa = PBXBuildFile; fileRef = 8B6E34AA5F8D7FF4EDCADE44286422FE /* BEMCheckBoxGroup.m */; };
+		20DA1F10250E18E306D92518F6812C31 /* AFAutoPurgingImageCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 810679877A8CE813F00C4AABDAADC07B /* AFAutoPurgingImageCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		23447FC732930D6B4C4B493F007BFF2E /* TOPasscodeVariableInputView.m in Sources */ = {isa = PBXBuildFile; fileRef = 14FD6EC3AC9DEA51CB3A695AE0558F9B /* TOPasscodeVariableInputView.m */; };
+		23EEA5B3DFE620AEDF97074DF86C173B /* AFURLSessionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 7E1CC6668E68B366F750C98DEFFE782C /* AFURLSessionManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2696E49A4C7D1B3A8CF9D2503B8D2BCF /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		27D7A8E2377473C92DDAF782475A6290 /* Pods-SkycoinTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 09B63761EEB95041C07FF38F0B66E40B /* Pods-SkycoinTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		28A794912ED1E06B05D96DF5ED0AED19 /* MBProgressHUD-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 6D0E2B15F3AE68A6D576B2F6335A74C0 /* MBProgressHUD-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		292F94EE2F4C23AD672BA94C0BCA5E29 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 807775E167F1B0355006FC634C959051 /* Security.framework */; };
+		2F8BDE2D4A6DA2E0A1CD760BE45B558E /* AFURLResponseSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = 718B63C010814B482BC545B9FC9E82E5 /* AFURLResponseSerialization.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2FFE1B8080CB5EE000DA69CA5DC8B643 /* AFNetworkActivityConsoleLogger.h in Headers */ = {isa = PBXBuildFile; fileRef = 3DC0A0D683C9D63E58C6E000302C1AC5 /* AFNetworkActivityConsoleLogger.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		318EF13764690C97B5FDCF7EC645DAD8 /* TOPasscodeSettingsViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3906934DC0362EAC9ED7A250780CDE96 /* TOPasscodeSettingsViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		33C3F3A545844A59D7382247947357C5 /* SAMKeychain-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 992FA61561B078D2329D93BAFB6E494D /* SAMKeychain-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3D10E1C8FB38C195219756B8EF403C79 /* PFConfiguration.h in Headers */ = {isa = PBXBuildFile; fileRef = 1F5BA5CCD5F5854C870B8E897B8B6050 /* PFConfiguration.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3DA39C78B32D5D405785AA1FB630BBF0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		3E1E6280B5EC0AC61DB1FCE2BAB89C3C /* TOPasscodeView.m in Sources */ = {isa = PBXBuildFile; fileRef = 74E71F65241B03E786195F241CAC4D53 /* TOPasscodeView.m */; };
+		3EE679252C26FE5A3816BDBE854387F5 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9BCE08BE77AB2657955467B5335C5F6B /* CoreGraphics.framework */; };
+		3F4B331558094E9EBADCB4BBE25519C0 /* BEMPathManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 825B5731C41C48AAA90E7B9EA86D1657 /* BEMPathManager.m */; };
+		4247E6DDD9CC7274B9B62FA9789788C1 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		431FB1D0613C1BCDCEECC6E561BB430A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		45558F94144D7848AC888141CABBB422 /* DGRunkeeperSwitch-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 02047367DC3078F1518EA6EF3BC0A147 /* DGRunkeeperSwitch-dummy.m */; };
+		49A383CC663DE2E32543F1C270C134A3 /* TOPasscodeSettingsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DA96000ECC7CCF1C38093E8F94B0E62A /* TOPasscodeSettingsViewController.m */; };
+		4AB3AF5FB2716A625141BC0D72F55A17 /* PFNavigationDropdownMenu.bundle in Resources */ = {isa = PBXBuildFile; fileRef = F517D0CA1DC80DE911AF85CEFC4F41D7 /* PFNavigationDropdownMenu.bundle */; };
+		4AB9A9609DEA9445FD552B7CDF372464 /* TOPasscodeViewControllerAnimatedTransitioning.m in Sources */ = {isa = PBXBuildFile; fileRef = AD24D3D89442F5F753CC056581ED373D /* TOPasscodeViewControllerAnimatedTransitioning.m */; };
+		4AF5C5731B48666BF04DD69C17700981 /* SAMKeychainQuery.h in Headers */ = {isa = PBXBuildFile; fileRef = 140B4AC7DBB421D5391B853F1EA0F058 /* SAMKeychainQuery.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		51A43CA978C0BD9E1238C715D3F5C0F3 /* PFTableView.h in Headers */ = {isa = PBXBuildFile; fileRef = 0F38BA2184895C1FD03C22B8B5FC794D /* PFTableView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		526E68F3AD0F0F6866120BB5DD189C73 /* PFNavigationDropdownMenu-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4457F7F84BA14BF3AC1DD83DADCBF943 /* PFNavigationDropdownMenu-dummy.m */; };
+		547F80060E6B9D3210A75AA11E21A966 /* UIButton+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 1C9A0713078033F9C743B6825B83A271 /* UIButton+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		55C2200FCC7A7DCAAB394F3A15D4F62B /* TOPasscodeKeypadView.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B9E10E20647A255C42D0F6A1511F3A9 /* TOPasscodeKeypadView.m */; };
+		55C3FD209EAC0786EA2CC9D544637C92 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 807775E167F1B0355006FC634C959051 /* Security.framework */; };
+		55CF856B8BA12BB2472B08B6D5D9125A /* BEMCheckBox.m in Sources */ = {isa = PBXBuildFile; fileRef = 740BA1E8A2A4707A56A31D4A0FD64F8E /* BEMCheckBox.m */; };
+		5A2A79CD62ACCE2A82455FC202F7E13D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		5AB5EE990D03EA583BF8404EB12B4125 /* SAMKeychain.m in Sources */ = {isa = PBXBuildFile; fileRef = 5238E9A08623217FD5535F50B43DB40B /* SAMKeychain.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
+		5B954E13F80CEBF0185E307CFC35449C /* TOPasscodeCircleButton.m in Sources */ = {isa = PBXBuildFile; fileRef = C87857D4F5F98EDEFC306DCF0419D48C /* TOPasscodeCircleButton.m */; };
+		5E6668D9B437F840FF73D6F48DF43E8C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		5ED16392B78D05DAC5EDEDB911E85CD8 /* AFNetworking-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B73BC98E71EE50952A23C4D396F81F9 /* AFNetworking-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5F0BBED22FA4F8F2EF461F8A7D198D43 /* Pods-Skycoin-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9CBEFA1FB1BA7A67C54C3CB3C95DCEE4 /* Pods-Skycoin-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		634F620280F8F15BA98098CFE21C246D /* TOPasscodeViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 6D5C01DD927424E5D1364DC0F6E24310 /* TOPasscodeViewController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		65DD8662C9BFD7FA013477CA4C57E8E9 /* AFNetworkActivityIndicatorManager.h in Headers */ = {isa = PBXBuildFile; fileRef = C6DE798EF733BEF41A6FE3CDD5E1761F /* AFNetworkActivityIndicatorManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6708C7E717C51D55660D338E33A52D30 /* TOPasscodeInputField.h in Headers */ = {isa = PBXBuildFile; fileRef = BFC5434700C731CD0149F15A97DDFFFC /* TOPasscodeInputField.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6CC7A49CA28D561B43225B2D36F20702 /* PFNavigationDropdownMenu.h in Headers */ = {isa = PBXBuildFile; fileRef = C92572E048F3F700D69039091F69C029 /* PFNavigationDropdownMenu.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6ED3B5E37C524B7515FD1887BAF98A44 /* UIImageView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 8D6A6B0C804580867771FBF7BBB97CF6 /* UIImageView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		704A352B53855CF509B22D10F2E5870B /* TOPasscodeFixedInputView.h in Headers */ = {isa = PBXBuildFile; fileRef = 1A295322B002934463F3FD5A3F4F38A5 /* TOPasscodeFixedInputView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		72BF7C29D676CF417060D3C91C24617D /* AFURLResponseSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = 296973225685CCB1119D5F52B0B6847A /* AFURLResponseSerialization.m */; };
+		7605854AED32F6A040C1FE084774546E /* AFNetworkActivityConsoleLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 34A9DD4A6E0B5CFF15737E7ECD44FF01 /* AFNetworkActivityConsoleLogger.m */; };
+		79D6E2C4C6DB58C4C4C05F2D22EC4402 /* TOPasscodeFixedInputView.m in Sources */ = {isa = PBXBuildFile; fileRef = 003A69EFB6605BD664CF145C002832C2 /* TOPasscodeFixedInputView.m */; };
+		7AD91D1B25129B137D381C90960524F5 /* TOPasscodeView.h in Headers */ = {isa = PBXBuildFile; fileRef = 4FFD60A6B96E29030B4557FD0DDBB473 /* TOPasscodeView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7C0F3432ED31086053F6A665DF6A1896 /* TOPasscodeViewContentLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 7BF373115BC5DC507FC6DDDCE0FF546E /* TOPasscodeViewContentLayout.m */; };
+		7CDE8636960541C019000064469A424B /* UIProgressView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 29F410FB8CAACDBC68B65A8814CD57AE /* UIProgressView+AFNetworking.m */; };
+		7DBF655E17BAF745109A0D1D80E354A1 /* AFImageDownloader.m in Sources */ = {isa = PBXBuildFile; fileRef = 0933215DB2F6ED9C2E1280572191AA75 /* AFImageDownloader.m */; };
+		7DCFE74BE9CA95DBF10D4DADFFEAF690 /* TOPasscodeViewContentLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = DC434C69E147FA1EEDB4CF83E3F504A3 /* TOPasscodeViewContentLayout.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		826ECDC36953A0FC79F7A66FB3C4A19F /* TOSettingsKeypadImage.h in Headers */ = {isa = PBXBuildFile; fileRef = DEAFF8BF3F8FDE8CD62013B48A4DEF5C /* TOSettingsKeypadImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		897C38C8E3C31950E2E93A4D6937CCC4 /* MBProgressHUD.m in Sources */ = {isa = PBXBuildFile; fileRef = DF25052C78019C1A5E41747D36C745F5 /* MBProgressHUD.m */; };
+		8A6B44636886520707544BC52CCD2ABF /* BEMPathManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 2908383A431FB449374AF77AD0F7A98B /* BEMPathManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		921EAD8CA818116DF40A71D465B3211C /* TOPasscodeSettingsWarningLabel.m in Sources */ = {isa = PBXBuildFile; fileRef = FAF097F918A9B4F9FBE999BC6184A7B7 /* TOPasscodeSettingsWarningLabel.m */; };
+		9407CD6EBA0162A0C82C03EF446067F2 /* AFURLSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 51DEC46AFB8F5CFEC433D0A634C1B796 /* AFURLSessionManager.m */; };
+		977E7B781F677165977FAD748469B43A /* AFHTTPSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F067515298B4486A54F9623766BFC773 /* AFHTTPSessionManager.m */; };
+		978792B9BDC957E6CF59CC6D18FD0FCF /* PFNavigationDropdownMenu.m in Sources */ = {isa = PBXBuildFile; fileRef = DE6DBA8BB435EF454B215BB98F9D9777 /* PFNavigationDropdownMenu.m */; };
+		984575DA91A86F1E2B692C5B694F25DB /* TOPasscodeCircleImage.m in Sources */ = {isa = PBXBuildFile; fileRef = 97E65B3FDF9B7D2B49D713942FEB3976 /* TOPasscodeCircleImage.m */; };
+		99E364E1DAD4FC5E65CEF123817E4136 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		9A5283F73B60719E51EFB969A5F4B550 /* SAMKeychain.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 970EB8ED70E22FF975820168AF7F2D6F /* SAMKeychain.bundle */; };
+		9A8BC36CCD3769C0DCEB4213A5019BB7 /* BEMCheckBox.h in Headers */ = {isa = PBXBuildFile; fileRef = D386C15DE37BACB902C8523C174A88E5 /* BEMCheckBox.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9CF55DDEA94FB9BFDE90AADF77AD3D21 /* AFURLRequestSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = 456836A4958046E3A2EE2604A36B3485 /* AFURLRequestSerialization.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9E7B93D357DB052D1B367A32B49A3994 /* AFNetworking.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1C50DFA32EF114444A5E8C6855F749B5 /* AFNetworking.framework */; };
+		9EB5F845ACCC80513513D70194663D39 /* UIImageView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 0DC1CC2AE63EEAD4BF9148EE6164F4CC /* UIImageView+AFNetworking.m */; };
+		A081FE9B916379E2DCEDBD0B9E7B6FDA /* TOPasscodeButtonLabel.m in Sources */ = {isa = PBXBuildFile; fileRef = D6B628028F348CD34C53735DE807F43E /* TOPasscodeButtonLabel.m */; };
+		A190EC605E56F1BE16E6BAAE8A6470C3 /* TOPasscodeViewControllerConstants.h in Headers */ = {isa = PBXBuildFile; fileRef = 06E48C3C31423EE17BCD46C96F26540A /* TOPasscodeViewControllerConstants.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A219552E1F36016A542B31C2222B57DC /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 085F79214751268AE692BCBBE3B3AC38 /* UIKit.framework */; };
+		A4ABF840ADF82B025B30E7364A9D9A98 /* DGRunkeeperSwitch-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = DB72FC4B35132869DEC678F719A8CEDB /* DGRunkeeperSwitch-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A4CEE3F4E6C7F03C55FC2359FA22E23B /* TOPasscodeSettingsKeypadButton.h in Headers */ = {isa = PBXBuildFile; fileRef = 1055FDA0B8E3AC1807E4D88C7867073D /* TOPasscodeSettingsKeypadButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A5BC45CF5407773ADF00ABEA8BA0BC58 /* AFImageDownloader.h in Headers */ = {isa = PBXBuildFile; fileRef = FB6C0AF77FB65A6B74F45E66E323BC9D /* AFImageDownloader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A5BF8DBDD8660DBCFE712657F3D82BDA /* MBProgressHUD.h in Headers */ = {isa = PBXBuildFile; fileRef = 7B78B634D3C2BC16734093BB04CA917D /* MBProgressHUD.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A6564EA8B2E29918E25884160B082CE2 /* AFSecurityPolicy.m in Sources */ = {isa = PBXBuildFile; fileRef = DF2B26EDFF5BB3B7F0F629040676B03D /* AFSecurityPolicy.m */; };
+		A7D3D4300996321282B816FC309EDCC2 /* TOPasscodeViewControllerAnimatedTransitioning.h in Headers */ = {isa = PBXBuildFile; fileRef = DD32A64F949F3110476041E435D853B9 /* TOPasscodeViewControllerAnimatedTransitioning.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A80BA46B97BD1273DAA97821F4DFB963 /* BEMCheckBox-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = ED3AB708A4504F3F0990086D05C40FC0 /* BEMCheckBox-dummy.m */; };
+		ABBA47778DCFFF853A2786255C7C987A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		ABCB1FEFD2F8A17E42EB8E2066BA2403 /* AFNetworkActivityLogger-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 63FFD46FC3A2CC882F333BB32E026BB2 /* AFNetworkActivityLogger-dummy.m */; };
+		AC08ACC8E35090E01239B8163297A0EA /* BEMCheckBoxGroup.h in Headers */ = {isa = PBXBuildFile; fileRef = 59BC53FBE756A3EDCA7CF2E30B5C2030 /* BEMCheckBoxGroup.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AC492A322D5E5A47FCC720AE18049DD6 /* PFNavigationDropdownMenu-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 873AE917431B0DC86E44141C636B26E5 /* PFNavigationDropdownMenu-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AF2AE203B3D47418C2BBB0BCFEBEB4ED /* UIActivityIndicatorView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 09E43BC6915E2A8EF9894DB026915162 /* UIActivityIndicatorView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B0A570116DED69B38C5AB089C1C9A31F /* SAMKeychainQuery.m in Sources */ = {isa = PBXBuildFile; fileRef = 64839A15F8C1D3F823C8F4F73E1950F1 /* SAMKeychainQuery.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
+		B14629B322C9358D0DEEAD36525E574D /* AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 0AF7FC32A8BE6BA90CE996E6652AE1E0 /* AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B215AADEC5A18E811A44181D6723B2D6 /* MobileCoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A166D1CF70BED863053880F4113A197 /* MobileCoreServices.framework */; };
+		B27937372F0FB5CD467A5C1D8422A169 /* TOPasscodeCircleButton.h in Headers */ = {isa = PBXBuildFile; fileRef = ECE20B8F14C04D7B935CAE844982D0D5 /* TOPasscodeCircleButton.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B57C019E1B54A5ECCDAB02D72D0D008C /* TOPasscodeViewController-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B32B0BA2BED54472B534F67FC200BAB0 /* TOPasscodeViewController-dummy.m */; };
+		B8842D15B2D1D7805B47EB94E147ACA3 /* AFSecurityPolicy.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B52FC62007C1246BCF514E16B72F5EA /* AFSecurityPolicy.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B8D0CB4E4925A5AFE97D1EBF27F21E1B /* TOPasscodeCircleView.m in Sources */ = {isa = PBXBuildFile; fileRef = 465E25AF2CED441A733786BBB75E69D6 /* TOPasscodeCircleView.m */; };
+		BF5BB6C5CBF58128AE6C9AA5950F2AB1 /* BEMAnimationManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 875E71D03E844B623CE86B83A4F606E4 /* BEMAnimationManager.m */; };
+		BFB54BB84CC5D99955D41704AC15F1CE /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7E395A5633F7B89561AE0C90FC1929C7 /* SystemConfiguration.framework */; };
+		BFE4BEE0717BFD9577868C65138409AE /* TOPasscodeSettingsKeypadView.h in Headers */ = {isa = PBXBuildFile; fileRef = 8FA212F189B90D7732F82E29CA41D42A /* TOPasscodeSettingsKeypadView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C03107438C2600471ABE91009090893F /* PFTableViewCell.h in Headers */ = {isa = PBXBuildFile; fileRef = 4FE56C87FFD3539B516BCC501C79C513 /* PFTableViewCell.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C1F56DB0B2FBB5BCC040EF57B0DB4F5B /* UIWebView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = ED5061F103791FF6F1A1428CF5CDCC36 /* UIWebView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C4968D3D4BAFB3E0558B256070AA776C /* AFURLRequestSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = FCB7E5CE911DE6A7D8D64F68C8D71068 /* AFURLRequestSerialization.m */; };
+		C557E158B337693A808863105BCE3E12 /* TOPasscodeCircleView.h in Headers */ = {isa = PBXBuildFile; fileRef = 5FA067DDA59EE40B9F885FBF32D5D864 /* TOPasscodeCircleView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C7074404183E9317213CB3C7860569F3 /* AFNetworking-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = A2873ACB28FE1378BDF23CD7683E104B /* AFNetworking-dummy.m */; };
+		C75A22E87883424E03DB5D9D7A31F9CB /* TOSettingsKeypadImage.m in Sources */ = {isa = PBXBuildFile; fileRef = FF48397156E8580033D64D4FC4AD3D11 /* TOSettingsKeypadImage.m */; };
+		C85E4FAD3290D93E51793861AE9B68B8 /* PFTableCellContentView.h in Headers */ = {isa = PBXBuildFile; fileRef = F43DD7378BC08BF74C9CDBC376ACF5B7 /* PFTableCellContentView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C8D6FB787214AD78427EA65F267498BD /* UIKit+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 5876B3B18347BC68AC21AD79B57EACA5 /* UIKit+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CE95FBFE6EAF3F2746263FBF94F3117B /* AFAutoPurgingImageCache.m in Sources */ = {isa = PBXBuildFile; fileRef = A2FF82329E859FE920FC387BD408A3B6 /* AFAutoPurgingImageCache.m */; };
+		CF90EA06B678050BF3E6FC7722A8BF6C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		D95862BDE214A4E6E27A8C9B70FBE745 /* Pods-SkycoinTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D8BE9C5E558C944EEF05847439C84BA /* Pods-SkycoinTests-dummy.m */; };
+		DA0119DF0EBDD88540E28B637FDD4FF2 /* UIRefreshControl+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = E7134F373632A6EDC2DA693A8468CC8D /* UIRefreshControl+AFNetworking.m */; };
+		DD7B174E0451F8FCAC959AB9E1013A7C /* TOPasscodeKeypadView.h in Headers */ = {isa = PBXBuildFile; fileRef = BDDF9F72AA45F8429038C22D5E82809F /* TOPasscodeKeypadView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DE62BFFD0A525194BC084F9EDD854228 /* AFNetworkActivityLogger-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = FA9AB59598A1EB3BCEA142A0A2684230 /* AFNetworkActivityLogger-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E189F74F2BFA4F2B908269E24C3387E9 /* UIRefreshControl+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = F2A0EBB388DE6EBCD8CD079E275A2920 /* UIRefreshControl+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E18D16EE879E8283EDE627FEC4D6153F /* PFTableView.m in Sources */ = {isa = PBXBuildFile; fileRef = 64C842E732FD85CA47DB0FF027EF7EBC /* PFTableView.m */; };
+		E4A09985A4D5BE15F2F670CA047A0D53 /* AFNetworkReachabilityManager.m in Sources */ = {isa = PBXBuildFile; fileRef = E26F12A44A374811DEDA555E858ECF06 /* AFNetworkReachabilityManager.m */; };
+		E4FB61D1FE5B8C685CD35A30C5797AB2 /* SAMKeychain.h in Headers */ = {isa = PBXBuildFile; fileRef = 1CBB49B6AC63BFD45FFBCCA09B0881BC /* SAMKeychain.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E54036BF03CE1FA52632DE6E50539CC6 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */; };
+		E86A29676433A94894524DDC3B6DBC8F /* DGRunkeeperSwitch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0997D87A17E26BED15CE613B296E2E4C /* DGRunkeeperSwitch.swift */; };
+		E9AA23E63F5A9CDCBC7098264BF7074A /* AFHTTPSessionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = AB4B5EF140149F156E8241F5B0EA5219 /* AFHTTPSessionManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EC92C790DC7CC42095BBCD830382601B /* AFNetworkActivityLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 4427E4624EDD26A95799D196D0E05D72 /* AFNetworkActivityLogger.m */; };
+		EEF01B3C9BD6EB7A950228D2371230FE /* UIActivityIndicatorView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = A646DD684F3A9EE5DB29E02FB6CBD635 /* UIActivityIndicatorView+AFNetworking.m */; };
+		EEF44A425064CEC9B06E6222CDA5945F /* Pods-SkycoinUITests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D657EF68A5AF589BDF90C93C9017F9C /* Pods-SkycoinUITests-dummy.m */; };
+		EFF00C12F5CBB6C4123B2AE334CB569A /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 64F3955A046A7873C73DC0B712DA51E9 /* QuartzCore.framework */; };
+		F0EF41A40D4958B7CCEC8768764C5F4F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9BCE08BE77AB2657955467B5335C5F6B /* CoreGraphics.framework */; };
+		F298DF234C3DE7DE8E0C5D57CDEAC3D6 /* TOPasscodeCircleImage.h in Headers */ = {isa = PBXBuildFile; fileRef = CF1B510E07196BB911E2A3FD07C5B324 /* TOPasscodeCircleImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F58199795CE8B4051F072B1BA58737A4 /* PFTableCellContentView.m in Sources */ = {isa = PBXBuildFile; fileRef = E9F8BD2C965CC70EA1143231CA13318D /* PFTableCellContentView.m */; };
+		F7A72C33EAC732BE9FA3ED266BE10521 /* AFNetworkActivityIndicatorManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 74CA8EA155804120092A5DD56B7CCF2F /* AFNetworkActivityIndicatorManager.m */; };
+		FB83043CF9F98B015DC3C0E2FEC1DB1E /* TOPasscodeInputField.m in Sources */ = {isa = PBXBuildFile; fileRef = C93EBC763A46AAEBA50365D01256017B /* TOPasscodeInputField.m */; };
+		FC894FCA459FDCF7DAA168E65D285367 /* AFNetworkActivityLoggerProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = E09980F70F18EE7A16C761DE8DC9E6EB /* AFNetworkActivityLoggerProtocol.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FE5B45AFF1D71F3E6358D84E83E881D4 /* AFNetworkReachabilityManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 08D7B6EA81628AFB2057C4FA0A51A853 /* AFNetworkReachabilityManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FEB3C5829068F611D83E262F90AC6FBF /* SAMKeychain-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F45291CA39B0E5E28B7872759FE69483 /* SAMKeychain-dummy.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0C013518D67DE26ACA96886A72C6798F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1F710490558E3CB8EC293EFB99A8C2A1;
+			remoteInfo = TOPasscodeViewController;
+		};
+		1B9ECA407F1D56BBA9C8DFC63574BC4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 41FA54D12162DAD51D02FC58A2CD5034;
+			remoteInfo = MBProgressHUD;
+		};
+		236B7EAA833B8C2E2BC60DF19A156AB7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B25474DF50658971279CADB4829DAD9F;
+			remoteInfo = AFNetworkActivityLogger;
+		};
+		5A24F5099CD92808B048C915D4AB8BB1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3E900D4FC5E2FBE2B8E22A913BFD58EA;
+			remoteInfo = SAMKeychain;
+		};
+		A1C777E5629657A371885C7BE67E5C20 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AED57AA83A1A926E386E1AE631FB00E1;
+			remoteInfo = PFNavigationDropdownMenu;
+		};
+		A365949CAC6D27BFDA35ABC142F2E6D0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1B2ECD4D8D99A13A37754025DADAEAB;
+			remoteInfo = "Pods-Skycoin";
+		};
+		AF595A8951D659202C61779941F8F65E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1B2ECD4D8D99A13A37754025DADAEAB;
+			remoteInfo = "Pods-Skycoin";
+		};
+		B81D4C46607A842391193CCFEEB345B2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BC19A72FB7D1DB0B2CC5F6C5CF2400F4;
+			remoteInfo = BEMCheckBox;
+		};
+		C9108AB3DAF84B79156D822E6E63D60F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 91EA7F837976530F9A53975F9CB05F79;
+			remoteInfo = AFNetworking;
+		};
+		E8A0F765FCA90120E106A080E4E2B88C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 91EA7F837976530F9A53975F9CB05F79;
+			remoteInfo = AFNetworking;
+		};
+		ED26FA21CC0979D5D7F089EF884331EF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6201897E03F1CF81B18D371B6BEA2CB;
+			remoteInfo = DGRunkeeperSwitch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0022981A003FCE69078ACE4BDD30A684 /* Pods-SkycoinTests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SkycoinTests-frameworks.sh"; sourceTree = "<group>"; };
+		003A69EFB6605BD664CF145C002832C2 /* TOPasscodeFixedInputView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeFixedInputView.m; path = TOPasscodeViewController/Views/Shared/TOPasscodeFixedInputView.m; sourceTree = "<group>"; };
+		01212C79D34A14EE9EC9DF774AC0A874 /* Pods-SkycoinTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SkycoinTests.debug.xcconfig"; sourceTree = "<group>"; };
+		02047367DC3078F1518EA6EF3BC0A147 /* DGRunkeeperSwitch-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "DGRunkeeperSwitch-dummy.m"; sourceTree = "<group>"; };
+		02BC7E83781E631A60E5366DF1E2F765 /* DGRunkeeperSwitch.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = DGRunkeeperSwitch.framework; path = DGRunkeeperSwitch.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		02CBD07A59E5638321B89ACA0996DBE1 /* Pods-Skycoin-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-Skycoin-acknowledgements.markdown"; sourceTree = "<group>"; };
+		040369CF94EC77571E057B5E4BA88997 /* TOPasscodeSettingsKeypadView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeSettingsKeypadView.m; path = TOPasscodeViewController/Views/Settings/TOPasscodeSettingsKeypadView.m; sourceTree = "<group>"; };
+		05267D7EA0AADF957C07E44BA7B2466C /* Pods-SkycoinTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SkycoinTests-acknowledgements.plist"; sourceTree = "<group>"; };
+		06E48C3C31423EE17BCD46C96F26540A /* TOPasscodeViewControllerConstants.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeViewControllerConstants.h; path = TOPasscodeViewController/Supporting/TOPasscodeViewControllerConstants.h; sourceTree = "<group>"; };
+		085F79214751268AE692BCBBE3B3AC38 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS11.3.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		0876660615AEC0616954B331253CF6F9 /* AFNetworking.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = AFNetworking.framework; path = AFNetworking.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		08D7B6EA81628AFB2057C4FA0A51A853 /* AFNetworkReachabilityManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkReachabilityManager.h; path = AFNetworking/AFNetworkReachabilityManager.h; sourceTree = "<group>"; };
+		0933215DB2F6ED9C2E1280572191AA75 /* AFImageDownloader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFImageDownloader.m; path = "UIKit+AFNetworking/AFImageDownloader.m"; sourceTree = "<group>"; };
+		0997D87A17E26BED15CE613B296E2E4C /* DGRunkeeperSwitch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DGRunkeeperSwitch.swift; path = DGRunkeeperSwitch/DGRunkeeperSwitch.swift; sourceTree = "<group>"; };
+		09B63761EEB95041C07FF38F0B66E40B /* Pods-SkycoinTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SkycoinTests-umbrella.h"; sourceTree = "<group>"; };
+		09C4C29070A7BE002570BAD2F300291B /* Pods-SkycoinTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SkycoinTests.modulemap"; sourceTree = "<group>"; };
+		09E43BC6915E2A8EF9894DB026915162 /* UIActivityIndicatorView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIActivityIndicatorView+AFNetworking.h"; path = "UIKit+AFNetworking/UIActivityIndicatorView+AFNetworking.h"; sourceTree = "<group>"; };
+		0AF7FC32A8BE6BA90CE996E6652AE1E0 /* AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworking.h; path = AFNetworking/AFNetworking.h; sourceTree = "<group>"; };
+		0DC1CC2AE63EEAD4BF9148EE6164F4CC /* UIImageView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImageView+AFNetworking.m"; path = "UIKit+AFNetworking/UIImageView+AFNetworking.m"; sourceTree = "<group>"; };
+		0F38BA2184895C1FD03C22B8B5FC794D /* PFTableView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = PFTableView.h; path = Classes/PFTableView.h; sourceTree = "<group>"; };
+		1055FDA0B8E3AC1807E4D88C7867073D /* TOPasscodeSettingsKeypadButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeSettingsKeypadButton.h; path = TOPasscodeViewController/Views/Settings/TOPasscodeSettingsKeypadButton.h; sourceTree = "<group>"; };
+		140B4AC7DBB421D5391B853F1EA0F058 /* SAMKeychainQuery.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SAMKeychainQuery.h; path = Sources/SAMKeychainQuery.h; sourceTree = "<group>"; };
+		14FD6EC3AC9DEA51CB3A695AE0558F9B /* TOPasscodeVariableInputView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeVariableInputView.m; path = TOPasscodeViewController/Views/Shared/TOPasscodeVariableInputView.m; sourceTree = "<group>"; };
+		189B85D13BBAEE1FB2984479494709EB /* Pods-SkycoinUITests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SkycoinUITests-frameworks.sh"; sourceTree = "<group>"; };
+		1A295322B002934463F3FD5A3F4F38A5 /* TOPasscodeFixedInputView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeFixedInputView.h; path = TOPasscodeViewController/Views/Shared/TOPasscodeFixedInputView.h; sourceTree = "<group>"; };
+		1AABCE2657FC19038E77DF5F082CBA49 /* Crashlytics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Crashlytics.framework; path = iOS/Crashlytics.framework; sourceTree = "<group>"; };
+		1AB006891A1B7E2D4524F6CAADAD12D9 /* Pods-SkycoinTests-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SkycoinTests-resources.sh"; sourceTree = "<group>"; };
+		1B52FC62007C1246BCF514E16B72F5EA /* AFSecurityPolicy.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFSecurityPolicy.h; path = AFNetworking/AFSecurityPolicy.h; sourceTree = "<group>"; };
+		1B73BC98E71EE50952A23C4D396F81F9 /* AFNetworking-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "AFNetworking-umbrella.h"; sourceTree = "<group>"; };
+		1B9E10E20647A255C42D0F6A1511F3A9 /* TOPasscodeKeypadView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeKeypadView.m; path = TOPasscodeViewController/Views/Main/TOPasscodeKeypadView.m; sourceTree = "<group>"; };
+		1C50DFA32EF114444A5E8C6855F749B5 /* AFNetworking.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AFNetworking.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C9A0713078033F9C743B6825B83A271 /* UIButton+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIButton+AFNetworking.h"; path = "UIKit+AFNetworking/UIButton+AFNetworking.h"; sourceTree = "<group>"; };
+		1CBB49B6AC63BFD45FFBCCA09B0881BC /* SAMKeychain.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SAMKeychain.h; path = Sources/SAMKeychain.h; sourceTree = "<group>"; };
+		1D15ADA66E21B2FAFFC80AE6C636E57B /* TOPasscodeSettingsKeypadButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeSettingsKeypadButton.m; path = TOPasscodeViewController/Views/Settings/TOPasscodeSettingsKeypadButton.m; sourceTree = "<group>"; };
+		1D8BE9C5E558C944EEF05847439C84BA /* Pods-SkycoinTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SkycoinTests-dummy.m"; sourceTree = "<group>"; };
+		1F2564A224BDBA5983F9377DBD7EA0B6 /* Pods-Skycoin-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-Skycoin-resources.sh"; sourceTree = "<group>"; };
+		1F5BA5CCD5F5854C870B8E897B8B6050 /* PFConfiguration.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = PFConfiguration.h; path = Classes/PFConfiguration.h; sourceTree = "<group>"; };
+		215E81CF356893C57A9621C55D5B1122 /* TOPasscodeViewController-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "TOPasscodeViewController-umbrella.h"; sourceTree = "<group>"; };
+		252F60BA66B796AAC62B754F67396413 /* AFNetworkActivityLogger.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AFNetworkActivityLogger.xcconfig; sourceTree = "<group>"; };
+		272C7C170BA8C22CD5187DB37AADA69E /* Fabric.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Fabric.framework; path = iOS/Fabric.framework; sourceTree = "<group>"; };
+		2908383A431FB449374AF77AD0F7A98B /* BEMPathManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BEMPathManager.h; path = Classes/BEMPathManager.h; sourceTree = "<group>"; };
+		296973225685CCB1119D5F52B0B6847A /* AFURLResponseSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLResponseSerialization.m; path = AFNetworking/AFURLResponseSerialization.m; sourceTree = "<group>"; };
+		2991F42B9CB98B2A54C03F2899CD5C49 /* AFNetworkActivityLogger.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = AFNetworkActivityLogger.modulemap; sourceTree = "<group>"; };
+		29F410FB8CAACDBC68B65A8814CD57AE /* UIProgressView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIProgressView+AFNetworking.m"; path = "UIKit+AFNetworking/UIProgressView+AFNetworking.m"; sourceTree = "<group>"; };
+		2DE4902366FFB002A1CAF0C39C6D81E5 /* Pods_Skycoin.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_Skycoin.framework; path = "Pods-Skycoin.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		31EDDF51701665641A714D5812F36719 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		34A9DD4A6E0B5CFF15737E7ECD44FF01 /* AFNetworkActivityConsoleLogger.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkActivityConsoleLogger.m; path = AFNetworkActivityLogger/AFNetworkActivityConsoleLogger.m; sourceTree = "<group>"; };
+		34C5940747B647E0EF23C0773061B8BD /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		364E7FC243D3EEA19BF04796F46EA738 /* TOPasscodeViewController.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = TOPasscodeViewController.modulemap; sourceTree = "<group>"; };
+		3906934DC0362EAC9ED7A250780CDE96 /* TOPasscodeSettingsViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeSettingsViewController.h; path = TOPasscodeViewController/TOPasscodeSettingsViewController.h; sourceTree = "<group>"; };
+		3A2C9E7D554790421C02F029A99516D3 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3DC0A0D683C9D63E58C6E000302C1AC5 /* AFNetworkActivityConsoleLogger.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkActivityConsoleLogger.h; path = AFNetworkActivityLogger/AFNetworkActivityConsoleLogger.h; sourceTree = "<group>"; };
+		3ECAA650C1B2BFA7E0ADC51269F51D6E /* CLSStackFrame.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CLSStackFrame.h; path = iOS/Crashlytics.framework/Headers/CLSStackFrame.h; sourceTree = "<group>"; };
+		3FADC9FD4E058C9525A8AA8A3F7D3672 /* Answers.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Answers.h; path = iOS/Crashlytics.framework/Headers/Answers.h; sourceTree = "<group>"; };
+		4418D960900B3C513A198A4E593AADAE /* TOPasscodeViewController.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = TOPasscodeViewController.xcconfig; sourceTree = "<group>"; };
+		4427E4624EDD26A95799D196D0E05D72 /* AFNetworkActivityLogger.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkActivityLogger.m; path = AFNetworkActivityLogger/AFNetworkActivityLogger.m; sourceTree = "<group>"; };
+		4457F7F84BA14BF3AC1DD83DADCBF943 /* PFNavigationDropdownMenu-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "PFNavigationDropdownMenu-dummy.m"; sourceTree = "<group>"; };
+		456836A4958046E3A2EE2604A36B3485 /* AFURLRequestSerialization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLRequestSerialization.h; path = AFNetworking/AFURLRequestSerialization.h; sourceTree = "<group>"; };
+		465E25AF2CED441A733786BBB75E69D6 /* TOPasscodeCircleView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeCircleView.m; path = TOPasscodeViewController/Views/Shared/TOPasscodeCircleView.m; sourceTree = "<group>"; };
+		490AED3ED73E51E439E16FE49A2C6693 /* BEMCheckBox.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = BEMCheckBox.framework; path = BEMCheckBox.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4D0DBF2BA9F5C6461D9BBCFFD980D0CC /* MBProgressHUD-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MBProgressHUD-dummy.m"; sourceTree = "<group>"; };
+		4D32779D448F5E3ADA10B1E4565E6DD2 /* TOPasscodeVariableInputView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeVariableInputView.h; path = TOPasscodeViewController/Views/Shared/TOPasscodeVariableInputView.h; sourceTree = "<group>"; };
+		4F2BCB72CBC61A9241644E3C62A8E22C /* AFNetworkActivityLogger-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "AFNetworkActivityLogger-prefix.pch"; sourceTree = "<group>"; };
+		4FBAF62C625461F77006C45B7452E8AE /* AFNetworkActivityLogger.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkActivityLogger.h; path = AFNetworkActivityLogger/AFNetworkActivityLogger.h; sourceTree = "<group>"; };
+		4FE56C87FFD3539B516BCC501C79C513 /* PFTableViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = PFTableViewCell.h; path = Classes/PFTableViewCell.h; sourceTree = "<group>"; };
+		4FFD60A6B96E29030B4557FD0DDBB473 /* TOPasscodeView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeView.h; path = TOPasscodeViewController/Views/Main/TOPasscodeView.h; sourceTree = "<group>"; };
+		51DEC46AFB8F5CFEC433D0A634C1B796 /* AFURLSessionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLSessionManager.m; path = AFNetworking/AFURLSessionManager.m; sourceTree = "<group>"; };
+		5238E9A08623217FD5535F50B43DB40B /* SAMKeychain.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SAMKeychain.m; path = Sources/SAMKeychain.m; sourceTree = "<group>"; };
+		53B95C26750A4078E61CA4BDEDC7D601 /* Pods-Skycoin-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Skycoin-dummy.m"; sourceTree = "<group>"; };
+		5876B3B18347BC68AC21AD79B57EACA5 /* UIKit+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIKit+AFNetworking.h"; path = "UIKit+AFNetworking/UIKit+AFNetworking.h"; sourceTree = "<group>"; };
+		5972856065CCDB23D6E7BDAD10379BD3 /* TOPasscodeViewController.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = TOPasscodeViewController.framework; path = TOPasscodeViewController.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		59BC53FBE756A3EDCA7CF2E30B5C2030 /* BEMCheckBoxGroup.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BEMCheckBoxGroup.h; path = Classes/BEMCheckBoxGroup.h; sourceTree = "<group>"; };
+		59D161A85DEB9BBF0B9103E39159703B /* BEMAnimationManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BEMAnimationManager.h; path = Classes/BEMAnimationManager.h; sourceTree = "<group>"; };
+		5A30DD74B45443721DDAD0EB638A4ABA /* Pods-Skycoin.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Skycoin.debug.xcconfig"; sourceTree = "<group>"; };
+		5FA067DDA59EE40B9F885FBF32D5D864 /* TOPasscodeCircleView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeCircleView.h; path = TOPasscodeViewController/Views/Shared/TOPasscodeCircleView.h; sourceTree = "<group>"; };
+		601150978FE8708503DC12C59143DDBE /* CLSAttributes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CLSAttributes.h; path = iOS/Crashlytics.framework/Headers/CLSAttributes.h; sourceTree = "<group>"; };
+		60E955FE6169FD8DE6E6424282D39444 /* BEMCheckBox.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = BEMCheckBox.modulemap; sourceTree = "<group>"; };
+		63E6A7FFC8822E72CFB1055BFAF011C6 /* TOPasscodeViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeViewController.m; path = TOPasscodeViewController/TOPasscodeViewController.m; sourceTree = "<group>"; };
+		63FFD46FC3A2CC882F333BB32E026BB2 /* AFNetworkActivityLogger-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "AFNetworkActivityLogger-dummy.m"; sourceTree = "<group>"; };
+		64839A15F8C1D3F823C8F4F73E1950F1 /* SAMKeychainQuery.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SAMKeychainQuery.m; path = Sources/SAMKeychainQuery.m; sourceTree = "<group>"; };
+		64C842E732FD85CA47DB0FF027EF7EBC /* PFTableView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = PFTableView.m; path = Classes/PFTableView.m; sourceTree = "<group>"; };
+		64F3955A046A7873C73DC0B712DA51E9 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS11.3.sdk/System/Library/Frameworks/QuartzCore.framework; sourceTree = DEVELOPER_DIR; };
+		6816168A582884BDDB61A5AD9C4588C6 /* Pods-Skycoin.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-Skycoin.modulemap"; sourceTree = "<group>"; };
+		685C92CB06857CB214C52634DCEE585A /* TOPasscodeButtonLabel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeButtonLabel.h; path = TOPasscodeViewController/Views/Shared/TOPasscodeButtonLabel.h; sourceTree = "<group>"; };
+		68C392E48F0A6B02FD90E4E5644B2DD6 /* MBProgressHUD-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MBProgressHUD-prefix.pch"; sourceTree = "<group>"; };
+		69ACC2BEC2A4F53CA2A1056F505BFE13 /* ANSCompatibility.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ANSCompatibility.h; path = iOS/Crashlytics.framework/Headers/ANSCompatibility.h; sourceTree = "<group>"; };
+		6A166D1CF70BED863053880F4113A197 /* MobileCoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MobileCoreServices.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS11.3.sdk/System/Library/Frameworks/MobileCoreServices.framework; sourceTree = DEVELOPER_DIR; };
+		6C54303CCABDC52C00D319AC21462330 /* Pods-SkycoinUITests-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SkycoinUITests-resources.sh"; sourceTree = "<group>"; };
+		6D0E2B15F3AE68A6D576B2F6335A74C0 /* MBProgressHUD-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MBProgressHUD-umbrella.h"; sourceTree = "<group>"; };
+		6D5C01DD927424E5D1364DC0F6E24310 /* TOPasscodeViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeViewController.h; path = TOPasscodeViewController/TOPasscodeViewController.h; sourceTree = "<group>"; };
+		718B63C010814B482BC545B9FC9E82E5 /* AFURLResponseSerialization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLResponseSerialization.h; path = AFNetworking/AFURLResponseSerialization.h; sourceTree = "<group>"; };
+		740BA1E8A2A4707A56A31D4A0FD64F8E /* BEMCheckBox.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BEMCheckBox.m; path = Classes/BEMCheckBox.m; sourceTree = "<group>"; };
+		74CA8EA155804120092A5DD56B7CCF2F /* AFNetworkActivityIndicatorManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkActivityIndicatorManager.m; path = "UIKit+AFNetworking/AFNetworkActivityIndicatorManager.m"; sourceTree = "<group>"; };
+		74E71F65241B03E786195F241CAC4D53 /* TOPasscodeView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeView.m; path = TOPasscodeViewController/Views/Main/TOPasscodeView.m; sourceTree = "<group>"; };
+		785120D157E9625106EF62F5DB4F0153 /* TOPasscodeSettingsWarningLabel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeSettingsWarningLabel.h; path = TOPasscodeViewController/Views/Settings/TOPasscodeSettingsWarningLabel.h; sourceTree = "<group>"; };
+		7B78B634D3C2BC16734093BB04CA917D /* MBProgressHUD.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MBProgressHUD.h; sourceTree = "<group>"; };
+		7BF373115BC5DC507FC6DDDCE0FF546E /* TOPasscodeViewContentLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeViewContentLayout.m; path = TOPasscodeViewController/Models/TOPasscodeViewContentLayout.m; sourceTree = "<group>"; };
+		7E1CC6668E68B366F750C98DEFFE782C /* AFURLSessionManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLSessionManager.h; path = AFNetworking/AFURLSessionManager.h; sourceTree = "<group>"; };
+		7E395A5633F7B89561AE0C90FC1929C7 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS11.3.sdk/System/Library/Frameworks/SystemConfiguration.framework; sourceTree = DEVELOPER_DIR; };
+		7F2A40B60A24A4E3B67CB7F1702AC07B /* AFNetworking.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AFNetworking.xcconfig; sourceTree = "<group>"; };
+		807775E167F1B0355006FC634C959051 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS11.3.sdk/System/Library/Frameworks/Security.framework; sourceTree = DEVELOPER_DIR; };
+		810679877A8CE813F00C4AABDAADC07B /* AFAutoPurgingImageCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFAutoPurgingImageCache.h; path = "UIKit+AFNetworking/AFAutoPurgingImageCache.h"; sourceTree = "<group>"; };
+		824132A55DCFD0812D9427ACABCE79EE /* UIProgressView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIProgressView+AFNetworking.h"; path = "UIKit+AFNetworking/UIProgressView+AFNetworking.h"; sourceTree = "<group>"; };
+		825B5731C41C48AAA90E7B9EA86D1657 /* BEMPathManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BEMPathManager.m; path = Classes/BEMPathManager.m; sourceTree = "<group>"; };
+		828003BAEB0199D2AE3443DF3A86D28E /* Fabric.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Fabric.h; path = iOS/Fabric.framework/Headers/Fabric.h; sourceTree = "<group>"; };
+		873AE917431B0DC86E44141C636B26E5 /* PFNavigationDropdownMenu-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "PFNavigationDropdownMenu-umbrella.h"; sourceTree = "<group>"; };
+		875E71D03E844B623CE86B83A4F606E4 /* BEMAnimationManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BEMAnimationManager.m; path = Classes/BEMAnimationManager.m; sourceTree = "<group>"; };
+		8894D3D6EB0B3DB76C7A4691D484ABD5 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8B6E34AA5F8D7FF4EDCADE44286422FE /* BEMCheckBoxGroup.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BEMCheckBoxGroup.m; path = Classes/BEMCheckBoxGroup.m; sourceTree = "<group>"; };
+		8C26055C7CC7D6358BA7570E1590777B /* AFNetworkActivityLogger.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = AFNetworkActivityLogger.framework; path = AFNetworkActivityLogger.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D148BAE1764A86ACB7065248D2288BF /* UIImage+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+AFNetworking.h"; path = "UIKit+AFNetworking/UIImage+AFNetworking.h"; sourceTree = "<group>"; };
+		8D657EF68A5AF589BDF90C93C9017F9C /* Pods-SkycoinUITests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SkycoinUITests-dummy.m"; sourceTree = "<group>"; };
+		8D6A6B0C804580867771FBF7BBB97CF6 /* UIImageView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImageView+AFNetworking.h"; path = "UIKit+AFNetworking/UIImageView+AFNetworking.h"; sourceTree = "<group>"; };
+		8DA29D6FD98AC79D19F53A0F723EFFFF /* AFNetworking.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = AFNetworking.modulemap; sourceTree = "<group>"; };
+		8EA652BE0391C422109EE965E68BECAD /* Pods-Skycoin-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Skycoin-acknowledgements.plist"; sourceTree = "<group>"; };
+		8FA212F189B90D7732F82E29CA41D42A /* TOPasscodeSettingsKeypadView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeSettingsKeypadView.h; path = TOPasscodeViewController/Views/Settings/TOPasscodeSettingsKeypadView.h; sourceTree = "<group>"; };
+		8FA3A487FC2F0E774D615B576318FC0A /* AFNetworking-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "AFNetworking-prefix.pch"; sourceTree = "<group>"; };
+		91B6D5975AC1EEF281CF70BF543911EB /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		93A4A3777CF96A4AAC1D13BA6DCCEA73 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9525A605E576AD2FB8FFDE522E89A5B0 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		970EB8ED70E22FF975820168AF7F2D6F /* SAMKeychain.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = SAMKeychain.bundle; path = Support/SAMKeychain.bundle; sourceTree = "<group>"; };
+		97C3868F3D39D3AAED0A8F731939F443 /* MBProgressHUD.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MBProgressHUD.modulemap; sourceTree = "<group>"; };
+		97E65B3FDF9B7D2B49D713942FEB3976 /* TOPasscodeCircleImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeCircleImage.m; path = TOPasscodeViewController/Models/TOPasscodeCircleImage.m; sourceTree = "<group>"; };
+		992FA61561B078D2329D93BAFB6E494D /* SAMKeychain-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SAMKeychain-umbrella.h"; sourceTree = "<group>"; };
+		9B85FECB8B5B56CA3B7AAE3EBE9BEF46 /* SAMKeychain.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SAMKeychain.framework; path = SAMKeychain.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9BCE08BE77AB2657955467B5335C5F6B /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS11.3.sdk/System/Library/Frameworks/CoreGraphics.framework; sourceTree = DEVELOPER_DIR; };
+		9C1F4BF6746FE971742F98D1700F3956 /* DGRunkeeperSwitch.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = DGRunkeeperSwitch.modulemap; sourceTree = "<group>"; };
+		9CBEFA1FB1BA7A67C54C3CB3C95DCEE4 /* Pods-Skycoin-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-Skycoin-umbrella.h"; sourceTree = "<group>"; };
+		9D077BC3B65216B51E93505928AE8C17 /* Pods-SkycoinUITests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SkycoinUITests-umbrella.h"; sourceTree = "<group>"; };
+		A1111C860606F90FB4284ED3A8F63BFD /* Pods-SkycoinUITests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SkycoinUITests.modulemap"; sourceTree = "<group>"; };
+		A2873ACB28FE1378BDF23CD7683E104B /* AFNetworking-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "AFNetworking-dummy.m"; sourceTree = "<group>"; };
+		A2FF82329E859FE920FC387BD408A3B6 /* AFAutoPurgingImageCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFAutoPurgingImageCache.m; path = "UIKit+AFNetworking/AFAutoPurgingImageCache.m"; sourceTree = "<group>"; };
+		A3FC417089B13011E58A3A30F28423CD /* PFTableViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = PFTableViewCell.m; path = Classes/PFTableViewCell.m; sourceTree = "<group>"; };
+		A646DD684F3A9EE5DB29E02FB6CBD635 /* UIActivityIndicatorView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIActivityIndicatorView+AFNetworking.m"; path = "UIKit+AFNetworking/UIActivityIndicatorView+AFNetworking.m"; sourceTree = "<group>"; };
+		AB4B5EF140149F156E8241F5B0EA5219 /* AFHTTPSessionManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFHTTPSessionManager.h; path = AFNetworking/AFHTTPSessionManager.h; sourceTree = "<group>"; };
+		AD24D3D89442F5F753CC056581ED373D /* TOPasscodeViewControllerAnimatedTransitioning.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeViewControllerAnimatedTransitioning.m; path = TOPasscodeViewController/Models/TOPasscodeViewControllerAnimatedTransitioning.m; sourceTree = "<group>"; };
+		ADCEBFE976640FE9F2EF678F2D3CCF14 /* Pods-SkycoinUITests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SkycoinUITests-acknowledgements.plist"; sourceTree = "<group>"; };
+		AE0603F097BBDDA4D8DAC4DE10F1A424 /* Pods-SkycoinUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SkycoinUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		AF6356FB2421737347AA15C5D8349EAE /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B32B0BA2BED54472B534F67FC200BAB0 /* TOPasscodeViewController-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "TOPasscodeViewController-dummy.m"; sourceTree = "<group>"; };
+		B8A4B5C07E1556D58F64B390A1CF0DBA /* Pods_SkycoinUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SkycoinUITests.framework; path = "Pods-SkycoinUITests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB3D0C66E0D7B1F8764C9A56B9F64090 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BDDF9F72AA45F8429038C22D5E82809F /* TOPasscodeKeypadView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeKeypadView.h; path = TOPasscodeViewController/Views/Main/TOPasscodeKeypadView.h; sourceTree = "<group>"; };
+		BFC5434700C731CD0149F15A97DDFFFC /* TOPasscodeInputField.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeInputField.h; path = TOPasscodeViewController/Views/Shared/TOPasscodeInputField.h; sourceTree = "<group>"; };
+		C25957C332088BD16F0303787AD0CD4B /* MBProgressHUD.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MBProgressHUD.xcconfig; sourceTree = "<group>"; };
+		C29A6B8F038E7A71CD8D6CD47CA5C58C /* PFNavigationDropdownMenu.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = PFNavigationDropdownMenu.framework; path = PFNavigationDropdownMenu.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C6C77CB4FF31B769EDEBED47AB89C1D0 /* PFNavigationDropdownMenu-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "PFNavigationDropdownMenu-prefix.pch"; sourceTree = "<group>"; };
+		C6DE798EF733BEF41A6FE3CDD5E1761F /* AFNetworkActivityIndicatorManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkActivityIndicatorManager.h; path = "UIKit+AFNetworking/AFNetworkActivityIndicatorManager.h"; sourceTree = "<group>"; };
+		C87857D4F5F98EDEFC306DCF0419D48C /* TOPasscodeCircleButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeCircleButton.m; path = TOPasscodeViewController/Views/Main/TOPasscodeCircleButton.m; sourceTree = "<group>"; };
+		C92572E048F3F700D69039091F69C029 /* PFNavigationDropdownMenu.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = PFNavigationDropdownMenu.h; path = Classes/PFNavigationDropdownMenu.h; sourceTree = "<group>"; };
+		C93EBC763A46AAEBA50365D01256017B /* TOPasscodeInputField.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeInputField.m; path = TOPasscodeViewController/Views/Shared/TOPasscodeInputField.m; sourceTree = "<group>"; };
+		CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS11.3.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		CF1B510E07196BB911E2A3FD07C5B324 /* TOPasscodeCircleImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeCircleImage.h; path = TOPasscodeViewController/Models/TOPasscodeCircleImage.h; sourceTree = "<group>"; };
+		CFFE4BAB52183390606A1215BEA2F486 /* FABAttributes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FABAttributes.h; path = iOS/Fabric.framework/Headers/FABAttributes.h; sourceTree = "<group>"; };
+		D004C727CD10E513DFE5F378AAD4CD0B /* TOPasscodeViewController-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "TOPasscodeViewController-prefix.pch"; sourceTree = "<group>"; };
+		D12A89410DCBEAB6577E2DAA6B4C1DE8 /* UIWebView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIWebView+AFNetworking.m"; path = "UIKit+AFNetworking/UIWebView+AFNetworking.m"; sourceTree = "<group>"; };
+		D138E74238410530CE28580AF9B7D3B2 /* Pods-Skycoin-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-Skycoin-frameworks.sh"; sourceTree = "<group>"; };
+		D1FED9BE88F0E2764F76F426DD9CB815 /* Pods-SkycoinUITests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SkycoinUITests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		D386C15DE37BACB902C8523C174A88E5 /* BEMCheckBox.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BEMCheckBox.h; path = Classes/BEMCheckBox.h; sourceTree = "<group>"; };
+		D54C7CB7C56E2068B50A91D53CABCC57 /* Pods-SkycoinTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SkycoinTests.release.xcconfig"; sourceTree = "<group>"; };
+		D68167CAD90260F3F9E8A18D957BBCFF /* Pods_SkycoinTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_SkycoinTests.framework; path = "Pods-SkycoinTests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D6A84FC62091E18FB436349CB528FE95 /* DGRunkeeperSwitch.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DGRunkeeperSwitch.xcconfig; sourceTree = "<group>"; };
+		D6B628028F348CD34C53735DE807F43E /* TOPasscodeButtonLabel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeButtonLabel.m; path = TOPasscodeViewController/Views/Shared/TOPasscodeButtonLabel.m; sourceTree = "<group>"; };
+		DA96000ECC7CCF1C38093E8F94B0E62A /* TOPasscodeSettingsViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeSettingsViewController.m; path = TOPasscodeViewController/TOPasscodeSettingsViewController.m; sourceTree = "<group>"; };
+		DB72FC4B35132869DEC678F719A8CEDB /* DGRunkeeperSwitch-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "DGRunkeeperSwitch-umbrella.h"; sourceTree = "<group>"; };
+		DC434C69E147FA1EEDB4CF83E3F504A3 /* TOPasscodeViewContentLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeViewContentLayout.h; path = TOPasscodeViewController/Models/TOPasscodeViewContentLayout.h; sourceTree = "<group>"; };
+		DD32A64F949F3110476041E435D853B9 /* TOPasscodeViewControllerAnimatedTransitioning.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeViewControllerAnimatedTransitioning.h; path = TOPasscodeViewController/Models/TOPasscodeViewControllerAnimatedTransitioning.h; sourceTree = "<group>"; };
+		DE20417C214733B79765B12C90C02F24 /* PFNavigationDropdownMenu.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = PFNavigationDropdownMenu.modulemap; sourceTree = "<group>"; };
+		DE6DBA8BB435EF454B215BB98F9D9777 /* PFNavigationDropdownMenu.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = PFNavigationDropdownMenu.m; path = Classes/PFNavigationDropdownMenu.m; sourceTree = "<group>"; };
+		DEAFF8BF3F8FDE8CD62013B48A4DEF5C /* TOSettingsKeypadImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOSettingsKeypadImage.h; path = TOPasscodeViewController/Models/TOSettingsKeypadImage.h; sourceTree = "<group>"; };
+		DF25052C78019C1A5E41747D36C745F5 /* MBProgressHUD.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MBProgressHUD.m; sourceTree = "<group>"; };
+		DF2B26EDFF5BB3B7F0F629040676B03D /* AFSecurityPolicy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFSecurityPolicy.m; path = AFNetworking/AFSecurityPolicy.m; sourceTree = "<group>"; };
+		E00F075A1A49AAD5BC56A11A5A628132 /* Pods-SkycoinTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SkycoinTests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		E09980F70F18EE7A16C761DE8DC9E6EB /* AFNetworkActivityLoggerProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkActivityLoggerProtocol.h; path = AFNetworkActivityLogger/AFNetworkActivityLoggerProtocol.h; sourceTree = "<group>"; };
+		E1E24526D65B303A186A0B97AD4E77E8 /* SAMKeychain-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SAMKeychain-prefix.pch"; sourceTree = "<group>"; };
+		E26F12A44A374811DEDA555E858ECF06 /* AFNetworkReachabilityManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkReachabilityManager.m; path = AFNetworking/AFNetworkReachabilityManager.m; sourceTree = "<group>"; };
+		E4F5AD16B5BB0FB8E89EF3C89E137A71 /* PFNavigationDropdownMenu.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PFNavigationDropdownMenu.xcconfig; sourceTree = "<group>"; };
+		E5363A3F4A92204EA5C6563BECB36649 /* BEMCheckBox.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = BEMCheckBox.xcconfig; sourceTree = "<group>"; };
+		E7134F373632A6EDC2DA693A8468CC8D /* UIRefreshControl+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIRefreshControl+AFNetworking.m"; path = "UIKit+AFNetworking/UIRefreshControl+AFNetworking.m"; sourceTree = "<group>"; };
+		E75D3E52C928B1364970D32DA83A8289 /* PFConfiguration.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = PFConfiguration.m; path = Classes/PFConfiguration.m; sourceTree = "<group>"; };
+		E9F8BD2C965CC70EA1143231CA13318D /* PFTableCellContentView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = PFTableCellContentView.m; path = Classes/PFTableCellContentView.m; sourceTree = "<group>"; };
+		EC1C59F8D5E612326B8789C6837E5CE5 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		ECE20B8F14C04D7B935CAE844982D0D5 /* TOPasscodeCircleButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOPasscodeCircleButton.h; path = TOPasscodeViewController/Views/Main/TOPasscodeCircleButton.h; sourceTree = "<group>"; };
+		ED3AB708A4504F3F0990086D05C40FC0 /* BEMCheckBox-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "BEMCheckBox-dummy.m"; sourceTree = "<group>"; };
+		ED5061F103791FF6F1A1428CF5CDCC36 /* UIWebView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIWebView+AFNetworking.h"; path = "UIKit+AFNetworking/UIWebView+AFNetworking.h"; sourceTree = "<group>"; };
+		EF91A63EC64FD967680C2CB0065E4E54 /* SAMKeychain.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SAMKeychain.xcconfig; sourceTree = "<group>"; };
+		EFC2A7AF48DE10FE64755ED354EE2286 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F013365B87B197255AC6C6A8E4FEC37D /* CLSReport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CLSReport.h; path = iOS/Crashlytics.framework/Headers/CLSReport.h; sourceTree = "<group>"; };
+		F067515298B4486A54F9623766BFC773 /* AFHTTPSessionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFHTTPSessionManager.m; path = AFNetworking/AFHTTPSessionManager.m; sourceTree = "<group>"; };
+		F0867B48EA7BA5B19B6C0312608D5474 /* BEMCheckBox-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "BEMCheckBox-umbrella.h"; sourceTree = "<group>"; };
+		F139AE0F9FDADB6B65382599D41BAB29 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F1D155E3EA72B43B47E51A067F8C4268 /* DGRunkeeperSwitch-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "DGRunkeeperSwitch-prefix.pch"; sourceTree = "<group>"; };
+		F24BA6836AE2131DCAA6D8F6E92FFD89 /* MBProgressHUD.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MBProgressHUD.framework; path = MBProgressHUD.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2A0EBB388DE6EBCD8CD079E275A2920 /* UIRefreshControl+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIRefreshControl+AFNetworking.h"; path = "UIKit+AFNetworking/UIRefreshControl+AFNetworking.h"; sourceTree = "<group>"; };
+		F2C7669FD8348459221A4CC433625FF4 /* SAMKeychain.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SAMKeychain.modulemap; sourceTree = "<group>"; };
+		F43DD7378BC08BF74C9CDBC376ACF5B7 /* PFTableCellContentView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = PFTableCellContentView.h; path = Classes/PFTableCellContentView.h; sourceTree = "<group>"; };
+		F45291CA39B0E5E28B7872759FE69483 /* SAMKeychain-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SAMKeychain-dummy.m"; sourceTree = "<group>"; };
+		F517D0CA1DC80DE911AF85CEFC4F41D7 /* PFNavigationDropdownMenu.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = PFNavigationDropdownMenu.bundle; path = Classes/PFNavigationDropdownMenu.bundle; sourceTree = "<group>"; };
+		F7CBA2DB8D0D314C45FB64D75ADCBC2A /* Crashlytics.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Crashlytics.h; path = iOS/Crashlytics.framework/Headers/Crashlytics.h; sourceTree = "<group>"; };
+		F86164EE60119F9DF4890B54375E7875 /* Pods-Skycoin.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Skycoin.release.xcconfig"; sourceTree = "<group>"; };
+		F87A8B67288109EEE3DB0DE8003DAC19 /* UIButton+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIButton+AFNetworking.m"; path = "UIKit+AFNetworking/UIButton+AFNetworking.m"; sourceTree = "<group>"; };
+		FA801D4A287235E35E86E708A962F747 /* CLSLogging.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CLSLogging.h; path = iOS/Crashlytics.framework/Headers/CLSLogging.h; sourceTree = "<group>"; };
+		FA9AB59598A1EB3BCEA142A0A2684230 /* AFNetworkActivityLogger-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "AFNetworkActivityLogger-umbrella.h"; sourceTree = "<group>"; };
+		FAF097F918A9B4F9FBE999BC6184A7B7 /* TOPasscodeSettingsWarningLabel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOPasscodeSettingsWarningLabel.m; path = TOPasscodeViewController/Views/Settings/TOPasscodeSettingsWarningLabel.m; sourceTree = "<group>"; };
+		FB6C0AF77FB65A6B74F45E66E323BC9D /* AFImageDownloader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFImageDownloader.h; path = "UIKit+AFNetworking/AFImageDownloader.h"; sourceTree = "<group>"; };
+		FCB7E5CE911DE6A7D8D64F68C8D71068 /* AFURLRequestSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLRequestSerialization.m; path = AFNetworking/AFURLRequestSerialization.m; sourceTree = "<group>"; };
+		FD764081BEF8E5D1EBF104513CA73A84 /* BEMCheckBox-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "BEMCheckBox-prefix.pch"; sourceTree = "<group>"; };
+		FDA6EF3972478DAD9D49852538E955F5 /* Pods-SkycoinUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SkycoinUITests.release.xcconfig"; sourceTree = "<group>"; };
+		FF48397156E8580033D64D4FC4AD3D11 /* TOSettingsKeypadImage.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOSettingsKeypadImage.m; path = TOPasscodeViewController/Models/TOSettingsKeypadImage.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		19C5101211F8C59061D3FA6FF054ECFB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0EF41A40D4958B7CCEC8768764C5F4F /* CoreGraphics.framework in Frameworks */,
+				E54036BF03CE1FA52632DE6E50539CC6 /* Foundation.framework in Frameworks */,
+				B215AADEC5A18E811A44181D6723B2D6 /* MobileCoreServices.framework in Frameworks */,
+				292F94EE2F4C23AD672BA94C0BCA5E29 /* Security.framework in Frameworks */,
+				BFB54BB84CC5D99955D41704AC15F1CE /* SystemConfiguration.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2DC9E0397177EFB55850A16BF4904C2F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF90EA06B678050BF3E6FC7722A8BF6C /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B50DE15F0BA5C223F567EB8BDD420AD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4247E6DDD9CC7274B9B62FA9789788C1 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3F3EE5C24DBC8CF6E39D136821D9AD7A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E6668D9B437F840FF73D6F48DF43E8C /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42363E06411E6D268B8B0216D8266D55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3DA39C78B32D5D405785AA1FB630BBF0 /* Foundation.framework in Frameworks */,
+				A219552E1F36016A542B31C2222B57DC /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A3071C700162839D835A0454FD530BC6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A2A79CD62ACCE2A82455FC202F7E13D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B57774E30FD88AE26F9037E1360E947B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EE679252C26FE5A3816BDBE854387F5 /* CoreGraphics.framework in Frameworks */,
+				08E88902EDB5EF7D424C72B48FAA27A4 /* Foundation.framework in Frameworks */,
+				EFF00C12F5CBB6C4123B2AE334CB569A /* QuartzCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB53631C93B10865265B1F298A6C00DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E7B93D357DB052D1B367A32B49A3994 /* AFNetworking.framework in Frameworks */,
+				2696E49A4C7D1B3A8CF9D2503B8D2BCF /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3FBB591D0D87A6AC142BA378D848F5F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABBA47778DCFFF853A2786255C7C987A /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1892B38938F3D52756F5CAA99EAB109 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				431FB1D0613C1BCDCEECC6E561BB430A /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F88E961326B49A3FC1CA60E36F8FBD94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99E364E1DAD4FC5E65CEF123817E4136 /* Foundation.framework in Frameworks */,
+				55C3FD209EAC0786EA2CC9D544637C92 /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		06623D26A54561426F40C11B25A1ED3F /* AFNetworking */ = {
+			isa = PBXGroup;
+			children = (
+				0AF7FC32A8BE6BA90CE996E6652AE1E0 /* AFNetworking.h */,
+				41DBB0130718F42DE2CC26F3E232F9F3 /* NSURLSession */,
+				F8D7987973ADE96621C6258B55F28927 /* Reachability */,
+				1EBD7B0B8FF614F332633D6FC413547E /* Security */,
+				3D3DD5466CD9EEA3A972561F5E5AFB5E /* Serialization */,
+				2C582836B2AF8EC7C108B3CFEF8E88FB /* Support Files */,
+				3CDC8E2283FAA276B0953E5EB2416892 /* UIKit */,
+			);
+			name = AFNetworking;
+			path = AFNetworking;
+			sourceTree = "<group>";
+		};
+		15FA065559753B3AAAF19EDD5EA53218 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8C26055C7CC7D6358BA7570E1590777B /* AFNetworkActivityLogger.framework */,
+				0876660615AEC0616954B331253CF6F9 /* AFNetworking.framework */,
+				490AED3ED73E51E439E16FE49A2C6693 /* BEMCheckBox.framework */,
+				02BC7E83781E631A60E5366DF1E2F765 /* DGRunkeeperSwitch.framework */,
+				F24BA6836AE2131DCAA6D8F6E92FFD89 /* MBProgressHUD.framework */,
+				C29A6B8F038E7A71CD8D6CD47CA5C58C /* PFNavigationDropdownMenu.framework */,
+				2DE4902366FFB002A1CAF0C39C6D81E5 /* Pods_Skycoin.framework */,
+				D68167CAD90260F3F9E8A18D957BBCFF /* Pods_SkycoinTests.framework */,
+				B8A4B5C07E1556D58F64B390A1CF0DBA /* Pods_SkycoinUITests.framework */,
+				9B85FECB8B5B56CA3B7AAE3EBE9BEF46 /* SAMKeychain.framework */,
+				5972856065CCDB23D6E7BDAD10379BD3 /* TOPasscodeViewController.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1EBD7B0B8FF614F332633D6FC413547E /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				1B52FC62007C1246BCF514E16B72F5EA /* AFSecurityPolicy.h */,
+				DF2B26EDFF5BB3B7F0F629040676B03D /* AFSecurityPolicy.m */,
+			);
+			name = Security;
+			sourceTree = "<group>";
+		};
+		28F3795B48A0EAD2666D97C7C5E1F728 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1AABCE2657FC19038E77DF5F082CBA49 /* Crashlytics.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2C582836B2AF8EC7C108B3CFEF8E88FB /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				8DA29D6FD98AC79D19F53A0F723EFFFF /* AFNetworking.modulemap */,
+				7F2A40B60A24A4E3B67CB7F1702AC07B /* AFNetworking.xcconfig */,
+				A2873ACB28FE1378BDF23CD7683E104B /* AFNetworking-dummy.m */,
+				8FA3A487FC2F0E774D615B576318FC0A /* AFNetworking-prefix.pch */,
+				1B73BC98E71EE50952A23C4D396F81F9 /* AFNetworking-umbrella.h */,
+				3A2C9E7D554790421C02F029A99516D3 /* Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AFNetworking";
+			sourceTree = "<group>";
+		};
+		339A012B91088B607C7969F39B53FA75 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				9525A605E576AD2FB8FFDE522E89A5B0 /* Info.plist */,
+				DE20417C214733B79765B12C90C02F24 /* PFNavigationDropdownMenu.modulemap */,
+				E4F5AD16B5BB0FB8E89EF3C89E137A71 /* PFNavigationDropdownMenu.xcconfig */,
+				4457F7F84BA14BF3AC1DD83DADCBF943 /* PFNavigationDropdownMenu-dummy.m */,
+				C6C77CB4FF31B769EDEBED47AB89C1D0 /* PFNavigationDropdownMenu-prefix.pch */,
+				873AE917431B0DC86E44141C636B26E5 /* PFNavigationDropdownMenu-umbrella.h */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/PFNavigationDropdownMenu";
+			sourceTree = "<group>";
+		};
+		34EBC373D546F03A4AE51F907A47D466 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				EC1C59F8D5E612326B8789C6837E5CE5 /* Info.plist */,
+				364E7FC243D3EEA19BF04796F46EA738 /* TOPasscodeViewController.modulemap */,
+				4418D960900B3C513A198A4E593AADAE /* TOPasscodeViewController.xcconfig */,
+				B32B0BA2BED54472B534F67FC200BAB0 /* TOPasscodeViewController-dummy.m */,
+				D004C727CD10E513DFE5F378AAD4CD0B /* TOPasscodeViewController-prefix.pch */,
+				215E81CF356893C57A9621C55D5B1122 /* TOPasscodeViewController-umbrella.h */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/TOPasscodeViewController";
+			sourceTree = "<group>";
+		};
+		3CDC8E2283FAA276B0953E5EB2416892 /* UIKit */ = {
+			isa = PBXGroup;
+			children = (
+				810679877A8CE813F00C4AABDAADC07B /* AFAutoPurgingImageCache.h */,
+				A2FF82329E859FE920FC387BD408A3B6 /* AFAutoPurgingImageCache.m */,
+				FB6C0AF77FB65A6B74F45E66E323BC9D /* AFImageDownloader.h */,
+				0933215DB2F6ED9C2E1280572191AA75 /* AFImageDownloader.m */,
+				C6DE798EF733BEF41A6FE3CDD5E1761F /* AFNetworkActivityIndicatorManager.h */,
+				74CA8EA155804120092A5DD56B7CCF2F /* AFNetworkActivityIndicatorManager.m */,
+				09E43BC6915E2A8EF9894DB026915162 /* UIActivityIndicatorView+AFNetworking.h */,
+				A646DD684F3A9EE5DB29E02FB6CBD635 /* UIActivityIndicatorView+AFNetworking.m */,
+				1C9A0713078033F9C743B6825B83A271 /* UIButton+AFNetworking.h */,
+				F87A8B67288109EEE3DB0DE8003DAC19 /* UIButton+AFNetworking.m */,
+				8D148BAE1764A86ACB7065248D2288BF /* UIImage+AFNetworking.h */,
+				8D6A6B0C804580867771FBF7BBB97CF6 /* UIImageView+AFNetworking.h */,
+				0DC1CC2AE63EEAD4BF9148EE6164F4CC /* UIImageView+AFNetworking.m */,
+				5876B3B18347BC68AC21AD79B57EACA5 /* UIKit+AFNetworking.h */,
+				824132A55DCFD0812D9427ACABCE79EE /* UIProgressView+AFNetworking.h */,
+				29F410FB8CAACDBC68B65A8814CD57AE /* UIProgressView+AFNetworking.m */,
+				F2A0EBB388DE6EBCD8CD079E275A2920 /* UIRefreshControl+AFNetworking.h */,
+				E7134F373632A6EDC2DA693A8468CC8D /* UIRefreshControl+AFNetworking.m */,
+				ED5061F103791FF6F1A1428CF5CDCC36 /* UIWebView+AFNetworking.h */,
+				D12A89410DCBEAB6577E2DAA6B4C1DE8 /* UIWebView+AFNetworking.m */,
+			);
+			name = UIKit;
+			sourceTree = "<group>";
+		};
+		3D3DD5466CD9EEA3A972561F5E5AFB5E /* Serialization */ = {
+			isa = PBXGroup;
+			children = (
+				456836A4958046E3A2EE2604A36B3485 /* AFURLRequestSerialization.h */,
+				FCB7E5CE911DE6A7D8D64F68C8D71068 /* AFURLRequestSerialization.m */,
+				718B63C010814B482BC545B9FC9E82E5 /* AFURLResponseSerialization.h */,
+				296973225685CCB1119D5F52B0B6847A /* AFURLResponseSerialization.m */,
+			);
+			name = Serialization;
+			sourceTree = "<group>";
+		};
+		415FB9FC558F567E6FE6161B8C5CE4F7 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				BB3D0C66E0D7B1F8764C9A56B9F64090 /* Info.plist */,
+				F2C7669FD8348459221A4CC433625FF4 /* SAMKeychain.modulemap */,
+				EF91A63EC64FD967680C2CB0065E4E54 /* SAMKeychain.xcconfig */,
+				F45291CA39B0E5E28B7872759FE69483 /* SAMKeychain-dummy.m */,
+				E1E24526D65B303A186A0B97AD4E77E8 /* SAMKeychain-prefix.pch */,
+				992FA61561B078D2329D93BAFB6E494D /* SAMKeychain-umbrella.h */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/SAMKeychain";
+			sourceTree = "<group>";
+		};
+		41DBB0130718F42DE2CC26F3E232F9F3 /* NSURLSession */ = {
+			isa = PBXGroup;
+			children = (
+				AB4B5EF140149F156E8241F5B0EA5219 /* AFHTTPSessionManager.h */,
+				F067515298B4486A54F9623766BFC773 /* AFHTTPSessionManager.m */,
+				7E1CC6668E68B366F750C98DEFFE782C /* AFURLSessionManager.h */,
+				51DEC46AFB8F5CFEC433D0A634C1B796 /* AFURLSessionManager.m */,
+			);
+			name = NSURLSession;
+			sourceTree = "<group>";
+		};
+		423429CA0D068BEDA77C0E8248BD586E /* DGRunkeeperSwitch */ = {
+			isa = PBXGroup;
+			children = (
+				0997D87A17E26BED15CE613B296E2E4C /* DGRunkeeperSwitch.swift */,
+				E1E0BAC278F8C89576D0FAA6AA9DB98F /* Support Files */,
+			);
+			name = DGRunkeeperSwitch;
+			path = DGRunkeeperSwitch;
+			sourceTree = "<group>";
+		};
+		49F35BCA30B7A379B7E8EC7EF4F3C39E /* Pods-SkycoinTests */ = {
+			isa = PBXGroup;
+			children = (
+				91B6D5975AC1EEF281CF70BF543911EB /* Info.plist */,
+				09C4C29070A7BE002570BAD2F300291B /* Pods-SkycoinTests.modulemap */,
+				E00F075A1A49AAD5BC56A11A5A628132 /* Pods-SkycoinTests-acknowledgements.markdown */,
+				05267D7EA0AADF957C07E44BA7B2466C /* Pods-SkycoinTests-acknowledgements.plist */,
+				1D8BE9C5E558C944EEF05847439C84BA /* Pods-SkycoinTests-dummy.m */,
+				0022981A003FCE69078ACE4BDD30A684 /* Pods-SkycoinTests-frameworks.sh */,
+				1AB006891A1B7E2D4524F6CAADAD12D9 /* Pods-SkycoinTests-resources.sh */,
+				09B63761EEB95041C07FF38F0B66E40B /* Pods-SkycoinTests-umbrella.h */,
+				01212C79D34A14EE9EC9DF774AC0A874 /* Pods-SkycoinTests.debug.xcconfig */,
+				D54C7CB7C56E2068B50A91D53CABCC57 /* Pods-SkycoinTests.release.xcconfig */,
+			);
+			name = "Pods-SkycoinTests";
+			path = "Target Support Files/Pods-SkycoinTests";
+			sourceTree = "<group>";
+		};
+		67A8C9A6370CCD3F9114137CDFB3ADA7 /* PFNavigationDropdownMenu */ = {
+			isa = PBXGroup;
+			children = (
+				1F5BA5CCD5F5854C870B8E897B8B6050 /* PFConfiguration.h */,
+				E75D3E52C928B1364970D32DA83A8289 /* PFConfiguration.m */,
+				C92572E048F3F700D69039091F69C029 /* PFNavigationDropdownMenu.h */,
+				DE6DBA8BB435EF454B215BB98F9D9777 /* PFNavigationDropdownMenu.m */,
+				F43DD7378BC08BF74C9CDBC376ACF5B7 /* PFTableCellContentView.h */,
+				E9F8BD2C965CC70EA1143231CA13318D /* PFTableCellContentView.m */,
+				0F38BA2184895C1FD03C22B8B5FC794D /* PFTableView.h */,
+				64C842E732FD85CA47DB0FF027EF7EBC /* PFTableView.m */,
+				4FE56C87FFD3539B516BCC501C79C513 /* PFTableViewCell.h */,
+				A3FC417089B13011E58A3A30F28423CD /* PFTableViewCell.m */,
+				F9BB48C31D66D39BE5167967F0BBAEE4 /* Resources */,
+				339A012B91088B607C7969F39B53FA75 /* Support Files */,
+			);
+			name = PFNavigationDropdownMenu;
+			path = PFNavigationDropdownMenu;
+			sourceTree = "<group>";
+		};
+		68793B71D56175C7AD7206C1C6050458 /* AFNetworkActivityLogger */ = {
+			isa = PBXGroup;
+			children = (
+				3DC0A0D683C9D63E58C6E000302C1AC5 /* AFNetworkActivityConsoleLogger.h */,
+				34A9DD4A6E0B5CFF15737E7ECD44FF01 /* AFNetworkActivityConsoleLogger.m */,
+				4FBAF62C625461F77006C45B7452E8AE /* AFNetworkActivityLogger.h */,
+				4427E4624EDD26A95799D196D0E05D72 /* AFNetworkActivityLogger.m */,
+				E09980F70F18EE7A16C761DE8DC9E6EB /* AFNetworkActivityLoggerProtocol.h */,
+				8898D4A57841E26753E1FB92776CFE7F /* Support Files */,
+			);
+			name = AFNetworkActivityLogger;
+			path = AFNetworkActivityLogger;
+			sourceTree = "<group>";
+		};
+		7DB346D0F39D3F0E887471402A8071AB = {
+			isa = PBXGroup;
+			children = (
+				93A4A3777CF96A4AAC1D13BA6DCCEA73 /* Podfile */,
+				F6DEF2D45BB72943C9E424D8F20DB9CD /* Frameworks */,
+				F567A258B0860107C541ACA882F37B5F /* Pods */,
+				15FA065559753B3AAAF19EDD5EA53218 /* Products */,
+				C01405C8BDCB83ABB0FBEC9094DD0133 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		84E4F165A86160890D6CDDB6A34B4573 /* TOPasscodeViewController */ = {
+			isa = PBXGroup;
+			children = (
+				685C92CB06857CB214C52634DCEE585A /* TOPasscodeButtonLabel.h */,
+				D6B628028F348CD34C53735DE807F43E /* TOPasscodeButtonLabel.m */,
+				ECE20B8F14C04D7B935CAE844982D0D5 /* TOPasscodeCircleButton.h */,
+				C87857D4F5F98EDEFC306DCF0419D48C /* TOPasscodeCircleButton.m */,
+				CF1B510E07196BB911E2A3FD07C5B324 /* TOPasscodeCircleImage.h */,
+				97E65B3FDF9B7D2B49D713942FEB3976 /* TOPasscodeCircleImage.m */,
+				5FA067DDA59EE40B9F885FBF32D5D864 /* TOPasscodeCircleView.h */,
+				465E25AF2CED441A733786BBB75E69D6 /* TOPasscodeCircleView.m */,
+				1A295322B002934463F3FD5A3F4F38A5 /* TOPasscodeFixedInputView.h */,
+				003A69EFB6605BD664CF145C002832C2 /* TOPasscodeFixedInputView.m */,
+				BFC5434700C731CD0149F15A97DDFFFC /* TOPasscodeInputField.h */,
+				C93EBC763A46AAEBA50365D01256017B /* TOPasscodeInputField.m */,
+				BDDF9F72AA45F8429038C22D5E82809F /* TOPasscodeKeypadView.h */,
+				1B9E10E20647A255C42D0F6A1511F3A9 /* TOPasscodeKeypadView.m */,
+				1055FDA0B8E3AC1807E4D88C7867073D /* TOPasscodeSettingsKeypadButton.h */,
+				1D15ADA66E21B2FAFFC80AE6C636E57B /* TOPasscodeSettingsKeypadButton.m */,
+				8FA212F189B90D7732F82E29CA41D42A /* TOPasscodeSettingsKeypadView.h */,
+				040369CF94EC77571E057B5E4BA88997 /* TOPasscodeSettingsKeypadView.m */,
+				3906934DC0362EAC9ED7A250780CDE96 /* TOPasscodeSettingsViewController.h */,
+				DA96000ECC7CCF1C38093E8F94B0E62A /* TOPasscodeSettingsViewController.m */,
+				785120D157E9625106EF62F5DB4F0153 /* TOPasscodeSettingsWarningLabel.h */,
+				FAF097F918A9B4F9FBE999BC6184A7B7 /* TOPasscodeSettingsWarningLabel.m */,
+				4D32779D448F5E3ADA10B1E4565E6DD2 /* TOPasscodeVariableInputView.h */,
+				14FD6EC3AC9DEA51CB3A695AE0558F9B /* TOPasscodeVariableInputView.m */,
+				4FFD60A6B96E29030B4557FD0DDBB473 /* TOPasscodeView.h */,
+				74E71F65241B03E786195F241CAC4D53 /* TOPasscodeView.m */,
+				DC434C69E147FA1EEDB4CF83E3F504A3 /* TOPasscodeViewContentLayout.h */,
+				7BF373115BC5DC507FC6DDDCE0FF546E /* TOPasscodeViewContentLayout.m */,
+				6D5C01DD927424E5D1364DC0F6E24310 /* TOPasscodeViewController.h */,
+				63E6A7FFC8822E72CFB1055BFAF011C6 /* TOPasscodeViewController.m */,
+				DD32A64F949F3110476041E435D853B9 /* TOPasscodeViewControllerAnimatedTransitioning.h */,
+				AD24D3D89442F5F753CC056581ED373D /* TOPasscodeViewControllerAnimatedTransitioning.m */,
+				06E48C3C31423EE17BCD46C96F26540A /* TOPasscodeViewControllerConstants.h */,
+				DEAFF8BF3F8FDE8CD62013B48A4DEF5C /* TOSettingsKeypadImage.h */,
+				FF48397156E8580033D64D4FC4AD3D11 /* TOSettingsKeypadImage.m */,
+				34EBC373D546F03A4AE51F907A47D466 /* Support Files */,
+			);
+			name = TOPasscodeViewController;
+			path = TOPasscodeViewController;
+			sourceTree = "<group>";
+		};
+		8898D4A57841E26753E1FB92776CFE7F /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				2991F42B9CB98B2A54C03F2899CD5C49 /* AFNetworkActivityLogger.modulemap */,
+				252F60BA66B796AAC62B754F67396413 /* AFNetworkActivityLogger.xcconfig */,
+				63FFD46FC3A2CC882F333BB32E026BB2 /* AFNetworkActivityLogger-dummy.m */,
+				4F2BCB72CBC61A9241644E3C62A8E22C /* AFNetworkActivityLogger-prefix.pch */,
+				FA9AB59598A1EB3BCEA142A0A2684230 /* AFNetworkActivityLogger-umbrella.h */,
+				AF6356FB2421737347AA15C5D8349EAE /* Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AFNetworkActivityLogger";
+			sourceTree = "<group>";
+		};
+		92DDCB7226CAF2158186E502DE2C411D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				272C7C170BA8C22CD5187DB37AADA69E /* Fabric.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		96DDED942354CA4C9034D90EA8F2E6F0 /* MBProgressHUD */ = {
+			isa = PBXGroup;
+			children = (
+				7B78B634D3C2BC16734093BB04CA917D /* MBProgressHUD.h */,
+				DF25052C78019C1A5E41747D36C745F5 /* MBProgressHUD.m */,
+				B13E9F995D30A3E36386C05D82AF6CA1 /* Support Files */,
+			);
+			name = MBProgressHUD;
+			path = MBProgressHUD;
+			sourceTree = "<group>";
+		};
+		A2DE70788BA7CEC798BA03564D3775CC /* BEMCheckBox */ = {
+			isa = PBXGroup;
+			children = (
+				59D161A85DEB9BBF0B9103E39159703B /* BEMAnimationManager.h */,
+				875E71D03E844B623CE86B83A4F606E4 /* BEMAnimationManager.m */,
+				D386C15DE37BACB902C8523C174A88E5 /* BEMCheckBox.h */,
+				740BA1E8A2A4707A56A31D4A0FD64F8E /* BEMCheckBox.m */,
+				59BC53FBE756A3EDCA7CF2E30B5C2030 /* BEMCheckBoxGroup.h */,
+				8B6E34AA5F8D7FF4EDCADE44286422FE /* BEMCheckBoxGroup.m */,
+				2908383A431FB449374AF77AD0F7A98B /* BEMPathManager.h */,
+				825B5731C41C48AAA90E7B9EA86D1657 /* BEMPathManager.m */,
+				F86B9B71E6F83FBE77368B79FBDDE5D0 /* Support Files */,
+			);
+			name = BEMCheckBox;
+			path = BEMCheckBox;
+			sourceTree = "<group>";
+		};
+		A4859A205AD06E18ADEDD705341D6BB5 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				9BCE08BE77AB2657955467B5335C5F6B /* CoreGraphics.framework */,
+				CA6BE1E6D4D2F6A7C57D9393D9807934 /* Foundation.framework */,
+				6A166D1CF70BED863053880F4113A197 /* MobileCoreServices.framework */,
+				64F3955A046A7873C73DC0B712DA51E9 /* QuartzCore.framework */,
+				807775E167F1B0355006FC634C959051 /* Security.framework */,
+				7E395A5633F7B89561AE0C90FC1929C7 /* SystemConfiguration.framework */,
+				085F79214751268AE692BCBBE3B3AC38 /* UIKit.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		B13E9F995D30A3E36386C05D82AF6CA1 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				34C5940747B647E0EF23C0773061B8BD /* Info.plist */,
+				97C3868F3D39D3AAED0A8F731939F443 /* MBProgressHUD.modulemap */,
+				C25957C332088BD16F0303787AD0CD4B /* MBProgressHUD.xcconfig */,
+				4D0DBF2BA9F5C6461D9BBCFFD980D0CC /* MBProgressHUD-dummy.m */,
+				68C392E48F0A6B02FD90E4E5644B2DD6 /* MBProgressHUD-prefix.pch */,
+				6D0E2B15F3AE68A6D576B2F6335A74C0 /* MBProgressHUD-umbrella.h */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/MBProgressHUD";
+			sourceTree = "<group>";
+		};
+		C01405C8BDCB83ABB0FBEC9094DD0133 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				D4E2E42388558AD691C6D4DAD56DA4E7 /* Pods-Skycoin */,
+				49F35BCA30B7A379B7E8EC7EF4F3C39E /* Pods-SkycoinTests */,
+				E2028FAE09B3D26D164C8BCD9E133232 /* Pods-SkycoinUITests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		D4E2E42388558AD691C6D4DAD56DA4E7 /* Pods-Skycoin */ = {
+			isa = PBXGroup;
+			children = (
+				31EDDF51701665641A714D5812F36719 /* Info.plist */,
+				6816168A582884BDDB61A5AD9C4588C6 /* Pods-Skycoin.modulemap */,
+				02CBD07A59E5638321B89ACA0996DBE1 /* Pods-Skycoin-acknowledgements.markdown */,
+				8EA652BE0391C422109EE965E68BECAD /* Pods-Skycoin-acknowledgements.plist */,
+				53B95C26750A4078E61CA4BDEDC7D601 /* Pods-Skycoin-dummy.m */,
+				D138E74238410530CE28580AF9B7D3B2 /* Pods-Skycoin-frameworks.sh */,
+				1F2564A224BDBA5983F9377DBD7EA0B6 /* Pods-Skycoin-resources.sh */,
+				9CBEFA1FB1BA7A67C54C3CB3C95DCEE4 /* Pods-Skycoin-umbrella.h */,
+				5A30DD74B45443721DDAD0EB638A4ABA /* Pods-Skycoin.debug.xcconfig */,
+				F86164EE60119F9DF4890B54375E7875 /* Pods-Skycoin.release.xcconfig */,
+			);
+			name = "Pods-Skycoin";
+			path = "Target Support Files/Pods-Skycoin";
+			sourceTree = "<group>";
+		};
+		DF97A5EB115CFB677D036F58A63E72FE /* Fabric */ = {
+			isa = PBXGroup;
+			children = (
+				CFFE4BAB52183390606A1215BEA2F486 /* FABAttributes.h */,
+				828003BAEB0199D2AE3443DF3A86D28E /* Fabric.h */,
+				92DDCB7226CAF2158186E502DE2C411D /* Frameworks */,
+			);
+			name = Fabric;
+			path = Fabric;
+			sourceTree = "<group>";
+		};
+		E1E0BAC278F8C89576D0FAA6AA9DB98F /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				9C1F4BF6746FE971742F98D1700F3956 /* DGRunkeeperSwitch.modulemap */,
+				D6A84FC62091E18FB436349CB528FE95 /* DGRunkeeperSwitch.xcconfig */,
+				02047367DC3078F1518EA6EF3BC0A147 /* DGRunkeeperSwitch-dummy.m */,
+				F1D155E3EA72B43B47E51A067F8C4268 /* DGRunkeeperSwitch-prefix.pch */,
+				DB72FC4B35132869DEC678F719A8CEDB /* DGRunkeeperSwitch-umbrella.h */,
+				8894D3D6EB0B3DB76C7A4691D484ABD5 /* Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/DGRunkeeperSwitch";
+			sourceTree = "<group>";
+		};
+		E2028FAE09B3D26D164C8BCD9E133232 /* Pods-SkycoinUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F139AE0F9FDADB6B65382599D41BAB29 /* Info.plist */,
+				A1111C860606F90FB4284ED3A8F63BFD /* Pods-SkycoinUITests.modulemap */,
+				D1FED9BE88F0E2764F76F426DD9CB815 /* Pods-SkycoinUITests-acknowledgements.markdown */,
+				ADCEBFE976640FE9F2EF678F2D3CCF14 /* Pods-SkycoinUITests-acknowledgements.plist */,
+				8D657EF68A5AF589BDF90C93C9017F9C /* Pods-SkycoinUITests-dummy.m */,
+				189B85D13BBAEE1FB2984479494709EB /* Pods-SkycoinUITests-frameworks.sh */,
+				6C54303CCABDC52C00D319AC21462330 /* Pods-SkycoinUITests-resources.sh */,
+				9D077BC3B65216B51E93505928AE8C17 /* Pods-SkycoinUITests-umbrella.h */,
+				AE0603F097BBDDA4D8DAC4DE10F1A424 /* Pods-SkycoinUITests.debug.xcconfig */,
+				FDA6EF3972478DAD9D49852538E955F5 /* Pods-SkycoinUITests.release.xcconfig */,
+			);
+			name = "Pods-SkycoinUITests";
+			path = "Target Support Files/Pods-SkycoinUITests";
+			sourceTree = "<group>";
+		};
+		E28E0DAADA322F578A46E5F5660F3990 /* Crashlytics */ = {
+			isa = PBXGroup;
+			children = (
+				69ACC2BEC2A4F53CA2A1056F505BFE13 /* ANSCompatibility.h */,
+				3FADC9FD4E058C9525A8AA8A3F7D3672 /* Answers.h */,
+				601150978FE8708503DC12C59143DDBE /* CLSAttributes.h */,
+				FA801D4A287235E35E86E708A962F747 /* CLSLogging.h */,
+				F013365B87B197255AC6C6A8E4FEC37D /* CLSReport.h */,
+				3ECAA650C1B2BFA7E0ADC51269F51D6E /* CLSStackFrame.h */,
+				F7CBA2DB8D0D314C45FB64D75ADCBC2A /* Crashlytics.h */,
+				28F3795B48A0EAD2666D97C7C5E1F728 /* Frameworks */,
+			);
+			name = Crashlytics;
+			path = Crashlytics;
+			sourceTree = "<group>";
+		};
+		E7B5618E2738CA9FB5F708E773046570 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				970EB8ED70E22FF975820168AF7F2D6F /* SAMKeychain.bundle */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		F567A258B0860107C541ACA882F37B5F /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				68793B71D56175C7AD7206C1C6050458 /* AFNetworkActivityLogger */,
+				06623D26A54561426F40C11B25A1ED3F /* AFNetworking */,
+				A2DE70788BA7CEC798BA03564D3775CC /* BEMCheckBox */,
+				E28E0DAADA322F578A46E5F5660F3990 /* Crashlytics */,
+				423429CA0D068BEDA77C0E8248BD586E /* DGRunkeeperSwitch */,
+				DF97A5EB115CFB677D036F58A63E72FE /* Fabric */,
+				96DDED942354CA4C9034D90EA8F2E6F0 /* MBProgressHUD */,
+				67A8C9A6370CCD3F9114137CDFB3ADA7 /* PFNavigationDropdownMenu */,
+				FC5494D3ACA69E6D7C2F6D114D5E5314 /* SAMKeychain */,
+				84E4F165A86160890D6CDDB6A34B4573 /* TOPasscodeViewController */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		F6DEF2D45BB72943C9E424D8F20DB9CD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1C50DFA32EF114444A5E8C6855F749B5 /* AFNetworking.framework */,
+				A4859A205AD06E18ADEDD705341D6BB5 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F86B9B71E6F83FBE77368B79FBDDE5D0 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				60E955FE6169FD8DE6E6424282D39444 /* BEMCheckBox.modulemap */,
+				E5363A3F4A92204EA5C6563BECB36649 /* BEMCheckBox.xcconfig */,
+				ED3AB708A4504F3F0990086D05C40FC0 /* BEMCheckBox-dummy.m */,
+				FD764081BEF8E5D1EBF104513CA73A84 /* BEMCheckBox-prefix.pch */,
+				F0867B48EA7BA5B19B6C0312608D5474 /* BEMCheckBox-umbrella.h */,
+				EFC2A7AF48DE10FE64755ED354EE2286 /* Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/BEMCheckBox";
+			sourceTree = "<group>";
+		};
+		F8D7987973ADE96621C6258B55F28927 /* Reachability */ = {
+			isa = PBXGroup;
+			children = (
+				08D7B6EA81628AFB2057C4FA0A51A853 /* AFNetworkReachabilityManager.h */,
+				E26F12A44A374811DEDA555E858ECF06 /* AFNetworkReachabilityManager.m */,
+			);
+			name = Reachability;
+			sourceTree = "<group>";
+		};
+		F9BB48C31D66D39BE5167967F0BBAEE4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F517D0CA1DC80DE911AF85CEFC4F41D7 /* PFNavigationDropdownMenu.bundle */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		FC5494D3ACA69E6D7C2F6D114D5E5314 /* SAMKeychain */ = {
+			isa = PBXGroup;
+			children = (
+				1CBB49B6AC63BFD45FFBCCA09B0881BC /* SAMKeychain.h */,
+				5238E9A08623217FD5535F50B43DB40B /* SAMKeychain.m */,
+				140B4AC7DBB421D5391B853F1EA0F058 /* SAMKeychainQuery.h */,
+				64839A15F8C1D3F823C8F4F73E1950F1 /* SAMKeychainQuery.m */,
+				E7B5618E2738CA9FB5F708E773046570 /* Resources */,
+				415FB9FC558F567E6FE6161B8C5CE4F7 /* Support Files */,
+			);
+			name = SAMKeychain;
+			path = SAMKeychain;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		0D8B9172CCE029A8B46F3527E7AF4A60 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20DA1F10250E18E306D92518F6812C31 /* AFAutoPurgingImageCache.h in Headers */,
+				E9AA23E63F5A9CDCBC7098264BF7074A /* AFHTTPSessionManager.h in Headers */,
+				A5BC45CF5407773ADF00ABEA8BA0BC58 /* AFImageDownloader.h in Headers */,
+				65DD8662C9BFD7FA013477CA4C57E8E9 /* AFNetworkActivityIndicatorManager.h in Headers */,
+				5ED16392B78D05DAC5EDEDB911E85CD8 /* AFNetworking-umbrella.h in Headers */,
+				B14629B322C9358D0DEEAD36525E574D /* AFNetworking.h in Headers */,
+				FE5B45AFF1D71F3E6358D84E83E881D4 /* AFNetworkReachabilityManager.h in Headers */,
+				B8842D15B2D1D7805B47EB94E147ACA3 /* AFSecurityPolicy.h in Headers */,
+				9CF55DDEA94FB9BFDE90AADF77AD3D21 /* AFURLRequestSerialization.h in Headers */,
+				2F8BDE2D4A6DA2E0A1CD760BE45B558E /* AFURLResponseSerialization.h in Headers */,
+				23EEA5B3DFE620AEDF97074DF86C173B /* AFURLSessionManager.h in Headers */,
+				AF2AE203B3D47418C2BBB0BCFEBEB4ED /* UIActivityIndicatorView+AFNetworking.h in Headers */,
+				547F80060E6B9D3210A75AA11E21A966 /* UIButton+AFNetworking.h in Headers */,
+				053AF7CCAD7AAA896B2CBE4E0AD05E5F /* UIImage+AFNetworking.h in Headers */,
+				6ED3B5E37C524B7515FD1887BAF98A44 /* UIImageView+AFNetworking.h in Headers */,
+				C8D6FB787214AD78427EA65F267498BD /* UIKit+AFNetworking.h in Headers */,
+				0143F2FA3E469B0B371E778C4B1EB6E7 /* UIProgressView+AFNetworking.h in Headers */,
+				E189F74F2BFA4F2B908269E24C3387E9 /* UIRefreshControl+AFNetworking.h in Headers */,
+				C1F56DB0B2FBB5BCC040EF57B0DB4F5B /* UIWebView+AFNetworking.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		197B7877D5D346F405BDD059EF96DBDC /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28A794912ED1E06B05D96DF5ED0AED19 /* MBProgressHUD-umbrella.h in Headers */,
+				A5BF8DBDD8660DBCFE712657F3D82BDA /* MBProgressHUD.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22D351CC9D439E348F9463DF836A7A1E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07C8EE04A636DE834A07661A61DC56AC /* TOPasscodeButtonLabel.h in Headers */,
+				B27937372F0FB5CD467A5C1D8422A169 /* TOPasscodeCircleButton.h in Headers */,
+				F298DF234C3DE7DE8E0C5D57CDEAC3D6 /* TOPasscodeCircleImage.h in Headers */,
+				C557E158B337693A808863105BCE3E12 /* TOPasscodeCircleView.h in Headers */,
+				704A352B53855CF509B22D10F2E5870B /* TOPasscodeFixedInputView.h in Headers */,
+				6708C7E717C51D55660D338E33A52D30 /* TOPasscodeInputField.h in Headers */,
+				DD7B174E0451F8FCAC959AB9E1013A7C /* TOPasscodeKeypadView.h in Headers */,
+				A4CEE3F4E6C7F03C55FC2359FA22E23B /* TOPasscodeSettingsKeypadButton.h in Headers */,
+				BFE4BEE0717BFD9577868C65138409AE /* TOPasscodeSettingsKeypadView.h in Headers */,
+				318EF13764690C97B5FDCF7EC645DAD8 /* TOPasscodeSettingsViewController.h in Headers */,
+				11F7599DAFD3D73F044A8E355201B05B /* TOPasscodeSettingsWarningLabel.h in Headers */,
+				129C66DAAE79038445E15E690D0B5D49 /* TOPasscodeVariableInputView.h in Headers */,
+				7AD91D1B25129B137D381C90960524F5 /* TOPasscodeView.h in Headers */,
+				7DCFE74BE9CA95DBF10D4DADFFEAF690 /* TOPasscodeViewContentLayout.h in Headers */,
+				11A11DA0908B6517A5BCBE5A911E9E4D /* TOPasscodeViewController-umbrella.h in Headers */,
+				634F620280F8F15BA98098CFE21C246D /* TOPasscodeViewController.h in Headers */,
+				A7D3D4300996321282B816FC309EDCC2 /* TOPasscodeViewControllerAnimatedTransitioning.h in Headers */,
+				A190EC605E56F1BE16E6BAAE8A6470C3 /* TOPasscodeViewControllerConstants.h in Headers */,
+				826ECDC36953A0FC79F7A66FB3C4A19F /* TOSettingsKeypadImage.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4353A9F9EB9CE5894257FB789C6F6A06 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F0BBED22FA4F8F2EF461F8A7D198D43 /* Pods-Skycoin-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6027F6767D4F0F08AD5CBCE9E4192827 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18F57873BAE949F334DA9D57D020B121 /* BEMAnimationManager.h in Headers */,
+				03BC7C44A0DD8215B92B20511FEABCE1 /* BEMCheckBox-umbrella.h in Headers */,
+				9A8BC36CCD3769C0DCEB4213A5019BB7 /* BEMCheckBox.h in Headers */,
+				AC08ACC8E35090E01239B8163297A0EA /* BEMCheckBoxGroup.h in Headers */,
+				8A6B44636886520707544BC52CCD2ABF /* BEMPathManager.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7778E62ED37CC700277C258791BA82D4 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27D7A8E2377473C92DDAF782475A6290 /* Pods-SkycoinTests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		800F84CD9916B6FA3D67B49C146AE8ED /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33C3F3A545844A59D7382247947357C5 /* SAMKeychain-umbrella.h in Headers */,
+				E4FB61D1FE5B8C685CD35A30C5797AB2 /* SAMKeychain.h in Headers */,
+				4AF5C5731B48666BF04DD69C17700981 /* SAMKeychainQuery.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		811A45D1573EEB7FEB987EEC932ABB02 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A91B5A44F56780B6B53D22ADAC9C8B4 /* Pods-SkycoinUITests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF491FF27302439244D01986352F2FCA /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4ABF840ADF82B025B30E7364A9D9A98 /* DGRunkeeperSwitch-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D51192175A532137CA3969C0D497D300 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2FFE1B8080CB5EE000DA69CA5DC8B643 /* AFNetworkActivityConsoleLogger.h in Headers */,
+				DE62BFFD0A525194BC084F9EDD854228 /* AFNetworkActivityLogger-umbrella.h in Headers */,
+				0FD973799CF59A0AB12070E4BE43A66F /* AFNetworkActivityLogger.h in Headers */,
+				FC894FCA459FDCF7DAA168E65D285367 /* AFNetworkActivityLoggerProtocol.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA725773691CCD52F04CB4729A696955 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D10E1C8FB38C195219756B8EF403C79 /* PFConfiguration.h in Headers */,
+				AC492A322D5E5A47FCC720AE18049DD6 /* PFNavigationDropdownMenu-umbrella.h in Headers */,
+				6CC7A49CA28D561B43225B2D36F20702 /* PFNavigationDropdownMenu.h in Headers */,
+				C85E4FAD3290D93E51793861AE9B68B8 /* PFTableCellContentView.h in Headers */,
+				51A43CA978C0BD9E1238C715D3F5C0F3 /* PFTableView.h in Headers */,
+				C03107438C2600471ABE91009090893F /* PFTableViewCell.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		1F710490558E3CB8EC293EFB99A8C2A1 /* TOPasscodeViewController */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 58454E862F89EFF3A8007C17CA1EC6F1 /* Build configuration list for PBXNativeTarget "TOPasscodeViewController" */;
+			buildPhases = (
+				E7BA9E4EE48DE11230CD398FBD520A5E /* Sources */,
+				C3FBB591D0D87A6AC142BA378D848F5F /* Frameworks */,
+				22D351CC9D439E348F9463DF836A7A1E /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TOPasscodeViewController;
+			productName = TOPasscodeViewController;
+			productReference = 5972856065CCDB23D6E7BDAD10379BD3 /* TOPasscodeViewController.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		3E900D4FC5E2FBE2B8E22A913BFD58EA /* SAMKeychain */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4BC321C15AEAC8DB223CFCC3BFFADEE0 /* Build configuration list for PBXNativeTarget "SAMKeychain" */;
+			buildPhases = (
+				F9CF6FC38CD0BFD22ECDF6B0F0ACF0DF /* Sources */,
+				F88E961326B49A3FC1CA60E36F8FBD94 /* Frameworks */,
+				800F84CD9916B6FA3D67B49C146AE8ED /* Headers */,
+				C31FC9C37DB2EAEFC06004713C1FEEC9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SAMKeychain;
+			productName = SAMKeychain;
+			productReference = 9B85FECB8B5B56CA3B7AAE3EBE9BEF46 /* SAMKeychain.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		41FA54D12162DAD51D02FC58A2CD5034 /* MBProgressHUD */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC1874913BA1F82C4953C3C7F551AB22 /* Build configuration list for PBXNativeTarget "MBProgressHUD" */;
+			buildPhases = (
+				FE8E0446C3B3B52779E8DE373E495A61 /* Sources */,
+				B57774E30FD88AE26F9037E1360E947B /* Frameworks */,
+				197B7877D5D346F405BDD059EF96DBDC /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MBProgressHUD;
+			productName = MBProgressHUD;
+			productReference = F24BA6836AE2131DCAA6D8F6E92FFD89 /* MBProgressHUD.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		45D3CEDE1A84881FD90B952E08304081 /* Pods-SkycoinUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9054328C8714A77795B774C276779025 /* Build configuration list for PBXNativeTarget "Pods-SkycoinUITests" */;
+			buildPhases = (
+				2CF457E9EBC35D1B3DE1575FC257281F /* Sources */,
+				D1892B38938F3D52756F5CAA99EAB109 /* Frameworks */,
+				811A45D1573EEB7FEB987EEC932ABB02 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				558BAA1B67723E4498B8E268BB2706B2 /* PBXTargetDependency */,
+			);
+			name = "Pods-SkycoinUITests";
+			productName = "Pods-SkycoinUITests";
+			productReference = B8A4B5C07E1556D58F64B390A1CF0DBA /* Pods_SkycoinUITests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		4BBA8C6DAD5479B62EC0E836CD12A5A6 /* Pods-SkycoinTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1516A81B675A7593B2FA488D3E22DCB0 /* Build configuration list for PBXNativeTarget "Pods-SkycoinTests" */;
+			buildPhases = (
+				A5BE4A9971C3264FDAF500297924314D /* Sources */,
+				3B50DE15F0BA5C223F567EB8BDD420AD /* Frameworks */,
+				7778E62ED37CC700277C258791BA82D4 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				03C8C7AE2B8EA9A85A97F7E98C8A8F95 /* PBXTargetDependency */,
+			);
+			name = "Pods-SkycoinTests";
+			productName = "Pods-SkycoinTests";
+			productReference = D68167CAD90260F3F9E8A18D957BBCFF /* Pods_SkycoinTests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		91EA7F837976530F9A53975F9CB05F79 /* AFNetworking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B427E3BB62A65751AF74A24E32C5CC10 /* Build configuration list for PBXNativeTarget "AFNetworking" */;
+			buildPhases = (
+				0704365FB942B337C74FE37C2BFF3A74 /* Sources */,
+				19C5101211F8C59061D3FA6FF054ECFB /* Frameworks */,
+				0D8B9172CCE029A8B46F3527E7AF4A60 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AFNetworking;
+			productName = AFNetworking;
+			productReference = 0876660615AEC0616954B331253CF6F9 /* AFNetworking.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		AED57AA83A1A926E386E1AE631FB00E1 /* PFNavigationDropdownMenu */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D14F97FA0C8E2596C9ACB56FE05021BC /* Build configuration list for PBXNativeTarget "PFNavigationDropdownMenu" */;
+			buildPhases = (
+				41F67A9950E2833E5A30EFADA9AECA02 /* Sources */,
+				2DC9E0397177EFB55850A16BF4904C2F /* Frameworks */,
+				FA725773691CCD52F04CB4729A696955 /* Headers */,
+				5D9BEF713B6D7456FDE525F37EA42FE9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PFNavigationDropdownMenu;
+			productName = PFNavigationDropdownMenu;
+			productReference = C29A6B8F038E7A71CD8D6CD47CA5C58C /* PFNavigationDropdownMenu.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		B25474DF50658971279CADB4829DAD9F /* AFNetworkActivityLogger */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 243B43AD7B0F40CDB3C3950E5781A421 /* Build configuration list for PBXNativeTarget "AFNetworkActivityLogger" */;
+			buildPhases = (
+				4ECA51A340142EF22A26D39B76AC1374 /* Sources */,
+				BB53631C93B10865265B1F298A6C00DB /* Frameworks */,
+				D51192175A532137CA3969C0D497D300 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0D79B0F30A10DA850AE8A8F6A4748323 /* PBXTargetDependency */,
+			);
+			name = AFNetworkActivityLogger;
+			productName = AFNetworkActivityLogger;
+			productReference = 8C26055C7CC7D6358BA7570E1590777B /* AFNetworkActivityLogger.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		BC19A72FB7D1DB0B2CC5F6C5CF2400F4 /* BEMCheckBox */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 020E578A97CC1DF9DC645C21BD1D2A8D /* Build configuration list for PBXNativeTarget "BEMCheckBox" */;
+			buildPhases = (
+				3166FED8D0EB704FBAF3616D4369ABD7 /* Sources */,
+				3F3EE5C24DBC8CF6E39D136821D9AD7A /* Frameworks */,
+				6027F6767D4F0F08AD5CBCE9E4192827 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BEMCheckBox;
+			productName = BEMCheckBox;
+			productReference = 490AED3ED73E51E439E16FE49A2C6693 /* BEMCheckBox.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		D1B2ECD4D8D99A13A37754025DADAEAB /* Pods-Skycoin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8416991AC5193679FF88BD4AF40E75AF /* Build configuration list for PBXNativeTarget "Pods-Skycoin" */;
+			buildPhases = (
+				80068BD36C25DFC918CF3E83B7AFCA6C /* Sources */,
+				A3071C700162839D835A0454FD530BC6 /* Frameworks */,
+				4353A9F9EB9CE5894257FB789C6F6A06 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				36D11467E310713DB0485CD55E6A8E6E /* PBXTargetDependency */,
+				C5707B5B857D5E57E7CE8C4A01BB8951 /* PBXTargetDependency */,
+				2F64A5C4D28D7B20B7C43A28647A7F11 /* PBXTargetDependency */,
+				4334B2B8BCFDD4E52BC04A0D647B119F /* PBXTargetDependency */,
+				3DC5657A7141AD9FA436B50644ACFBC3 /* PBXTargetDependency */,
+				679843688E360F68385F582388B18F79 /* PBXTargetDependency */,
+				4462103B4E1237CC2DB049DB0590E34B /* PBXTargetDependency */,
+				915D04EA31DF56B2DA964E3763FE95F8 /* PBXTargetDependency */,
+			);
+			name = "Pods-Skycoin";
+			productName = "Pods-Skycoin";
+			productReference = 2DE4902366FFB002A1CAF0C39C6D81E5 /* Pods_Skycoin.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		E6201897E03F1CF81B18D371B6BEA2CB /* DGRunkeeperSwitch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2CFE496EF0821A26BCBB5CE845E8233 /* Build configuration list for PBXNativeTarget "DGRunkeeperSwitch" */;
+			buildPhases = (
+				F94B9D8FF97D209CC3297FCBE4E21ADA /* Sources */,
+				42363E06411E6D268B8B0216D8266D55 /* Frameworks */,
+				CF491FF27302439244D01986352F2FCA /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DGRunkeeperSwitch;
+			productName = DGRunkeeperSwitch;
+			productReference = 02BC7E83781E631A60E5366DF1E2F765 /* DGRunkeeperSwitch.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D41D8CD98F00B204E9800998ECF8427E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0930;
+				LastUpgradeCheck = 0930;
+			};
+			buildConfigurationList = 2D8E8EC45A3A1A1D94AE762CB5028504 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 7DB346D0F39D3F0E887471402A8071AB;
+			productRefGroup = 15FA065559753B3AAAF19EDD5EA53218 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B25474DF50658971279CADB4829DAD9F /* AFNetworkActivityLogger */,
+				91EA7F837976530F9A53975F9CB05F79 /* AFNetworking */,
+				BC19A72FB7D1DB0B2CC5F6C5CF2400F4 /* BEMCheckBox */,
+				E6201897E03F1CF81B18D371B6BEA2CB /* DGRunkeeperSwitch */,
+				41FA54D12162DAD51D02FC58A2CD5034 /* MBProgressHUD */,
+				AED57AA83A1A926E386E1AE631FB00E1 /* PFNavigationDropdownMenu */,
+				D1B2ECD4D8D99A13A37754025DADAEAB /* Pods-Skycoin */,
+				4BBA8C6DAD5479B62EC0E836CD12A5A6 /* Pods-SkycoinTests */,
+				45D3CEDE1A84881FD90B952E08304081 /* Pods-SkycoinUITests */,
+				3E900D4FC5E2FBE2B8E22A913BFD58EA /* SAMKeychain */,
+				1F710490558E3CB8EC293EFB99A8C2A1 /* TOPasscodeViewController */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5D9BEF713B6D7456FDE525F37EA42FE9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AB3AF5FB2716A625141BC0D72F55A17 /* PFNavigationDropdownMenu.bundle in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C31FC9C37DB2EAEFC06004713C1FEEC9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A5283F73B60719E51EFB969A5F4B550 /* SAMKeychain.bundle in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0704365FB942B337C74FE37C2BFF3A74 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE95FBFE6EAF3F2746263FBF94F3117B /* AFAutoPurgingImageCache.m in Sources */,
+				977E7B781F677165977FAD748469B43A /* AFHTTPSessionManager.m in Sources */,
+				7DBF655E17BAF745109A0D1D80E354A1 /* AFImageDownloader.m in Sources */,
+				F7A72C33EAC732BE9FA3ED266BE10521 /* AFNetworkActivityIndicatorManager.m in Sources */,
+				C7074404183E9317213CB3C7860569F3 /* AFNetworking-dummy.m in Sources */,
+				E4A09985A4D5BE15F2F670CA047A0D53 /* AFNetworkReachabilityManager.m in Sources */,
+				A6564EA8B2E29918E25884160B082CE2 /* AFSecurityPolicy.m in Sources */,
+				C4968D3D4BAFB3E0558B256070AA776C /* AFURLRequestSerialization.m in Sources */,
+				72BF7C29D676CF417060D3C91C24617D /* AFURLResponseSerialization.m in Sources */,
+				9407CD6EBA0162A0C82C03EF446067F2 /* AFURLSessionManager.m in Sources */,
+				EEF01B3C9BD6EB7A950228D2371230FE /* UIActivityIndicatorView+AFNetworking.m in Sources */,
+				1209285FF8FE87016038F46AA0CAA10D /* UIButton+AFNetworking.m in Sources */,
+				9EB5F845ACCC80513513D70194663D39 /* UIImageView+AFNetworking.m in Sources */,
+				7CDE8636960541C019000064469A424B /* UIProgressView+AFNetworking.m in Sources */,
+				DA0119DF0EBDD88540E28B637FDD4FF2 /* UIRefreshControl+AFNetworking.m in Sources */,
+				031CDE838615EE2DF60A56CAE28F3BD8 /* UIWebView+AFNetworking.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CF457E9EBC35D1B3DE1575FC257281F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEF44A425064CEC9B06E6222CDA5945F /* Pods-SkycoinUITests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3166FED8D0EB704FBAF3616D4369ABD7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF5BB6C5CBF58128AE6C9AA5950F2AB1 /* BEMAnimationManager.m in Sources */,
+				A80BA46B97BD1273DAA97821F4DFB963 /* BEMCheckBox-dummy.m in Sources */,
+				55CF856B8BA12BB2472B08B6D5D9125A /* BEMCheckBox.m in Sources */,
+				20909B18A454E0797F343764AD7FCA11 /* BEMCheckBoxGroup.m in Sources */,
+				3F4B331558094E9EBADCB4BBE25519C0 /* BEMPathManager.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		41F67A9950E2833E5A30EFADA9AECA02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F28ABA6699189C87CA17EFA88C8C9CF /* PFConfiguration.m in Sources */,
+				526E68F3AD0F0F6866120BB5DD189C73 /* PFNavigationDropdownMenu-dummy.m in Sources */,
+				978792B9BDC957E6CF59CC6D18FD0FCF /* PFNavigationDropdownMenu.m in Sources */,
+				F58199795CE8B4051F072B1BA58737A4 /* PFTableCellContentView.m in Sources */,
+				E18D16EE879E8283EDE627FEC4D6153F /* PFTableView.m in Sources */,
+				1B950DD9863FAF991ED15350A4E0DAAF /* PFTableViewCell.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4ECA51A340142EF22A26D39B76AC1374 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7605854AED32F6A040C1FE084774546E /* AFNetworkActivityConsoleLogger.m in Sources */,
+				ABCB1FEFD2F8A17E42EB8E2066BA2403 /* AFNetworkActivityLogger-dummy.m in Sources */,
+				EC92C790DC7CC42095BBCD830382601B /* AFNetworkActivityLogger.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80068BD36C25DFC918CF3E83B7AFCA6C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12FD15FA23F852E07034F739D952C580 /* Pods-Skycoin-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A5BE4A9971C3264FDAF500297924314D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D95862BDE214A4E6E27A8C9B70FBE745 /* Pods-SkycoinTests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7BA9E4EE48DE11230CD398FBD520A5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A081FE9B916379E2DCEDBD0B9E7B6FDA /* TOPasscodeButtonLabel.m in Sources */,
+				5B954E13F80CEBF0185E307CFC35449C /* TOPasscodeCircleButton.m in Sources */,
+				984575DA91A86F1E2B692C5B694F25DB /* TOPasscodeCircleImage.m in Sources */,
+				B8D0CB4E4925A5AFE97D1EBF27F21E1B /* TOPasscodeCircleView.m in Sources */,
+				79D6E2C4C6DB58C4C4C05F2D22EC4402 /* TOPasscodeFixedInputView.m in Sources */,
+				FB83043CF9F98B015DC3C0E2FEC1DB1E /* TOPasscodeInputField.m in Sources */,
+				55C2200FCC7A7DCAAB394F3A15D4F62B /* TOPasscodeKeypadView.m in Sources */,
+				0A829F7CABA02820CACDC876FD789821 /* TOPasscodeSettingsKeypadButton.m in Sources */,
+				02ADFA38B86AD7A75E135DC914AEE2EA /* TOPasscodeSettingsKeypadView.m in Sources */,
+				49A383CC663DE2E32543F1C270C134A3 /* TOPasscodeSettingsViewController.m in Sources */,
+				921EAD8CA818116DF40A71D465B3211C /* TOPasscodeSettingsWarningLabel.m in Sources */,
+				23447FC732930D6B4C4B493F007BFF2E /* TOPasscodeVariableInputView.m in Sources */,
+				3E1E6280B5EC0AC61DB1FCE2BAB89C3C /* TOPasscodeView.m in Sources */,
+				7C0F3432ED31086053F6A665DF6A1896 /* TOPasscodeViewContentLayout.m in Sources */,
+				B57C019E1B54A5ECCDAB02D72D0D008C /* TOPasscodeViewController-dummy.m in Sources */,
+				1E4448BCFFA8C82B8E7151B71EADB8A2 /* TOPasscodeViewController.m in Sources */,
+				4AB9A9609DEA9445FD552B7CDF372464 /* TOPasscodeViewControllerAnimatedTransitioning.m in Sources */,
+				C75A22E87883424E03DB5D9D7A31F9CB /* TOSettingsKeypadImage.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F94B9D8FF97D209CC3297FCBE4E21ADA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45558F94144D7848AC888141CABBB422 /* DGRunkeeperSwitch-dummy.m in Sources */,
+				E86A29676433A94894524DDC3B6DBC8F /* DGRunkeeperSwitch.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9CF6FC38CD0BFD22ECDF6B0F0ACF0DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FEB3C5829068F611D83E262F90AC6FBF /* SAMKeychain-dummy.m in Sources */,
+				5AB5EE990D03EA583BF8404EB12B4125 /* SAMKeychain.m in Sources */,
+				B0A570116DED69B38C5AB089C1C9A31F /* SAMKeychainQuery.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE8E0446C3B3B52779E8DE373E495A61 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0968524ED4DE8DF7834055C5B6089D72 /* MBProgressHUD-dummy.m in Sources */,
+				897C38C8E3C31950E2E93A4D6937CCC4 /* MBProgressHUD.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		03C8C7AE2B8EA9A85A97F7E98C8A8F95 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-Skycoin";
+			target = D1B2ECD4D8D99A13A37754025DADAEAB /* Pods-Skycoin */;
+			targetProxy = A365949CAC6D27BFDA35ABC142F2E6D0 /* PBXContainerItemProxy */;
+		};
+		0D79B0F30A10DA850AE8A8F6A4748323 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AFNetworking;
+			target = 91EA7F837976530F9A53975F9CB05F79 /* AFNetworking */;
+			targetProxy = E8A0F765FCA90120E106A080E4E2B88C /* PBXContainerItemProxy */;
+		};
+		2F64A5C4D28D7B20B7C43A28647A7F11 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BEMCheckBox;
+			target = BC19A72FB7D1DB0B2CC5F6C5CF2400F4 /* BEMCheckBox */;
+			targetProxy = B81D4C46607A842391193CCFEEB345B2 /* PBXContainerItemProxy */;
+		};
+		36D11467E310713DB0485CD55E6A8E6E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AFNetworkActivityLogger;
+			target = B25474DF50658971279CADB4829DAD9F /* AFNetworkActivityLogger */;
+			targetProxy = 236B7EAA833B8C2E2BC60DF19A156AB7 /* PBXContainerItemProxy */;
+		};
+		3DC5657A7141AD9FA436B50644ACFBC3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MBProgressHUD;
+			target = 41FA54D12162DAD51D02FC58A2CD5034 /* MBProgressHUD */;
+			targetProxy = 1B9ECA407F1D56BBA9C8DFC63574BC4E /* PBXContainerItemProxy */;
+		};
+		4334B2B8BCFDD4E52BC04A0D647B119F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = DGRunkeeperSwitch;
+			target = E6201897E03F1CF81B18D371B6BEA2CB /* DGRunkeeperSwitch */;
+			targetProxy = ED26FA21CC0979D5D7F089EF884331EF /* PBXContainerItemProxy */;
+		};
+		4462103B4E1237CC2DB049DB0590E34B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SAMKeychain;
+			target = 3E900D4FC5E2FBE2B8E22A913BFD58EA /* SAMKeychain */;
+			targetProxy = 5A24F5099CD92808B048C915D4AB8BB1 /* PBXContainerItemProxy */;
+		};
+		558BAA1B67723E4498B8E268BB2706B2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-Skycoin";
+			target = D1B2ECD4D8D99A13A37754025DADAEAB /* Pods-Skycoin */;
+			targetProxy = AF595A8951D659202C61779941F8F65E /* PBXContainerItemProxy */;
+		};
+		679843688E360F68385F582388B18F79 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PFNavigationDropdownMenu;
+			target = AED57AA83A1A926E386E1AE631FB00E1 /* PFNavigationDropdownMenu */;
+			targetProxy = A1C777E5629657A371885C7BE67E5C20 /* PBXContainerItemProxy */;
+		};
+		915D04EA31DF56B2DA964E3763FE95F8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = TOPasscodeViewController;
+			target = 1F710490558E3CB8EC293EFB99A8C2A1 /* TOPasscodeViewController */;
+			targetProxy = 0C013518D67DE26ACA96886A72C6798F /* PBXContainerItemProxy */;
+		};
+		C5707B5B857D5E57E7CE8C4A01BB8951 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AFNetworking;
+			target = 91EA7F837976530F9A53975F9CB05F79 /* AFNetworking */;
+			targetProxy = C9108AB3DAF84B79156D822E6E63D60F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0029399B2A24198C1B04AF8583AAE865 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4418D960900B3C513A198A4E593AADAE /* TOPasscodeViewController.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/TOPasscodeViewController/TOPasscodeViewController-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/TOPasscodeViewController/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.3;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/TOPasscodeViewController/TOPasscodeViewController.modulemap";
+				PRODUCT_MODULE_NAME = TOPasscodeViewController;
+				PRODUCT_NAME = TOPasscodeViewController;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		15C929711F5E3B67D6B9E83D96C182D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C25957C332088BD16F0303787AD0CD4B /* MBProgressHUD.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MBProgressHUD/MBProgressHUD-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MBProgressHUD/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/MBProgressHUD/MBProgressHUD.modulemap";
+				PRODUCT_MODULE_NAME = MBProgressHUD;
+				PRODUCT_NAME = MBProgressHUD;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		19AD1EE78E92EC43C4F10683A17AEA50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C25957C332088BD16F0303787AD0CD4B /* MBProgressHUD.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MBProgressHUD/MBProgressHUD-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MBProgressHUD/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/MBProgressHUD/MBProgressHUD.modulemap";
+				PRODUCT_MODULE_NAME = MBProgressHUD;
+				PRODUCT_NAME = MBProgressHUD;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		254E0B3103B5C17ACEB3C2ACB5100879 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F86164EE60119F9DF4890B54375E7875 /* Pods-Skycoin.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-Skycoin/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Skycoin/Pods-Skycoin.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		27A11E9F3ECD95057FB82549EBE50B5B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 252F60BA66B796AAC62B754F67396413 /* AFNetworkActivityLogger.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworkActivityLogger/AFNetworkActivityLogger-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/AFNetworkActivityLogger/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/AFNetworkActivityLogger/AFNetworkActivityLogger.modulemap";
+				PRODUCT_MODULE_NAME = AFNetworkActivityLogger;
+				PRODUCT_NAME = AFNetworkActivityLogger;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		30D9D767BD037C1F7C27D57AC02C5143 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AE0603F097BBDDA4D8DAC4DE10F1A424 /* Pods-SkycoinUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SkycoinUITests/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SkycoinUITests/Pods-SkycoinUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		3F70BD7AD26BC2A631E92D91C83DD26E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D6A84FC62091E18FB436349CB528FE95 /* DGRunkeeperSwitch.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/DGRunkeeperSwitch/DGRunkeeperSwitch-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/DGRunkeeperSwitch/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/DGRunkeeperSwitch/DGRunkeeperSwitch.modulemap";
+				PRODUCT_MODULE_NAME = DGRunkeeperSwitch;
+				PRODUCT_NAME = DGRunkeeperSwitch;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		47796A809D10B243C514CBE77890E82F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E5363A3F4A92204EA5C6563BECB36649 /* BEMCheckBox.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/BEMCheckBox/BEMCheckBox-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/BEMCheckBox/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/BEMCheckBox/BEMCheckBox.modulemap";
+				PRODUCT_MODULE_NAME = BEMCheckBox;
+				PRODUCT_NAME = BEMCheckBox;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		4F6482ACD9B65DFB50D2303DBC9A374D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F2A40B60A24A4E3B67CB7F1702AC07B /* AFNetworking.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworking/AFNetworking-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/AFNetworking/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/AFNetworking/AFNetworking.modulemap";
+				PRODUCT_MODULE_NAME = AFNetworking;
+				PRODUCT_NAME = AFNetworking;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		539F709E64EF1178D59B9427A3C84115 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 252F60BA66B796AAC62B754F67396413 /* AFNetworkActivityLogger.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworkActivityLogger/AFNetworkActivityLogger-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/AFNetworkActivityLogger/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/AFNetworkActivityLogger/AFNetworkActivityLogger.modulemap";
+				PRODUCT_MODULE_NAME = AFNetworkActivityLogger;
+				PRODUCT_NAME = AFNetworkActivityLogger;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		553022A828EE1991F07D2D73F565AEF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		58CE816B060A41D32CEC095441D0E3E0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		5C0DE4E9ECC34E29D02F35410936C48A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E4F5AD16B5BB0FB8E89EF3C89E137A71 /* PFNavigationDropdownMenu.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/PFNavigationDropdownMenu/PFNavigationDropdownMenu-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/PFNavigationDropdownMenu/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/PFNavigationDropdownMenu/PFNavigationDropdownMenu.modulemap";
+				PRODUCT_MODULE_NAME = PFNavigationDropdownMenu;
+				PRODUCT_NAME = PFNavigationDropdownMenu;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		5F0E9092F940446C4B4DA189247A8A0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5A30DD74B45443721DDAD0EB638A4ABA /* Pods-Skycoin.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-Skycoin/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Skycoin/Pods-Skycoin.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7AD4B1A17259153F9F646F20832A11E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EF91A63EC64FD967680C2CB0065E4E54 /* SAMKeychain.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SAMKeychain/SAMKeychain-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SAMKeychain/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SAMKeychain/SAMKeychain.modulemap";
+				PRODUCT_MODULE_NAME = SAMKeychain;
+				PRODUCT_NAME = SAMKeychain;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		7D97F81AE30F124DB21941195775B213 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D6A84FC62091E18FB436349CB528FE95 /* DGRunkeeperSwitch.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/DGRunkeeperSwitch/DGRunkeeperSwitch-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/DGRunkeeperSwitch/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/DGRunkeeperSwitch/DGRunkeeperSwitch.modulemap";
+				PRODUCT_MODULE_NAME = DGRunkeeperSwitch;
+				PRODUCT_NAME = DGRunkeeperSwitch;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		85BBC28F8D29E62CA98770AD564AD0DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F2A40B60A24A4E3B67CB7F1702AC07B /* AFNetworking.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworking/AFNetworking-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/AFNetworking/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/AFNetworking/AFNetworking.modulemap";
+				PRODUCT_MODULE_NAME = AFNetworking;
+				PRODUCT_NAME = AFNetworking;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9B703D5895108C434DD4EA44D4D04C64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4418D960900B3C513A198A4E593AADAE /* TOPasscodeViewController.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/TOPasscodeViewController/TOPasscodeViewController-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/TOPasscodeViewController/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.3;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/TOPasscodeViewController/TOPasscodeViewController.modulemap";
+				PRODUCT_MODULE_NAME = TOPasscodeViewController;
+				PRODUCT_NAME = TOPasscodeViewController;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		9E131B6E65681951D04CAA02F3E267B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EF91A63EC64FD967680C2CB0065E4E54 /* SAMKeychain.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/SAMKeychain/SAMKeychain-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/SAMKeychain/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SAMKeychain/SAMKeychain.modulemap";
+				PRODUCT_MODULE_NAME = SAMKeychain;
+				PRODUCT_NAME = SAMKeychain;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		A3002EF40B8186342B6B643100F8718A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D54C7CB7C56E2068B50A91D53CABCC57 /* Pods-SkycoinTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SkycoinTests/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SkycoinTests/Pods-SkycoinTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		BC79A872E77B5121AB43CA148F967F1F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E4F5AD16B5BB0FB8E89EF3C89E137A71 /* PFNavigationDropdownMenu.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/PFNavigationDropdownMenu/PFNavigationDropdownMenu-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/PFNavigationDropdownMenu/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/PFNavigationDropdownMenu/PFNavigationDropdownMenu.modulemap";
+				PRODUCT_MODULE_NAME = PFNavigationDropdownMenu;
+				PRODUCT_NAME = PFNavigationDropdownMenu;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		E7D7B9433183746C17FFFE3E201C7202 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 01212C79D34A14EE9EC9DF774AC0A874 /* Pods-SkycoinTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SkycoinTests/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SkycoinTests/Pods-SkycoinTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F258E05F2153E3BDB1408DA1816A21B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E5363A3F4A92204EA5C6563BECB36649 /* BEMCheckBox.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/BEMCheckBox/BEMCheckBox-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/BEMCheckBox/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/BEMCheckBox/BEMCheckBox.modulemap";
+				PRODUCT_MODULE_NAME = BEMCheckBox;
+				PRODUCT_NAME = BEMCheckBox;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		FC44C3A2246063B5C2966A330FAC291F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FDA6EF3972478DAD9D49852538E955F5 /* Pods-SkycoinUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-SkycoinUITests/Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SkycoinUITests/Pods-SkycoinUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		020E578A97CC1DF9DC645C21BD1D2A8D /* Build configuration list for PBXNativeTarget "BEMCheckBox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47796A809D10B243C514CBE77890E82F /* Debug */,
+				F258E05F2153E3BDB1408DA1816A21B5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1516A81B675A7593B2FA488D3E22DCB0 /* Build configuration list for PBXNativeTarget "Pods-SkycoinTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7D7B9433183746C17FFFE3E201C7202 /* Debug */,
+				A3002EF40B8186342B6B643100F8718A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		243B43AD7B0F40CDB3C3950E5781A421 /* Build configuration list for PBXNativeTarget "AFNetworkActivityLogger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				27A11E9F3ECD95057FB82549EBE50B5B /* Debug */,
+				539F709E64EF1178D59B9427A3C84115 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2D8E8EC45A3A1A1D94AE762CB5028504 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				553022A828EE1991F07D2D73F565AEF8 /* Debug */,
+				58CE816B060A41D32CEC095441D0E3E0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4BC321C15AEAC8DB223CFCC3BFFADEE0 /* Build configuration list for PBXNativeTarget "SAMKeychain" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9E131B6E65681951D04CAA02F3E267B6 /* Debug */,
+				7AD4B1A17259153F9F646F20832A11E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		58454E862F89EFF3A8007C17CA1EC6F1 /* Build configuration list for PBXNativeTarget "TOPasscodeViewController" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0029399B2A24198C1B04AF8583AAE865 /* Debug */,
+				9B703D5895108C434DD4EA44D4D04C64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8416991AC5193679FF88BD4AF40E75AF /* Build configuration list for PBXNativeTarget "Pods-Skycoin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F0E9092F940446C4B4DA189247A8A0B /* Debug */,
+				254E0B3103B5C17ACEB3C2ACB5100879 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9054328C8714A77795B774C276779025 /* Build configuration list for PBXNativeTarget "Pods-SkycoinUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30D9D767BD037C1F7C27D57AC02C5143 /* Debug */,
+				FC44C3A2246063B5C2966A330FAC291F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B427E3BB62A65751AF74A24E32C5CC10 /* Build configuration list for PBXNativeTarget "AFNetworking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85BBC28F8D29E62CA98770AD564AD0DF /* Debug */,
+				4F6482ACD9B65DFB50D2303DBC9A374D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC1874913BA1F82C4953C3C7F551AB22 /* Build configuration list for PBXNativeTarget "MBProgressHUD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15C929711F5E3B67D6B9E83D96C182D4 /* Debug */,
+				19AD1EE78E92EC43C4F10683A17AEA50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D14F97FA0C8E2596C9ACB56FE05021BC /* Build configuration list for PBXNativeTarget "PFNavigationDropdownMenu" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5C0DE4E9ECC34E29D02F35410936C48A /* Debug */,
+				BC79A872E77B5121AB43CA148F967F1F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D2CFE496EF0821A26BCBB5CE845E8233 /* Build configuration list for PBXNativeTarget "DGRunkeeperSwitch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F70BD7AD26BC2A631E92D91C83DD26E /* Debug */,
+				7D97F81AE30F124DB21941195775B213 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+}

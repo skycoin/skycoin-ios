@@ -1,0 +1,114 @@
+/* 
+  Chinese-simplified.strings
+  Skycoin
+
+  Created by Daniel Strand on 2018-09-07.
+  Copyright © 2018 Skycoin. All rights reserved.
+*/
+
+"Disclaimer" = "免责声明";
+"onboarding disclaimer" = "如继续，则表示您了解使用加密代币、基于区块链的软件、Skycoin移动钱包和Skycoin加密货币相关的风险。您了解本产品按原样提供，并同意本产品使用的相关条款和条件。";
+"Unnamed wallet" = "未命名钱包";
+"I understand" = "是的，我了解";
+"choose pin" = "请选择一个PIN以保护您的钱包";
+"new wallet message" = "如果您还没有钱包，那生成一个种子，然后我们将帮您创建一个。如果您已经有钱包，请在下面输入种子并加载。";
+"safeguard seed message" = "我们想要确保您写下了您的种子并保存在安全的地方。如果您忘记了您的种子，那么将无法恢复您的天空币钱包！";
+"it is safe" = "我保证，它是安全的";
+"enter current pin" = "输入当前的PIN";
+"choose new pin" = "选择新密码";
+"no wait" = "不，等等";
+"Safeguard your seed" = "保护您的种子！";
+"Network" = "网络";
+"select_wallet" = "选择钱包";
+"OK" = "OK";
+"Info" = "信息";
+"Warning" = "警告";
+"delete_wallet_warning" = "删除钱包将是永久删除。您只有在可以访问其种子词的情况下才能恢复它。";
+"delete_it" = "删除";
+"keep_it" = "保留";
+"choose change" = "选择更改地址";
+"No internet connection" = "无网络连接";
+"Send" = "发送";
+"Network error" = "网络错误。";
+"Wallet has no addresses" = "钱包无地址";
+"Could not get wallet info from network node" = "无法从网络节点获取钱包信息";
+"utxo load fail" = "无法从网络节点加载UTXO信息";
+"The wallet has zero balance" = "钱包余额为0 ";
+"wallet info" = "请按'+'键创建钱包。或下滑以重新加载。";
+"Create new wallet" = "创建新的钱包";
+"Import wallet from seed" = "通过种子导入钱包";
+"Cancel" = "取消";
+"Next" = "下一步";
+"Back" = "返回";
+"Test node" = "测试节点";
+"Error" = "错误";
+"Wallet" = "钱包";
+"Coins" = "币";
+"Hours" = "时数";
+"Wallets" = "钱包";
+"Validation" = "验证";
+"No transactions yet" = "还没有交易";
+"Hours name" = "币时";
+"Currency short name" = "SKY";
+"Fiat USD" = "美元";
+"Transaction History" = "交易历史";
+"Addresses" = "地址";
+"Address" = "地址";
+"Send" = "发送";
+"Advanced Send" = "高级发送";
+"Receive" = "接收";
+"Close" = "关闭";
+"Add Address" = "添加地址";
+"Balance" = "余额";
+"Create" = "创建";
+"ID" = "ID";
+"wallet_seed" = "钱包种子";
+"You must provide an amount to send" = "您必须提供要发送的金额";
+"The amount to send must be a number > 0" = "发送的金额必须为大于0的数";
+"Not enough sky" = "您的钱包没有足够的SKY";
+"Not enough hours" = "您的钱包没有足够的币时";
+"No address given" = "您必须输入接收地址";
+"You must provide a seed" = "您必须提供一个种子以导入现有的钱包";
+"Seed must be identical" = "种子和确认文本必须相同";
+"New Wallet" = "新钱包";
+"Reset to default" = "恢复默认";
+"Change PIN" = "更改PIN";
+"Confirmed" = "确认";
+"Unconfirmed" = "未确认";
+"Received SKY" = "已接收SKY";
+"Sent SKY" = "已发送的SKY";
+"unknown server error" = "未知服务器错误";
+"success" = "发送成功";
+"copy txid" = "复制Txid到剪切板";
+"Enter Passcode" = "输入PIN";
+"No node rules" = "无法加载节点规则";
+"too many decimals" = "小数过多，最多为%d";
+"invalid hours" = "无效的数量。请输入0到%1$d之间的天空时数";
+"zero hours are you sure" = "您选择发送0币时，确定吗？";
+"all hours are you sure" = "您选择发送所有币时，确定吗？";
+"Yes" = "是";
+"No" = "否";
+
+"advanced step1" = "选择1个或多个用于发送的地址。";
+"advanced step2" = "选择您想要花费的UTXO。交易完成后，它们将被消费，并且任何剩余的变更将发送到您选择的变更地址。";
+"advanced step3" = "选择要发送的SKY金额以及发动到哪个地址。然后选择要相应地发送多少币时。最后，选择用您的哪个钱包地址接收剩余的变更。注：如果您发送所有的币保持无变化，那么您将自动发送所有币时。";
+
+"scanning wallet" = "扫描钱包寻找资金";
+"bad qrurl" = "二维码包含错误值";
+"invalid qrurl" = "二维码格式不正确。确保在发送前验证字段中的值。";
+
+"qr data" = "二维码数据:";
+"update qr" = "更新二维码";
+"request_coins" = "请求的金额";
+"request_hours" = "请求的币时数";
+"request_message" = "讯息";
+
+"request_coins_length" = "金额最多13位(包含小数点)";
+"request_hours_length" = "币时数最多9位";
+"request_message_length" = "讯息最多32个字符";
+"request_encode_error" = "一个或多个字段无法正确编码";
+
+"no_wallets_error" = "未发现钱包";
+"new_wallet" = "新的";
+"load_wallet" = "加载";
+"send_again" = "重新发送";

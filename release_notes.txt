@@ -1,0 +1,72 @@
+# Wings Skycoin Wallet for iOS
+
+
+# Version 0.2
+
+First official release. Basically a public-beta. I know there are some issues, but I want to get people to start using it so I can get feedback to prioritize upcoming work.
+
+## Features
+
+* Generate new wallet
+* Import wallet from existing seed
+* All wallet seeds are stored encrypted on the iOS keychain
+* List and view all wallets
+* Send SKY by entering an address or scanning a QR-code
+* Receive SKY by showing an address or generating a QR-code
+* View transaction history for a wallet
+* Manually set backend node for wallet to work with
+* Protect wallet with a PIN
+
+## known issues
+
+* Instability: The wallet is currently using a mobilego wraper around a skycoin-lite library. This library is sometimes a little unstable when dealing with corner cases like bad network connections, badly formed inputs, etc. which can make the app crash. It will never endanger your wallet though. Migrating away from this library is High priority and has already been started.
+
+* Address management: currently you can not generate new addresses. If you import an existing wallet with multiple addresses in use, the Wings Skycoin Wallet will internally scan the first 5 addresses when listing information and sending SKY, but you wont be able to see or affect this. 
+
+* UI-glitches. Yeah it needs more love.
+
+
+## Planned for next version
+
+* Instabilitiy fixes. Continue migrating away from the legacy library.
+
+* Allow better address and output-selection and management.
+
+* UI fixes. 
+
+* UI fixes. Twice, beacuse it looks really bad.
+
+* Destination addressbook. Save and label destination addresses for easy re-use.
+
+
+## Planned for later versions
+
+* Blockchain explorer
+
+* More UI changes
+
+* Detailed Coin Hour managment when creating transactions
+
+* Integration with exchange-services to buy SKY
+
+* Integration and support for other Sky-derived chains and tokens
+
+* Integration with other fun stuff like KittyCash etc.
+
+* Coin Hour services, lots of cool stuff possible
+
+* Multi sig, coinjoin etc, anything you can think of!
+
+
+# Building
+
+Wings is written in Objective-C and developed in Xcode and has a minimum iOS target of 10. It is currently built with Xcode 9.2 which is the only version I can gurantee works. The project uses Cocoapods for dependency management and all pods are checked into the repo so you should be able to just clone it and build
+
+
+# Dependencies
+
+This app depends on a wrapped go-library located at https://github.com/naveria/skycoin-lite. This Framework is checked into this repo so you can build it, but if you want to look at the source, follow the link.
+
+
+
+
